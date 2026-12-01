@@ -60667,3 +60667,34 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : Vienne (86) reste ouverte, Châtellerault reprise : page de la Ville pour le marché, annuaire Bienvenue à la Ferme de la Vienne, et sites des exploitations pour horaires et produits.
 
 **Publication.** Seule cette note est ajoutée au README ; aucune fiche, image, donnée ni code touchés ; total inchangé : 1 309 fiches.
+
+## Passe autonome du 1er décembre 2026, passe de fin de journée (mode 2, Haute-Garonne (31) : Muret sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». La demande en_cours (ajout, Var) reste inchangée.
+
+**Secteur, règles 41, 41.c et 93.** Métropole seule, 1 309 fiches comptées sur le code postal, populations `geo.api.gouv.fr` relues ce jour (34 969 communes). Région de la passe précédente, Nouvelle-Aquitaine (Vienne), écartée par la règle 41.c ; Occitanie redevient éligible. Nord (59), en tête du déficit, reste épuisé (règle 247). Retenu : **Haute-Garonne (31, Occitanie, déficit ≈ 3,93, 24 fiches)**. Commune la plus peuplée sans fiche : **Muret** (26 079 habitants) ; Toulouse, Colomiers, Tournefeuille, Blagnac et Cugnaux ont déjà des fiches.
+
+**Ce qui a été lu.**
+- Producteur Biovercité (Muret) : site du producteur lu (`biovercite.com`, pages « Les Productions » et « AMAP à la ferme ») ; adresse 25 rue Bellefontaine confirmée par la Base Adresse Nationale ; produits (farines de blé, seigle, sarrasin, sorgho, pois chiches, féveroles) ; retrait des commandes à la ferme. Horaires contradictoires : le site parle des jeudis soirs « à partir de 18 h 30 », Mappy indique « jeudi de 18 h à 19 h 30 ». Le registre indique une entreprise individuelle : son titulaire n'est pas nommé, l'enseigne seule est retenue. Fiche non publiée cette passe : il manque un horaire confirmé par la source du producteur.
+- Marché de plein vent de Muret, samedi (centre-ville) et mardi (avenue d'Europe, square Maïmat) : confirmés par des agrégateurs (jours-de-marche.fr, cacaoapp.fr) et par un extrait de la mairie vu dans un résultat de recherche ; la page mairie fournie par la recherche répond 404 à l'ouverture. Les horaires divergent (8 h–12 h 45 selon la mairie, 8 h–13 h ou 7 h 30–12 h 30 selon les agrégateurs) : contradiction consignée (règle 5), non tranchée. Le marché n'est pas lu sur une source officielle ouverte.
+- Marché de la Halle aux grains biologique (Muret, samedi 8 h–13 h) : trois sources (jours-de-marche.fr, temps-de-cuisson.fr, un guide régional) ; aucune source de la commune et aucune adresse précise pour la halle. Non publié.
+- La Ferme des Nauzes (Le Fauga, 31410, commune de l'agglomération muretaine) : registre (activité de maraîchage, entreprise individuelle, titulaire non nommé) et un résumé de recherche ; pas de site du producteur lu, horaires non recoupés. Non publié.
+- Cagette de Muret : commande en ligne et distribution le mardi ; l'enseigne contient un prénom et le titulaire est une personne physique : écartée pour doute sur une personne, non publiée.
+- Halle et AMAP « Les Prés verts 31 » hébergée à Biovercité : jeudi soir, six producteurs annoncés ; contact uniquement par adresse électronique privée : rien publié.
+
+**Pourquoi rien n'est publié.** Aucune fiche de Muret ne réunit au moins une source officielle ouverte et deux sources indépendantes à jour. Le groupe de cinq n'est donc pas atteint, et la commune n'a pas été descendue cette passe (règle 41.d).
+
+**Pistes non publiées** (anonymes) :
+- Muret (31), exploitation en vente directe (farines), à fiche complète dès que l'horaire du jeudi est tranché par le producteur (site ou téléphone publié).
+- Muret (31), deux marchés de plein vent (samedi centre, mardi square Maïmat) : déblocage : page officielle de la Ville ou de l'agglomération, pour trancher entre 8 h–12 h 45 et 8 h–13 h.
+- Muret (31), marché de la Halle aux grains biologique : déblocage : adresse de la halle et une source de la commune.
+- Le Fauga (31), maraîchage en vente directe (ferme aux Nauzes) : déblocage : site ou page du producteur, horaires du mercredi et du samedi.
+- Muret (31), commande groupée à distribution hebdomadaire : écartée pour doute sur une personne.
+
+**Fiches écartées pour doute sur une personne.** Muret (31) : un point de distribution en ligne dont l'enseigne est un prénom, non nommé, non publié.
+
+**Contradictions consignées (règle 5).** Horaires du producteur Biovercité (jeudi, 18 h 30 contre 18 h–19 h 30) ; horaires du marché de Muret (mairie contre agrégateurs).
+
+**Point d'arrêt.** Passe suivante : Haute-Garonne (31) reste ouverte, Muret reprise avec la page officielle de la Ville pour les marchés et la halle aux grains, et le producteur Biovercité pour son horaire ; à défaut de cinq points vérifiables sur Muret, descente à Plaisance-du-Touch.
+
+**Publication.** Seule cette note est ajoutée au README ; aucune fiche, image, donnée ni code touchés ; total inchangé : 1 309 fiches.
