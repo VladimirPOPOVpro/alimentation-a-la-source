@@ -34526,5 +34526,34 @@
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Halte+Fermi%C3%A8re+15+boulevard+de+Charavines+38500+Voiron",
     "image_url": "/images/marchands/la-halte-fermiere-voiron.jpg",
     "a_confirmer": true
+  },
+  {
+    "slug": "biocoop-le-vert-de-terre-amberieu-en-bugey",
+    "nom": "Biocoop Le Vert de Terre",
+    "categorie": "magasin-bio",
+    "piliers": [
+      "alimentation",
+      "environnement",
+      "economie"
+    ],
+    "lat": 45.972411,
+    "lon": 5.352214,
+    "adresse": "186 rue Alexandre Bérard, 01500 Ambérieu-en-Bugey",
+    "horaires": "Du lundi au samedi, de 9h à 19h. Fermé le dimanche.",
+    "produits": [
+      "Plus de 200 références en vrac, dont produits d’entretien",
+      "Fruits et légumes de saison, en partie de producteurs locaux",
+      "Fromages de producteurs locaux (rayon fromagerie)",
+      "Miel de producteurs locaux",
+      "Vin de producteurs locaux",
+      "Boulangerie",
+      "Charcuterie",
+      "Collecte de réemploi"
+    ],
+    "description": "Magasin du réseau coopératif Biocoop, avec un rayon vrac de plus de 200 références, une fromagerie, une boulangerie et une charcuterie. Le magasin indique qu’il travaille avec des producteurs locaux pour les fromages, le miel, le vin, les fruits et légumes.",
+    "telephone": "04 74 34 63 51",
+    "site_web": "https://www.biocoop-levertdeterre.fr/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Biocoop+Le+Vert+de+Terre+186+rue+Alexandre+Berard+Amberieu-en-Bugey",
+    "image_url": "/images/marchands/biocoop-le-vert-de-terre-amberieu-en-bugey.jpg"
   }
 ]

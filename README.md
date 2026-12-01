@@ -60698,3 +60698,32 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : Haute-Garonne (31) reste ouverte, Muret reprise avec la page officielle de la Ville pour les marchés et la halle aux grains, et le producteur Biovercité pour son horaire ; à défaut de cinq points vérifiables sur Muret, descente à Plaisance-du-Touch.
 
 **Publication.** Seule cette note est ajoutée au README ; aucune fiche, image, donnée ni code touchés ; total inchangé : 1 309 fiches.
+
+## Passe autonome du 1er décembre 2026, passe de nuit (mode 2, Ain (01) : Ambérieu-en-Bugey sondée, une fiche publiée)
+
+**Backlog.** Aucune demande « nouvelle ». La demande en_cours (ajout, Var) reste inchangée.
+
+**Secteur, règles 41, 41.c, 93 et 247.** Métropole seule, 1 309 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Région de la passe précédente, Occitanie (Haute-Garonne), écartée par la règle 41.c. Nord, Oise, Loire, Haute-Garonne et les autres départements clos ou épuisés écartés comme à la passe précédente. Retenu : **Ain (01, Auvergne-Rhône-Alpes)**, descente annoncée au point d'arrêt du 27 novembre. Valserhône reste sur la liste des pistes ; la descente va à **Ambérieu-en-Bugey** (15 934 habitants), commune sans fiche.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, Ain, quatre pages de cent opérateurs. Dans Ambérieu : une entrée de magasin bio (Biocoop) qui vend au public et qui est une société ; une exploitation déclarée au nom d'une personne physique, écartée pour doute sur une personne ; les autres entrées sont des entrepôts, des transformateurs, des sites de stockage ou de vente en gros.
+- Site officiel du magasin (`biocoop-levertdeterre.fr`) : données structurées du magasin et page « Présentation » lues en direct. Adresse 186 rue Alexandre Bérard, téléphone et horaires du lundi au samedi, 9 h à 19 h, fermé le dimanche. Services : charcuterie, boulangerie, fromagerie, collecte de réemploi ; plus de 200 références en vrac ; producteurs locaux pour les fromages, le miel, le vin, les fruits et légumes. La Base Adresse Nationale géocode l'adresse au même endroit (une soixantaine de mètres d’écart avec les coordonnées publiées par le site).
+- Photo : une photographie du site officiel du magasin, rayon fruits et légumes, sans personne identifiable. Compressée à 1280 px de large.
+- Marchés de plein vent : trois annuaires et l'office de tourisme ne donnent pas les mêmes jours ni les mêmes horaires (mercredi et samedi selon l'office, avec un vendredi ajouté par deux autres sources ; 7 h–12 h 30 contre 8 h–13 h). La Ville n'a pas été lue avec succès cette passe.
+
+**Vérifié.** Fiche publiée : **Biocoop Le Vert de Terre**, Ambérieu-en-Bugey (01500). Adresse, téléphone, horaires et produits recoupés par le site du magasin et le registre ; photo du site du magasin. Base : 1 310 fiches.
+
+**Pourquoi le groupe de cinq n'est pas atteint.** Le marché de plein vent est contradictoire entre sources et la Ville n'a pas été lue. Aucun producteur d'Ambérieu n'a pu être vérifié par une source indépendante cette passe. La descente reprend à la commune suivante par population, après les règles 247 et 41.d, si la passe suivante ne trouve pas quatre autres points vérifiables à Ambérieu.
+
+**Pistes non publiées** (anonymes) :
+- Ambérieu-en-Bugey (01), marché de plein vent (mercredi, vendredi, samedi selon les sources) : horaires contradictoires ; déblocage : page officielle de la Ville, ou de l'office de tourisme, qui tranche les jours.
+- Ambérieu-en-Bugey (01), exploitation déclarée au nom d'une personne physique (vente au public) : doute sur une personne, écartée.
+- Ambérieu-en-Bugey (01), producteurs locaux sans fiche : déblocage : site ou page de deux producteurs, avec adresse et horaires de vente.
+
+**Fiches écartées pour doute sur une personne.** Ambérieu-en-Bugey (01) : une exploitation déclarée au registre au nom d'une personne physique, non nommée, non publiée.
+
+**Contradictions consignées (règle 5).** Horaires du magasin Biocoop : le site officiel donne lundi au samedi, 9 h à 19 h. Un relevé d'annuaire daté d'octobre (sans année) indiquait une fermeture de 12 h 30 à 14 h 30 les mercredis et jeudis ; il est ancien et ne fait pas autorité. Marchés de plein vent : voir ci-dessus.
+
+**Point d'arrêt.** Passe suivante : Ain (01) reste ouvert. Ambérieu reprise avec la page officielle de la Ville pour le marché et deux sites de producteurs pour le reste de la fiche ; à défaut de quatre points vérifiables, descente à la commune suivante de l'Ain par population sans fiche.
+
+**Publication.** Une fiche ajoutée (`data/marchands.json`, entrée de fin de liste), une photographie compressée dans `public/images/marchands/`, et cette note. Lint et build passent. Total : 1 310 fiches.
