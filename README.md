@@ -60727,3 +60727,34 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : Ain (01) reste ouvert. Ambérieu reprise avec la page officielle de la Ville pour le marché et deux sites de producteurs pour le reste de la fiche ; à défaut de quatre points vérifiables, descente à la commune suivante de l'Ain par population sans fiche.
 
 **Publication.** Une fiche ajoutée (`data/marchands.json`, entrée de fin de liste), une photographie compressée dans `public/images/marchands/`, et cette note. Lint et build passent. Total : 1 310 fiches.
+
+## Passe autonome du 2 décembre 2026, 00 h 45 (mode 2, Finistère (29) : Quimper sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». La demande en_cours (ajout, Var) reste inchangée.
+
+**Secteur, règles 41, 41.c, 93, 177 et 247.** Métropole seule (outre-mer exclu), 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Réserve 41.c : la passe précédente visait l'Ain (Auvergne-Rhône-Alpes), région exclue. Écartés comme clos ou épuisés : Nord (59), Haute-Garonne (31), Oise (60), Seine-Saint-Denis (93), Yvelines (78), Hérault (34), Calvados (14), Loire (42), Isère (38), Savoie (73), Val-de-Marne (94), Seine-Maritime (76), Vienne (86) ; Pas-de-Calais (62, déficit ≈ 3,9) est épuisé par la règle 247, ses communes les plus peuplées ayant été sondées les 3 à 6 novembre et les 27 novembre. Retenu : **Finistère (29, Bretagne, déficit ≈ 3,5)**, région non visée la veille. Commune : **Quimper** (64 385 habitants), la plus peuplée du 29 sans fiche (Brest, Morlaix, Douarnenez et Concarneau en ont déjà, ou ont été sondées).
+
+**Ce qui a été lu.**
+- Registre des entreprises : **BIOCOOP QUIMPER**, 5 allée de Tréquéfflec (29000), établissement actif, date de création 2008. L'ancien établissement de la même allée est fermé depuis 2008 et n'est pas repris.
+- Base Adresse Nationale : 5 allée de Tréquéfflec géocodée (score 0,97), coordonnées publiées par le registre confirmées.
+- Horaires du Biocoop : deux annuaires donnent du lundi au samedi, 9 h 30 à 19 h, fermé le dimanche ; un troisième annuaire indique 8 h à 20 h. Le site du magasin n'a pas été lu cette passe.
+- Halles Saint-François (marché couvert, place Saint-François) : page officielle de la Ville de Quimper, version anglaise de la rubrique commerce, lue en direct. Horaires publiés par la Ville, saison d'avril à octobre et de novembre à mars, avec le mardi au jeudi de 5 h 30 à 20 h et le samedi de 4 h 30 à 20 h. L'office de tourisme donne le samedi, 8 h à 13 h 30 pour la partie alimentaire. Les deux sources se recoupent sur le lieu et le jour ; elles ne se recoupent pas sur les heures d'ouverture au public (règle 9 : la fiche ne publie que la demi-journée et attribue les heures à leur source).
+- Marché du Grand Marché (Steïr, quais, rues Saint-François et Astor) : mercredi et samedi toute l'année, alimentaire de 8 h 30 à 13 h 30 selon la Ville. Pas de fiche cette passe : il faut une seconde source officielle sur le jour de la partie alimentaire.
+- Magasin de producteurs « La Ferme de Locmaria » (rue du Frugy, Quimper), signalé par un guide de circuits courts : **absent du registre des entreprises** sous ce nom et sous ses variantes (Locmaria à Quimper, Ferme de Locmaria), donc non publié (règle 6).
+- Photographie : la photo officielle de la Halle est créditée à un photographe, sans licence compatible avec le site : aucune photo n'est retenue cette passe pour le marché (la fiche exigerait une image thématique, qui n'est pas encore choisie).
+
+**Pourquoi rien n'est publié.** Quimper rend deux candidats vérifiables (le magasin Biocoop, la Halle Saint-François) et un marché de plein air à confirmer. Le groupe de cinq n'est pas atteint, et une fiche isolée ne suffit pas à l'objectif de la passe : la commune n'est pas descendue cette passe (règle 41.d). Aucune photo n'a été sélectionnée et la carte n'a pas été modifiée.
+
+**Pistes non publiées** (anonymes) :
+- Quimper (29), magasin bio sous enseigne (registre actif) : déblocage : horaires lus sur le site de l'enseigne ou du magasin, et une photo du point de vente qui ne montre personne.
+- Quimper (29), marché couvert centre-ville (Halle Saint-François) : déblocage : une photo thématique nette et libre de droits, et la fiche à compléter avec les produits.
+- Quimper (29), marché de plein air du mercredi et du samedi : déblocage : une seconde source officielle (commune ou office) sur le jour de la partie alimentaire.
+- Quimper (29), magasin de producteurs absent du registre : écarté, règle 6.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Contradictions consignées (règle 5).** Horaires du magasin Biocoop de Quimper : deux annuaires (9 h 30 à 19 h) contre un troisième (8 h à 20 h), site du magasin non lu. Heures des Halles Saint-François : Ville contre office de tourisme, sur l'heure de début et de fin de la partie alimentaire.
+
+**Point d'arrêt.** Passe suivante : Quimper reste ouverte. Lire le site du magasin Biocoop pour trancher ses horaires, et chercher une photo thématique libre de droits pour la halle. Si Quimper ne rend pas cinq points vérifiables, descendre à Concarneau (20 845 habitants), déjà sondée le 12 novembre, et consigner la descente dans le compte rendu.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
