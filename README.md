@@ -60612,3 +60612,27 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 - Registre Agence Bio (31) : trois opérateurs relevés à Balma, dont un négociant de gros en vin (écarté, règle de `MODERATION.md` sur le négoce) et une enseigne coopérative de vente au détail, non retenue faute de source indépendante vérifiée à ce jour.
 - Sources trouvées : un annuaire papier des circuits courts toulousains datant de 2015 (plusieurs AMAP domiciliées à Balma), des sites participatifs de type jours-de-marché et justacoté (informations non datées), un guide des commerçants de la mairie daté de 2021. Aucune de ces sources n'a suffi à établir qu'un point de vente est encore en activité à Balma.
 - Décision : aucune fiche publiée. Les AMAP de l'annuaire 2015 ne sont pas inscrites sans confirmation actuelle du réseau régional ou de la commune. La commune reste à reprendre avec la page « Marchés » du site de la mairie et le réseau des AMAP Midi-Pyrénées.
+
+### Passe autonome du 1er décembre 2026, 20 h 45 (mode 2, Cantal (15) : Aurillac resondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». La demande en_cours (ajout, Var) reste inchangée.
+
+**Secteur, règles 41, 41.c et 93.** Métropole seule, dénominateur national, 1 309 fiches comptées sur le code postal, populations `geo.api.gouv.fr` relues ce jour (34 969 communes). Région de la passe précédente, Occitanie (Haute-Garonne), écartée par la règle 41.c. Le Nord (59), en tête du déficit, reste épuisé (règle 247). Clos ou en veille, écartés du classement : Haute-Garonne, Oise, Loire, Savoie, Haute-Corse et Corse-du-Sud, Calvados, Seine-Saint-Denis, Seine-et-Marne, Dordogne, Yvelines, Val-de-Marne, Alpes-de-Haute-Provence, Seine-Maritime, Ille-et-Vilaine, Loiret, Bas-Rhin, Eure-et-Loir, Hérault. Retenu : **Cantal (15, Auvergne-Rhône-Alpes, déficit ≈ 2,74, 0 fiche)**, la région n'ayant pas été visée à la passe précédente. Commune la plus peuplée sans fiche : Aurillac, déjà sondée (passe du 11 novembre).
+
+**Ce qui a été lu.**
+- Registre Agence Bio, Cantal (première page, 100 opérateurs) : à Aurillac, des entrées de négoce ou de vente en gros, écartées (règle 3 et hors cadre) ; plusieurs entrées de personnes physiques, écartées, non nommées, non publiées.
+- Recherche web, magasins de producteurs : le magasin « Les Fermiers du Cantal » (rue du 139e Régiment d'Infanterie) existe et apparaît dans plusieurs sources indépendantes (Que Choisir, Petit Futé, tourisme Auvergne-Rhône-Alpes, presse agricole), mais ses horaires divergent : un article de blog d'octobre 2024 et la fiche tourisme (qui cite 2024) ne donnent pas les mêmes horaires du mardi et du samedi. Son propre site de vente en ligne n'a pas été lu avec succès cette passe.
+- « La Ferme de Chez Nous » : une seule source annuaire (Que Choisir) et un article de presse agricole ; adresse et horaires non recoupés par une seconde source au moment de la passe.
+- « L'Écho Paysan » : produits locaux, pas de producteur identifié, hors périmètre (comme la passe précédente).
+- Marché couvert (halles, rue de la Coste) : un article touristique d'août 2026 donne mercredi et samedi, 6 h 30 à 12 h 30. Source récente, mais aucune page de la Ville d'Aurillac n'a été lue avec succès : le marché n'est pas confirmé par la commune ni par l'office de tourisme, comme l'exige la règle 9.
+- Marché traditionnel : plus de 80 producteurs annoncés par une source d'agenda, sans jour ni horaire dans l'extrait lu.
+
+**Pourquoi rien n'est publié.** Aucune fiche ne réunit une adresse et des horaires confirmés par deux sources indépendantes à la date du jour, et la commune n'a pas pu être consultée. Le groupe de cinq n'est donc pas atteint. Les horaires contradictoires du magasin de producteurs sont consignés (règle 5) et non tranchés : publier l'un des deux serait trancher un fait contesté.
+
+**Fiches écartées pour doute sur une personne.** Aurillac (15) : plusieurs entrées du registre au nom de personnes physiques, non nommées, non publiées.
+
+**Contradictions consignées (règle 5).** Horaires du magasin Les Fermiers du Cantal : deux sources divergentes sur le mardi et le samedi ; à retrancher de la fiche tant que la boutique ou l'office ne tranche pas.
+
+**Point d'arrêt.** Passe suivante : Cantal reste ouvert ; la descente de la règle 41.d passe à Saint-Flour si Aurillac n'atteint toujours pas cinq points vérifiables, puis Murat. Pour Aurillac, les déblocages restent ceux de la passe du 11 novembre : horaires publiés par la boutique ou l'office de tourisme, seconde source pour La Ferme de Chez Nous, et jour du marché confirmé par la Ville.
+
+**Publication.** Seule cette note est ajoutée au README ; aucune fiche, image, donnée ni code touchés ; total inchangé : 1 309 fiches.
