@@ -60636,3 +60636,34 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : Cantal reste ouvert ; la descente de la règle 41.d passe à Saint-Flour si Aurillac n'atteint toujours pas cinq points vérifiables, puis Murat. Pour Aurillac, les déblocages restent ceux de la passe du 11 novembre : horaires publiés par la boutique ou l'office de tourisme, seconde source pour La Ferme de Chez Nous, et jour du marché confirmé par la Ville.
 
 **Publication.** Seule cette note est ajoutée au README ; aucune fiche, image, donnée ni code touchés ; total inchangé : 1 309 fiches.
+
+## Passe autonome du 1er décembre 2026 (mode 2, Vienne (86) : Châtellerault sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». La demande en_cours (ajout, Var) reste inchangée.
+
+**Secteur, règles 41, 41.c, 93 et 177.** Métropole seule, 1 309 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Région de la passe précédente, Auvergne-Rhône-Alpes (Cantal), écartée par la règle 41.c. Vienne (86, Nouvelle-Aquitaine, déficit ≈ 3,3) est le premier département ouvert du classement, ses cinq fiches étant toutes à Poitiers. Commune la plus peuplée sans fiche : **Châtellerault**.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, Vienne, 1 125 entrées parcourues en entier : à Châtellerault, la plupart sont des entrepôts, des transformateurs ou de la vente en gros, écartés. Trois entrées seulement déclarent vendre aux particuliers ou sont des exploitations : une exploitation agricole (« Les Jardins de la Cousinière »), une exploitation agricole désignée par le nom d'un exploitant, et un préparateur (Biorgania). Le registre ne donne pas de point de vente public confirmé pour elles.
+- Recherche web : « Les Jardins de la Cousinière » n'apparaît que dans un événement de 2021 (semences paysannes) ; aucune source courante sur ses horaires ni sur une vente au public. Le magasin « Le Pois Tout Vert – Les Halles » n'est confirmé par aucune source fiable (une annuaire le place place Dupleix sans concordance ; les autres sources situent le magasin à La Désirée, numéro contradictoire) : rien publié, contradiction consignée (règle 5).
+- Marché de producteurs de Châtellerault : un agenda (JDS) le mentionne sans jour ni horaire vérifiés ; la Ville de Châtellerault et l'office de tourisme n'ont pas été lus avec succès cette passe. Non confirmé (règle 9).
+- Halles de la place Dupleix : l'office de tourisme les situe place Dupleix, sans jours ni horaires publiés dans les extraits lus.
+- Ferme des Trois Cheminées (élevage charolais, visites) : une activité de visite à la ferme, pas une vente directe vérifiée ; non retenue cette passe.
+- Ferme-auberge La Blonnerie : signalée Bienvenue à la Ferme dans un répertoire touristique, mais c'est un restaurant : horaires et produits du point de vente à vérifier, non retenue (règle 2).
+- Bienvenue à la Ferme, annuaire Vienne : non lu avec succès cette passe.
+
+**Pourquoi rien n'est publié.** Aucune fiche ne réunit une adresse, des horaires et des produits confirmés par deux sources indépendantes et actuelles. Le groupe de cinq n'est donc pas atteint. La descente de la règle 41.d reprend à Châtellerault lors d'une passe suivante, avec l'annuaire Bienvenue à la Ferme de la Vienne et la page de la Ville à lire.
+
+**Pistes non publiées** (anonymes) :
+- Châtellerault (86), exploitation agricole du registre (vente au public déclarée), point de vente non confirmé ; déblocage : site ou page de l'exploitation avec adresse et horaires, et un second recoupement.
+- Châtellerault (86), Biocoop « Le Pois Tout Vert », magasin à La Désirée, adresse contradictoire entre sources (5 ou 6 rue de la Désirée) ; déblocage : page biocoop.fr ou du magasin.
+- Châtellerault (86), Ferme des Trois Cheminées, visites à la ferme ; déblocage : vente directe publiée par la ferme.
+- Châtellerault (86), Ferme-auberge La Blonnerie ; déblocage : horaires et produits du point de vente, séparés du restaurant (règle 2).
+
+**Fiches écartées pour doute sur une personne.** Châtellerault (86) : une exploitation agricole du registre désignée par le nom d'un exploitant, non nommée, non publiée.
+
+**Contradictions consignées (règle 5).** Adresse du magasin Biocoop « Le Pois Tout Vert » à Châtellerault : Dupleix (annuaire) contre La Désirée (autres sources) ; marché de producteurs : mentionné par l'agenda, non confirmé par la Ville.
+
+**Point d'arrêt.** Passe suivante : Vienne (86) reste ouverte, Châtellerault reprise : page de la Ville pour le marché, annuaire Bienvenue à la Ferme de la Vienne, et sites des exploitations pour horaires et produits.
+
+**Publication.** Seule cette note est ajoutée au README ; aucune fiche, image, donnée ni code touchés ; total inchangé : 1 309 fiches.
