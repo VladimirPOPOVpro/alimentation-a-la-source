@@ -60946,3 +60946,26 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : Haute-Garonne (31) reste ouverte ; Muret reprise avec la page marchés de la Ville dès que muret.fr répond (sinon le site de l'office de tourisme) et le site de l'enseigne Biocoop. Si Muret et Plaisance-du-Touch ne rendent toujours pas cinq points vérifiables, descente à Cugnaux (règle 247 : compter les communes éprouvées, borne de douze).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 2 décembre 2026, 09 h 45 (mode 2, Haute-Garonne (31) : Cugnaux sondée, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucun email à envoyer.
+
+**Secteur.** Haute-Garonne (31) reste ouverte ; descente à Cugnaux selon le point d'arrêt de la passe de 08 h 45 (Muret et Plaisance-du-Touch non tranchées).
+
+**Recherche sur Cugnaux.**
+- Registre Agence Bio, Haute-Garonne, première page lue (100 opérateurs sur 2 858) : aucun opérateur à Cugnaux sur cette page ; pagination non poursuivie (règle 248).
+- Site de la commune (cugnaux.fr, joignable) : aucune rubrique marchés ni liste de producteurs repérée sur la page d'accueil.
+- Registre des entreprises : la requête « Cugnaux » ne rend aucun établissement pertinent.
+
+**Vérifié.** Aucune fiche retenue : aucun commerce de vente directe vérifiable à Cugnaux ce jour.
+
+**Fiches écartées pour doute sur une personne.** Aucune.
+
+**Pistes non publiées.** Aucune nouvelle piste.
+
+**Contradictions consignées (règle 5).** Aucune.
+
+**Point d'arrêt.** Passe suivante : recalculer le classement (règle 41) ; Muret et Plaisance-du-Touch restent sondées ; Cugnaux à reprendre avec la pagination complète du registre Agence Bio si la commune reste la plus peuplée sans fiche.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
