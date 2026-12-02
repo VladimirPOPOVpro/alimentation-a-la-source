@@ -61201,3 +61201,27 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : Bas-Rhin (67) reste ouvert (la passe précédente visait la Haute-Garonne). Schiltigheim reprise seulement si la page marchés de la Ville ou la carte de l'Eurométropole est lisible ; sinon descente à la commune suivante du 67 sans fiche par population, selon la règle 247.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 2 décembre 2026 (planifiée, mode 2, Savoie (73) : Chambéry écartée, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucun courriel à envoyer. Compteurs inchangés : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c, 93, 177 et 247.** Métropole seule, dénominateur national, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. La passe précédente visait le Bas-Rhin (Grand Est) : cette région est écartée par la règle 41.c. Départements clos ou épuisés écartés (Nord, Oise, Haute-Garonne, Hérault, Val-de-Marne, Seine-Saint-Denis, Pas-de-Calais, Somme). Retenu : **Savoie (73, Auvergne-Rhône-Alpes)**, déficit ≈ 3,5.
+
+**Commune (règle 41.d).** Chambéry (73000) a déjà des fiches (marché du jeudi, deux Biocoop, une brasserie) : elle est passée. La plus peuplée de la Savoie sans aucune fiche est **Aix-les-Bains (73100)**.
+
+**Ce qui a été lu cette passe.**
+- Registre Agence Bio, Savoie, première page (cent opérateurs). Beaucoup d'entrées sont des particuliers déclarant une activité de production ou de préparation : elles relèvent de la règle 3 du registre des personnes et ne sont pas nommées ici. Les entrées de dénomination commerciale identifiable à Aix-les-Bains n'ont pas été relues au-delà de cette page.
+- Aucune source d'Aix-les-Bains n'a été ouverte cette passe : ni le site de la Ville (rubrique marchés), ni l'office de tourisme, ni les producteurs.
+
+**Vérifié.** Rien. Aucune fiche d'Aix-les-Bains n'atteint deux sources indépendantes et une activité confirmée au registre ; la règle 52 interdit de publier une zone partielle.
+
+**Fiches écartées pour doute sur une personne.** Aucune fiche retenue ; les entrées de particuliers du registre Agence Bio ne sont pas des pistes de commerce.
+
+**Pistes non publiées** (anonymes) : Aix-les-Bains (73), commune la plus peuplée de la Savoie sans fiche, à sonder (marché, office de tourisme, magasins bio et de producteurs) ; Savoie, pages « producteurs » de la Chambre d'agriculture, à relire.
+
+**Contradictions consignées (règle 5).** Aucune.
+
+**Point d'arrêt.** Passe suivante : la Savoie reste ouverte au titre du déficit, puisque la région Auvergne-Rhône-Alpes n'est pas celle de la dernière passe. Aix-les-Bains est reprise en priorité, par le site de la Ville et l'office de tourisme. Si elle ne rend pas cinq fiches vérifiables, descente à la commune suivante de la Savoie sans fiche (règle 247).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
