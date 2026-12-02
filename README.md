@@ -61043,3 +61043,30 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : Somme (80) reste ouverte (Hauts-de-France, pas de réserve 41.c). Péronne à reprendre avec le site de la Ville ; à défaut, descente à Corbie (5 982 habitants), puis Montdidier (5 935), selon la règle 41.d et le compte des communes éprouvées de la règle 247.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 2 décembre 2026 (Corse-du-Sud (2A) : Ajaccio sondée, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucun email à envoyer.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. La passe précédente visait les Hauts-de-France (Somme) : la région est écartée par la réserve 41.c. Le 2A n'a aucune fiche publiée ; son déficit est le premier éligible hors Hauts-de-France et hors départements clos (Nord, Oise, Loire, Savoie, Haute-Corse, Calvados, Hérault, Ille-et-Vilaine, Seine-Saint-Denis, Yvelines, Vienne, Haute-Marne, Haute-Garonne, Eure-et-Loir). **Retenu : Corse-du-Sud (2A), déficit ≈ 3,2.** Commune selon la règle 41.d : Ajaccio (76 320 habitants), sans fiche.
+
+**Recherche sur Ajaccio.**
+- Registre Agence Bio, Corse-du-Sud, première page lue (100 opérateurs). Les entrées domiciliées à Ajaccio sont des grandes surfaces, un grossiste, un atelier d'urbanisme, un organisme public ou une société sans vente aux particuliers : aucune exploitation ni commerce de vente directe identifiable. Les pages suivantes du registre n'ont pas été lues.
+- Recherche web : deux marchés sont signalés (place Abbatucci, et le marché central au boulevard du Roi-Jérôme). Les fiches régionales de Visit Corsica donnent l'adresse et une description (fruits, légumes, fromages, charcuterie), mais aucune source municipale ni de l'office de tourisme ne donne de jours et horaires vérifiables pour un marché de producteurs. Le site de l'office a été ouvert ; son bloc d'horaires n'est pas rattaché à un marché précis, donc non retenu.
+- Annuaire participatif de marchés : quatre marchés pour Ajaccio, sans horaires fiables.
+- Halle Gourmande : espace municipal ouvert en 2020 sur la place Campinchi. Aucune source récente ne confirme qu'elle est encore ouverte aux producteurs.
+
+**Vérifié.** Aucune fiche retenue : pas de groupe de cinq commerces de vente directe vérifiables sur deux sources à Ajaccio ce jour.
+
+**Pistes non publiées** (anonymes) :
+- Ajaccio (2A), magasin de producteurs du quartier Saint-Joseph : une seule source indépendante (annuaire Que Choisir, adresse et « magasin de producteurs » concordants), horaires du répertoire (lundi au samedi, 9 h 30 – 18 h) non confirmés par le commerce, téléphone de l'annuaire seul. **Déblocage** : horaires et téléphone publiés par le commerce lui-même, ou une seconde source.
+- Ajaccio (2A), marché central et marché de la place Abbatucci : adresses et jours signalés par l'agence régionale du tourisme et un guide, sans horaire officiel. **Déblocage** : page « marchés » de la Ville d'Ajaccio ou fiche de l'office de tourisme qui nomme les producteurs.
+- Ajaccio (2A), Halle Gourmande : projet municipal de 2020, aucun état actuel. **Déblocage** : confirmation d'ouverture par la Ville.
+
+**Fiches écartées pour doute sur une personne.** Aucune.
+
+**Contradictions consignées (règle 5).** Aucune.
+
+**Point d'arrêt.** Passe suivante : la Corse-du-Sud reste ouverte. Ajaccio ne se reprend qu'avec une source municipale ou de l'office qui nomme des producteurs, conformément à la note précédente. À défaut, descente à Porto-Vecchio (11 198 habitants), commune sans fiche à ce jour, selon la règle 41.d.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
