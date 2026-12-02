@@ -60969,3 +60969,26 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : recalculer le classement (règle 41) ; Muret et Plaisance-du-Touch restent sondées ; Cugnaux à reprendre avec la pagination complète du registre Agence Bio si la commune reste la plus peuplée sans fiche.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 2 décembre 2026, 11 h (mode 2, Somme (80) : Albert sondée, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucun email à envoyer.
+
+**Secteur, règles 41, 41.c, 93, 177 et 247.** Métropole seule, dénominateur national, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr` (34 969 communes). Réserve 41.c : la passe précédente visait l'Occitanie (Haute-Garonne), région seule écartée ; Hauts-de-France et Grand Est restent ouverts. Clos ou épuisés écartés : Nord (59), Oise (60), Loire (42), Savoie (73), Haute-Corse (2B), Calvados (14), Hérault (34), Ille-et-Vilaine (35), Seine-Saint-Denis (93), Yvelines (78), Vienne (86), Haute-Marne (52). Retenu : **Somme (80, Hauts-de-France, déficit ≈ 2,74, 8 fiches)**. Commune selon la règle 41.d : Amiens et Abbeville ont déjà des fiches ; commune la plus peuplée sans fiche : **Albert** (9 521 habitants).
+
+**Recherche sur Albert.**
+- Registre Agence Bio, Somme, six pages lues (2 696 entrées) : sept opérateurs à Albert, dont des enseignes de grande distribution, une pharmacie, un distributeur en gros et une préparation sans vente au public. Aucune exploitation agricole ni commerce de vente directe identifiable.
+- Site de la Ville (ville-albert.fr, joignable) : aucune rubrique marché ni liste de producteurs ; seules les permanences des élus et l'agenda culturel sont publiés.
+- Recherche web : aucune source indépendante ne signale de marché de producteurs ni de magasin de produits locaux à Albert. Les répertoires qui citent le code postal 80300 renvoient à des points de vente situés hors de la commune.
+
+**Vérifié.** Aucune fiche retenue : zéro commerce de vente directe vérifiable à Albert ce jour, donc aucun groupe de cinq.
+
+**Fiches écartées pour doute sur une personne.** Aucune fiche rejetée pour ce motif lors de cette passe.
+
+**Pistes non publiées** (anonymes) : Montdidier (80), une exploitation maraîchère en GAEC inscrite au registre Agence Bio avec vente aux particuliers, à instruire (site, adresse, horaires) ; Montdidier (80), un producteur de plantes aromatiques inscrit sous un nom de personne physique, écarté pour doute sur une personne et non rouvert ; Montdidier (80), une brûlerie de café relevée au registre, hors sujet (commerce de détail non alimentaire au sens du site, à confirmer).
+
+**Contradictions consignées (règle 5).** Aucune.
+
+**Point d'arrêt.** Passe suivante : Somme (80) reste ouverte (règle 41.c : le département n'est pas la région de la passe précédente, mais la commune d'Albert est épuisée au titre de la règle 41.d). Commune suivante par population sans fiche : **Péronne** (7 090 habitants), puis Corbie (5 982) et Montdidier (5 935) ; Montdidier se sonde d'abord à partir des pistes ci-dessus. Le groupe de cinq reste à atteindre sur une seule commune ou agglomération avant toute publication.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
