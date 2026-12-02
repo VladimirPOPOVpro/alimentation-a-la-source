@@ -61225,3 +61225,31 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : la Savoie reste ouverte au titre du déficit, puisque la région Auvergne-Rhône-Alpes n'est pas celle de la dernière passe. Aix-les-Bains est reprise en priorité, par le site de la Ville et l'office de tourisme. Si elle ne rend pas cinq fiches vérifiables, descente à la commune suivante de la Savoie sans fiche (règle 247).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 2 décembre 2026, 21 h 45 (mode 2, Savoie (73) : Aix-les-Bains sondée, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucun courriel à envoyer. Compteurs inchangés : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur.** Population `geo.api.gouv.fr` et 1 310 fiches comptées sur le code postal. Savoie (73) retenue comme à la passe précédente, puisque Auvergne-Rhône-Alpes n'a pas été visée depuis. Commune : Aix-les-Bains (73100), la plus peuplée de la Savoie sans fiche (Chambéry, déjà couverte, est passée).
+
+**Ce qui a été lu cette passe.**
+- Registre Agence Bio, Savoie, les trois pages (843 opérateurs) : à Aix-les-Bains, des entrées de distribution et de préparation dont la plupart ne sont pas des commerces de vente au public, et une enseigne de magasin bio (Bio C'Bon) sans adresse ni horaires vérifiés.
+- Site de l'office de tourisme Aix Riviera des Alpes, fiche « Marché Aix-les-Bains » : marché couvert, place Clemenceau, producteurs et petits commerçants alimentaires le mercredi et le samedi matin (ouverture à 7 h), téléphone et office de tourisme cités.
+- Annuaire SSALSa (janvier 2025, PDF lu en entier) : Aix-les-Bains y apparaît pour un marché et un marché couvert, une épicerie de produits locaux rue de Chambéry et des producteurs en vente directe. Les colonnes du PDF ne relient pas proprement chaque enseigne à sa commune ; l'annuaire n'est pas assez précis pour tout publier.
+- Recherches web : Bio C'Bon répond à Aix-en-Provence, pas à Aix-les-Bains ; la Ferme de la Thuile est à La Thuile (73190), hors commune, et son statut bio n'est pas confirmé.
+
+**Vérifié.** Un seul point : le marché couvert d'Aix-les-Bains (source officielle, office de tourisme). Insuffisant : la règle 52 n'autorise pas une zone partielle, et le groupement reste à cinq fiches.
+
+**Fiches écartées pour doute sur une personne.** Une épicerie de produits locaux rue de Chambéry, de l'annuaire SSALSa, dont l'enseigne comporte un prénom : écartée (commune Aix-les-Bains, catégorie épicerie, motif : doute sur une personne). Ne se rouvre pas.
+
+**Pistes non publiées** (anonymes) :
+- Aix-les-Bains (73) : marché couvert, point vérifié, à garder pour la reprise ; compléter par quatre points.
+- Aix-les-Bains (73) : Bio C'Bon, présent au registre Agence Bio, aucune adresse ni horaire vérifié à sonder (le site officiel de l'enseigne).
+- Grésy-sur-Aix (73100), commune voisine : magasin Biocoop (rue Boucher de la Ruppelle) et magasin de producteurs « À la croisée de nos fermes » à sonder, par la règle 52 (même intercommunalité, à confirmer).
+- Ferme caprine de La Thuile (73190) : statut bio non confirmé, hors commune ; à sonder seulement si une passe vise La Thuile.
+
+**Contradictions consignées (règle 5).** Aucune.
+
+**Point d'arrêt.** Passe suivante : Aix-les-Bains reste la commune visée (Savoie au titre du déficit). Reprendre le marché couvert, chercher la fiche Biocoop et les points de Grésy-sur-Aix au site du magasin et au site de l'enseigne ; si la commune ne rend pas quatre points, descendre par la règle 247.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
