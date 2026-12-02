@@ -13663,6 +13663,21 @@ Lignes anonymes, écrites à la passe du 8 octobre 2026 (cent quatre-vingt-quatr
   454) ; sa page sur le marché de Vannes a été ouverte avant ses mentions, rien de ce qu'elle porte ne nourrit une
   fiche (règle 252). **Arradon** : le site de la commune n'ouvre aucune connexion.
 
+### Passe autonome du 2 décembre 2026 (Oise, Nogent-sur-Oise sondée) : aucune publication
+
+**Mode.** Backlog vide : mode 2. Aucune demande, aucun email.
+
+**Classement, règle 41.** Outre-mer écarté. Le Nord (59) reste en tête mais porte son point d'arrêt (passe précédente : ne pas reprendre sans source datée). Haute-Garonne écartée (passe précédente, règle 41.c). Retenu : l'Oise (60), déficit 3,8.
+
+**Commune, règle 41.d.** Beauvais, Compiègne et Creil ont déjà des fiches ; la plus peuplée sans fiche est Nogent-sur-Oise (21 907 habitants).
+- Recherche web : aucun producteur, AMAP ni magasin de producteurs vérifiable dans la commune. Deux marchés recensés par un annuaire participatif, sans jours ni horaires ; producteurs listés à plus de 20 km.
+- Site officiel de la Ville (nogentsuroise.fr) : marché forain en délégation de service public, sans jours ni horaires lisibles dans les extraits.
+- Registre Agence Bio, Oise, première centaine de résultats : aucun opérateur de vente directe à Nogent-sur-Oise.
+
+**Pourquoi rien n'est publié.** Aucune fiche vérifiable à Nogent-sur-Oise, et la descente vers Senlis, Crépy-en-Valois ou Montataire n'a pas été faite dans cette passe. Point d'arrêt : reprendre Nogent-sur-Oise quand le marché forain publie jours, horaires et exposants.
+
+**Fiches écartées pour doute sur une personne** : aucune cette passe.
+
 ### Passe autonome du 2 décembre 2026 (Nord visé, Wattrelos resondée sur le site de la Ville et sur le web) : aucune publication
 
 **Mode.** Le backlog était vide : mode 2, enrichissement de la couverture. Aucune demande, aucun email.
