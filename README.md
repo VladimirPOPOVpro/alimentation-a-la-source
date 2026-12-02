@@ -61138,3 +61138,24 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : la Somme reste ouverte (région non visée deux passes de suite). Péronne est éprouvée et ne se rouvre que sur un déblocage nommé ; la descente suit la règle 247 vers Corbie, puis Montdidier.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 2 décembre 2026, 17 h 45 (mode 2, Bas-Rhin (67) : Schiltigheim sondée, rien publié)
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Départements exclus du classement : les clos de la note de 23 h (dont le Nord, l'Hérault, la Haute-Garonne), les Hauts-de-France visés par les passes précédentes (règle 41.c), et le Val-de-Marne (94), dont les douze communes éprouvées ont atteint la borne de la règle 247 sans fiche. Retenu : **Bas-Rhin (67)**, déficit ≈ 4,0.
+
+**Commune (règle 41.d).** Strasbourg, Haguenau, Obernai et Erstein ont déjà des fiches. La plus peuplée du 67 sans aucune fiche est **Schiltigheim (67300)**.
+
+**Ce qui a été lu cette passe.**
+- Registre Agence Bio, première page du 67 (cent opérateurs) : les entrées de Schiltigheim sont des transformateurs ou grossistes, aucune vente au détail vérifiée.
+- Recherche web : ni horaires de marché ni liste de producteurs propre à Schiltigheim n'apparaissent. Deux pistes seulement, non vérifiées : un magasin bio coopératif (route de Bischwiller, source annuaire) et une halle couverte (rue Principale, source annuaire).
+- La carte interactive de l'Eurométropole de Strasbourg est la source à ouvrir en premier, puisqu'elle recense les marchés, magasins de producteurs et ventes à la ferme avec horaires.
+
+**Pourquoi rien n'est publié.** Aucune fiche de Schiltigheim ne réunit deux sources indépendantes et actuelles, et aucune n'atteint cinq fiches complètes sur la commune (règle 52 : pas de passe partielle).
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Pistes non publiées** (anonymes) : Schiltigheim (67), magasin bio coopératif et halle couverte, à vérifier sur les sites de la Ville et de l'Eurométropole.
+
+**Point d'arrêt.** Passe suivante : ouvrir la carte de l'Eurométropole et le site de la Ville de Schiltigheim. Si la commune ne rend pas cinq fiches vérifiables, descente à la commune suivante du 67 sans fiche, selon la règle 247.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
