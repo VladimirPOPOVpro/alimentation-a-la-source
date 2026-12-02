@@ -61281,3 +61281,41 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : Finistère reste ouvert (région non visée la veille à 22 h 50, la réserve 41.c ne bloque donc pas la descente). Reprendre Concarneau à la page de la Ville et au site des deux Biocoop ; si elle ne rend pas cinq points vérifiables, descendre au suivant du 29 sans fiche par population (Landerneau, 16 363 habitants, cité dans la note de Concarneau de la passe du 12 novembre), selon la règle 247.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 2 décembre 2026, 23 h 45 (mode 2, Ariège (09) : Foix reprise, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucun courriel à envoyer. Compteurs inchangés : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c, 93, 177 et 247.** Métropole seule, dénominateur national (1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`, 34 969 communes). Réserve 41.c : la passe précédente (22 h 50) visait le Finistère (Bretagne), région exclue pour cette passe. Clos ou épuisés, écartés comme à la passe précédente : Nord, Haute-Garonne, Oise, Loire, Isère, Savoie, Hérault, Calvados, Seine-Saint-Denis, Val-de-Marne, Yvelines, Vienne, Haute-Marne, Haute-Corse, Corse-du-Sud, Alpes-de-Haute-Provence, Eure-et-Loir, Landes, Ille-et-Vilaine, Seine-Maritime, Charente-Maritime, Loiret, Bas-Rhin, Seine-et-Marne, Dordogne. Déficit le plus fort après ces retraits : **Ariège (09, Occitanie, déficit ≈ 2,96, 0 fiche)**, devant la Somme (80, ≈ 2,74) et le Cantal (15, ≈ 2,74).
+
+**Point d'arrêt de 22 h 50 : tranché autrement.** La note de 22 h 50 demandait de reprendre le Finistère. La règle 41.c l'interdit : la passe de 22 h 50 visait le Finistère lui-même, donc la région ne peut pas être visée à la passe suivante. La règle 41.c l'emporte sur le point d'arrêt, qui ne la prévoyait pas.
+
+**Commune, règles 41.d et 247.** Pamiers (16 473 habitants), la plus peuplée de l'Ariège sans fiche, a été sondée le 10 novembre et reste sans fiche ; la descente est sur **Foix** (9 934 habitants), déjà ouverte depuis la passe du 1er décembre. Commune suivante par population si Foix ne rend pas quatre points : Saint-Girons (6 008 habitants).
+
+**Ce qui a été lu cette passe.**
+- Office de tourisme Ariège Pyrénées : marché du vendredi (Halle aux grains, Halle Saint-Volusien, allées de Villote, place Violet) et marché du mardi (Halle aux grains), tous deux à 7 h 30–13 h 30 selon la fiche officielle et la note de la Ville ; un site touristique donne 8 h–13 h pour le vendredi.
+- Registre des établissements : BIOCOOP MIRABELLE, 20 rue Saint-Vincent, établissement actif ; à l'avenue du Général-Leclerc, un établissement actif sous une autre raison sociale (« La Bio du Château »), que l'office de tourisme cite comme le magasin « Le Coing Bio ».
+- Géocodage BAN : 20 rue Saint-Vincent (lon 1,608979, lat 42,964639, score 0,96) ; avenue du Général-Leclerc (lon 1,608417, lat 42,974062, score 0,97).
+- Brasserie La Bonne Foix : bières brassées à Foix, vendues en bouteilles et en fûts (office de tourisme, site tourisme Occitanie) ; adresse de l'atelier et heures de vente non lues.
+- Ferme du Vignoble (Foix) : vente à la propriété, une seule source.
+- Chocolaterie artisanale à Foix : boutique et vente en ligne signalées ; horaires non trouvés.
+- Fromageries de Montégut-Plantaurel, du Fossat et de Lacave : hors Foix, non retenues.
+
+**Vérifié.** Rien publié. Aucune fiche de Foix n'atteint deux sources indépendantes avec horaires confirmés, et la règle 52 n'autorise à compléter qu'à partir de quatre points vérifiables : Foix en rend au plus trois. Le registre confirme seulement l'activité des deux magasins ; leurs horaires restent contradictoires.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Pistes non publiées** (anonymes) :
+- Foix (09) : Biocoop rue Saint-Vincent, actif au registre et géocodé ; déblocage = horaires lus sur le site de l'enseigne ou confirmés par le magasin.
+- Foix (09) : Biocoop avenue du Général-Leclerc (enseigne citée par l'office, raison sociale différente au registre) ; déblocage = horaires et raison sociale confirmés.
+- Foix (09) : marché du vendredi, deux sources officielles concordantes sur le lieu ; déblocage = horaires tranchés (7 h 30 ou 8 h) et liste de producteurs publiée par la Ville.
+- Foix (09) : marché du mardi, une seule source ; déblocage = deuxième source municipale ou officielle.
+- Foix (09) : brasserie La Bonne Foix ; déblocage = adresse de l'atelier et vente au public confirmées.
+- Foix (09) : Ferme du Vignoble ; déblocage = deuxième source.
+- Foix (09) : chocolaterie artisanale ; déblocage = horaires de la boutique.
+
+**Contradictions consignées (règle 5).** Horaires des deux Biocoop de Foix (annuaires contre annuaires) ; raison sociale de l'établissement avenue du Général-Leclerc (enseigne « Le Coing Bio » contre « La Bio du Château » au registre) ; horaires du marché du vendredi (7 h 30 contre 8 h). Non tranchées faute de source du commerce ou de la commune.
+
+**Point d'arrêt.** Ariège reste ouvert : Occitanie n'est pas la région de la passe précédente. Reprendre Foix : horaires des deux Biocoop sur les sites des enseignes ; page de la Ville pour le marché du vendredi ; une deuxième source pour le marché du mardi. Si Foix ne rend pas quatre points vérifiables, descendre à Saint-Girons selon la règle 247 (borne de douze communes, Pamiers et Foix déjà comptées).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
