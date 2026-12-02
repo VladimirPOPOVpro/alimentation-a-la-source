@@ -61319,3 +61319,29 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Ariège reste ouvert : Occitanie n'est pas la région de la passe précédente. Reprendre Foix : horaires des deux Biocoop sur les sites des enseignes ; page de la Ville pour le marché du vendredi ; une deuxième source pour le marché du mardi. Si Foix ne rend pas quatre points vérifiables, descendre à Saint-Girons selon la règle 247 (borne de douze communes, Pamiers et Foix déjà comptées).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 3 décembre 2026 (planifiée, mode 2, Somme (80) : Albert sondée, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucun courriel à envoyer. Compteurs inchangés : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c, 93 et 177.** Métropole seule, dénominateur national (1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`). Réserve 41.c : la passe précédente (23 h 45) visait l'Ariège (Occitanie), région exclue. Outre-mer écarté (règles 93 et 177). Clos ou épuisés, écartés comme aux passes précédentes. Retenu : **Somme (80, Hauts-de-France)**, déficit ≈ 2,7, devant le Cantal. Somme encore ouverte au titre du déficit, la région n'ayant pas été visée depuis la passe de 22 h 50 du 2 décembre.
+
+**Commune, règles 41.d et 247.** Commune visée : **Albert (80300)**, la plus peuplée de la Somme sans fiche hors les communes déjà ouvertes (Amiens, Abbeville, Longpré-les-Corps-Saints). Sondée cette passe.
+
+**Ce qui a été lu cette passe.**
+- Recherche web, Albert : une seule enseigne bio identifiée (magasin de type La Vie Claire, rue Birmingham), horaires contradictoires entre deux annuaires ; aucun Biocoop à Albert ; aucun marché de producteurs trouvé sur une source officielle. La mairie d'Albert n'a pas été lue (son site n'a pas été ouvert cette passe).
+- Recherche web, Péronne (commune suivante, non sondée à fond) : un jour de marché signalé par un site participatif, sans horaires ; un magasin bio ; aucune source officielle lue.
+
+**Vérifié.** Rien. Aucune fiche d'Albert n'atteint deux sources indépendantes avec horaires confirmés, et la règle 52 n'autorise pas une zone partielle.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Pistes non publiées** (anonymes) :
+- Albert (80) : marché, déblocage = page de la Ville d'Albert (site municipal, rubrique marchés) et horaires confirmés ; magasin bio de la rue Birmingham, déblocage = horaires tranchés sur le site du magasin ou de son enseigne.
+- Péronne (80) : marché hebdomadaire, déblocage = jour et horaires sur une source municipale ; magasin bio de la rue d'Athènes, à confirmer comme magasin de vrac ou supermarché bio (règle 40).
+
+**Contradictions consignées (règle 5).** Horaires du magasin bio d'Albert (annuaire contre annuaire, lundi ouvert contre lundi fermé). Non tranchées faute de source du commerce.
+
+**Point d'arrêt.** Passe suivante : Somme reste ouverte au titre du déficit (région non visée la veille). Reprendre Albert par le site de la Ville (marchés) et celui de l'office de tourisme de la Somme ; si la commune ne rend pas quatre points vérifiables, descendre à Péronne selon la règle 247.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
