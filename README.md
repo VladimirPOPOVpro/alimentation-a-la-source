@@ -61253,3 +61253,31 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : Aix-les-Bains reste la commune visée (Savoie au titre du déficit). Reprendre le marché couvert, chercher la fiche Biocoop et les points de Grésy-sur-Aix au site du magasin et au site de l'enseigne ; si la commune ne rend pas quatre points, descendre par la règle 247.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 2 décembre 2026, 22 h 50 (mode 2, Finistère (29) : descente de Quimper vers Concarneau, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucun courriel à envoyer. Compteurs inchangés : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c, 93, 177 et 247.** Métropole seule, dénominateur national (1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`, 34 969 communes). Réserve 41.c : la passe précédente (21 h 45) visait la Savoie (Auvergne-Rhône-Alpes), région exclue. Clos ou épuisés, écartés : Nord, Haute-Garonne, Oise, Loire, Isère, Savoie, Hérault, Calvados, Seine-Saint-Denis, Val-de-Marne, Yvelines, Vienne, Haute-Marne, Haute-Corse, Corse-du-Sud, Alpes-de-Haute-Provence, Eure-et-Loir, Landes, Ille-et-Vilaine, Seine-Maritime, Charente-Maritime, Loiret, Bas-Rhin, Seine-et-Marne, Dordogne. Déficit le plus fort après ces retraits : **Finistère (29, Bretagne, déficit ≈ 2,73, 15 fiches)**, région non visée la veille. Le Territoire de Belfort (90, ≈ 2,67) a été sondé cette passe par erreur, avant que le classement ne soit relu : il reste en « Pistes non publiées ».
+
+**Commune, règles 41.d et 247.** Descente déjà ouverte : Quimper (29000) a été éprouvée aux passes du 10 novembre et du 2 décembre 00 h 45, sans cinq points vérifiables. Cette passe ne la reprend pas sans source nouvelle ; la descente passe à **Concarneau (29900, 20 845 habitants)**, déjà sondée le 12 novembre, dont les pistes ont été relues ici.
+
+**Ce qui a été lu cette passe.**
+- Quimper, magasins Biocoop : deux enseignes annoncées (allée de Tréqueffelec, rue de la Providence), horaires divergents selon quatre annuaires. Site du magasin non lu faute de réponse ; rien d'assez sûr pour une fiche.
+- Concarneau : marché de producteurs de la brasserie Tri Martolod (zone de Colguen), présenté le mercredi de 18 h à 20 h d'avril à décembre, avec un calendrier mensuel qui diverge entre deux sources (jours-de-marche, tourisme Bretagne). Deux magasins Biocoop (Konkar'bio) sans horaires confirmés. Marché couvert place Jean-Jaurès : aucun horaire ni liste de producteurs trouvés.
+- Territoire de Belfort (hors formule, pour les passes suivantes du 90) : Biocoop du centre-ville (avenue du Maréchal-Foch) confirmé par deux annuaires et le certificat Ecocert, horaires divergents ; marché des Vosges (halle couverte, produits de bouche, jeudi et dimanche matin, office de tourisme) ; marché des Résidences (mercredi matin, deux sources) ; marché Fréry (jours contradictoires entre l'annuaire participatif et le magazine municipal 2026, PDF municipal non lisible ici). Quatre entrées du registre Agence Bio au patronyme d'une personne : écartées pour doute sur une personne, ne se rouvrent pas.
+
+**Vérifié.** Rien pour Concarneau : aucune fiche n'atteint deux sources indépendantes avec horaires confirmés, et la règle 52 interdit une zone partielle. Rien pour Quimper cette passe.
+
+**Fiches écartées pour doute sur une personne.** Quatre entrées du registre Agence Bio pour le 90 (Territoire de Belfort), au patronyme d'une personne, et deux entrées de Concarneau signalées dans la passe du 12 novembre. Non reprises.
+
+**Pistes non publiées** (anonymes) :
+- Quimper (29) : Biocoop centre, horaires à lire sur le site du magasin ; halle Saint-François, photo thématique libre de droits et produits à compléter.
+- Concarneau (29) : marché de producteurs Tri Martolod, déblocage = calendrier confirmé par la brasserie ou l'office de tourisme ; Biocoop Konkar'bio (deux magasins), déblocage = horaires et adresse vérifiés sur le site de l'enseigne ; marché couvert, déblocage = page officielle de la Ville.
+- Territoire de Belfort (90) : Biocoop centre-ville, déblocage = horaires du magasin ; marché des Vosges, déblocage = liste de produits ; marché des Résidences, déblocage = produits et jour confirmés par une source municipale ; marché Fréry, déblocage = jour et horaires du magazine municipal 2026 lisibles. La passe qui reprendra le 90 devra d'abord revérifier son déficit.
+
+**Contradictions consignées (règle 5).** Horaires des Biocoop de Quimper et de Belfort (annuaires contre annuaires). Jours du marché Fréry à Belfort (annuaire contre magazine municipal). Calendrier du marché Tri Martolod à Concarneau (deux sources). Non tranchées faute de source du commerce ou de la commune.
+
+**Point d'arrêt.** Passe suivante : Finistère reste ouvert (région non visée la veille à 22 h 50, la réserve 41.c ne bloque donc pas la descente). Reprendre Concarneau à la page de la Ville et au site des deux Biocoop ; si elle ne rend pas cinq points vérifiables, descendre au suivant du 29 sans fiche par population (Landerneau, 16 363 habitants, cité dans la note de Concarneau de la passe du 12 novembre), selon la règle 247.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
