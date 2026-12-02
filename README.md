@@ -60848,3 +60848,30 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : Haute-Garonne (31) reste ouverte, Muret reprise avec la page officielle de la Ville pour les marchés et le site de l'enseigne Biocoop ; à défaut de cinq points vérifiables, descente à Plaisance-du-Touch (21 079 habitants), puis Cugnaux, la règle 41.d s'appliquant.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 2 décembre 2026, 05 h 45 (mode 2, Haute-Garonne (31) : Muret reprise, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». La demande en_cours (ajout, Var) reste inchangée.
+
+**Secteur, règles 41, 41.c et 41.d.** Métropole seule, 1 310 fiches. Réserve 41.c : la passe précédente visait l'Oise (Hauts-de-France), région exclue. Le département de plus grand déficit hors Hauts-de-France est la Haute-Garonne (31, déficit ≈ 4,0, 24 fiches), déjà sondée deux passes plus tôt. Commune la plus peuplée sans fiche : Muret, reprise selon le point d'arrêt de la passe de 03 h 45.
+
+**Ce qui a été lu.**
+- Site de la Ville de Muret et site du magasin : injoignables depuis cet environnement (aucune réponse).
+- Recherche web, marchés de Muret : une seule source chiffrée, une fiche Cirkwi (mise à jour le 1er juillet 2026) indiquant un marché le mardi de 8 h à 13 h ; un agrégateur (jours-de-marche.fr) recense des marchés sans horaires confirmés. Aucune page municipale ni de l'office de tourisme du Muretain lue : non retenu.
+- Recherche web, producteur en vente directe de farines de Muret : aucune trace de boutique ou d'horaire de vente vérifiable ; reste non retenu.
+- Magasin Biocoop de Muret : seul un annuaire participatif donne des horaires (9 h 30 à 19 h 30, dimanche fermé), signalé comme pouvant être périmé ; le site de l'enseigne n'a pas pu être lu. Non retenu faute de source officielle.
+
+**Pourquoi rien n'est publié.** Aucune fiche de Muret ne réunit une source officielle lisible et deux sources indépendantes à jour. Le groupe de cinq n'est pas atteint.
+
+**Pistes non publiées** (anonymes, Haute-Garonne) :
+- Muret (31), marché de plein vent (mardi selon la fiche Cirkwi, horaires non confirmés) : déblocage = page officielle de la Ville ou de l'office de tourisme du Muretain avec jours et horaires.
+- Muret (31), producteur en vente directe (farines) : déblocage = horaire de vente publié par le producteur.
+- Muret (31), magasin bio d'enseigne : déblocage = horaires lus sur le site de l'enseigne.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Contradictions consignées (règle 5).** Jour du marché de Muret : mardi (Cirkwi, agrégateurs) contre samedi (note du 1er décembre). Non tranché faute de source municipale lisible.
+
+**Point d'arrêt.** Passe suivante : si Muret ne rend toujours pas cinq points vérifiables, descente à Plaisance-du-Touch (21 079 habitants) puis Cugnaux, règle 41.d, et le dire dans le compte rendu. Lire la page marchés de la Ville dès qu'elle est joignable.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
