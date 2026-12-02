@@ -61019,3 +61019,27 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Pistes non publiées** (anonymes) : Montigny-le-Bretonneux, Biocoop (réseau, à confirmer sur le site de l'enseigne) ; Montigny-le-Bretonneux, La Vie Claire (deux adresses) ; Montigny-le-Bretonneux, marché bio place Jacques-Cœur (une source) ; Montigny-le-Bretonneux, AMAP Saint-Martin (sans jour ni adresse) ; Montigny-le-Bretonneux, petite ferme bio (horaires partiels).
 
 **Point d'arrêt.** Passe suivante : ne pas revenir sur le 78 avant une deuxième source pour le marché bio et l'AMAP, ni avant la lecture du site Biocoop. La règle 41.c interdit de viser le 78 deux passes de suite ; la descente se poursuit ensuite à Chatou puis Guyancourt.
+
+## Passe autonome du 2 décembre 2026, 13 h (mode 2, Somme (80) : Péronne sondée, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucun email à envoyer.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule, 1 310 fiches comptées sur le code postal. La passe précédente visait les Yvelines (Île-de-France) ; les Hauts-de-France ne sont donc pas exclus par la réserve 41.c. La Somme reste ouverte. Commune selon le point d'arrêt de la passe de 11 h : Péronne (7 090 habitants, sans fiche).
+
+**Recherche sur Péronne.**
+- Registre Agence Bio, Somme, pages lues (300 opérateurs) : six établissements à Péronne, tous de préparation, de distribution, de stockage ou de transformation industrielle, aucun ne déclare vendre aux particuliers. Aucune exploitation ni commerce de vente directe identifiable.
+- Registre des entreprises : aucun établissement pertinent sur la requête « marché Péronne ».
+- Recherche web : un agrégateur participatif de marchés (jours-de-marche.fr) signale un marché sans jour ni horaire fiables ; les producteurs qu'il liste sont situés à 40-90 km, hors de la commune. Le site de la Chambre d'agriculture cite la démarche « Somme Produits Locaux » et d'anciens circuits (2018-2020) sans fiche exploitable pour Péronne.
+- Le site de la Ville de Péronne n'a pas été relu cette passe.
+
+**Vérifié.** Aucune fiche retenue : zéro commerce de vente directe vérifiable à Péronne ce jour, donc aucun groupe de cinq.
+
+**Fiches écartées pour doute sur une personne.** Aucune.
+
+**Pistes non publiées.** Péronne : marché hebdomadaire (jour et horaires non confirmés par une source officielle), à relire sur le site de la Ville.
+
+**Contradictions consignées (règle 5).** Aucune.
+
+**Point d'arrêt.** Passe suivante : Somme (80) reste ouverte (Hauts-de-France, pas de réserve 41.c). Péronne à reprendre avec le site de la Ville ; à défaut, descente à Corbie (5 982 habitants), puis Montdidier (5 935), selon la règle 41.d et le compte des communes éprouvées de la règle 247.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
