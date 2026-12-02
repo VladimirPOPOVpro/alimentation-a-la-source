@@ -61176,3 +61176,28 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : ouvrir la carte de l'Eurométropole et le site de la Ville de Schiltigheim. Si la commune ne rend pas cinq fiches vérifiables, descente à la commune suivante du 67 sans fiche, selon la règle 247.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 2 décembre 2026, 19 h 45 (mode 2, Bas-Rhin (67) : Schiltigheim resondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». Rien à traiter.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. La passe précédente visait la Haute-Garonne (Occitanie), seule région écartée par la règle 41.c ; le Bas-Rhin (Grand Est) est donc ouvert. Commune selon le point d'arrêt de la passe de 17 h 45 : Schiltigheim (67300), la plus peuplée du 67 sans fiche.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, Bas-Rhin, pagination complète (1 547 opérateurs). À Schiltigheim, dix-neuf entrées : grande distribution, préparations, grossistes, et quelques opérateurs déclarant vendre aux particuliers. Un opérateur porte un nom patronymique d'entreprise individuelle : écarté pour doute sur une personne, non nommé, non publié. Un magasin associatif bio déclare la vente aux particuliers ; aucune adresse ni horaire lisible sur une source indépendante : non retenu.
+- Une boulangerie bio au levain, déclarée aux particuliers au registre, est signalée par un annuaire comme ayant changé de mains ; ses horaires annoncés par l'annuaire sont incohérents. Non retenue.
+- Marché de Schiltigheim : les annuaires se contredisent (un jour de jeudi matin pour l'un, « aucun marché » pour un agrégateur participatif). La page « marchés et paniers » du site de la Ville répond « Page non trouvée » cette passe. Pas de source municipale lisible.
+- Carte de l'Eurométropole : non consultée utilement cette passe (aucune donnée de Schiltigheim extraite).
+- Halle : un annuaire signale « Les Halles du Scilt » (rue Principale) comme halle couverte ; aucune source d'horaires ni de producteurs : non retenue.
+
+**Vérifié.** Aucune fiche retenue : pas cinq points vérifiables à Schiltigheim, et aucune source municipale lisible. Aucune photo sélectionnée. Base inchangée à 1 310 fiches.
+
+**Fiches écartées pour doute sur une personne.** Une (Schiltigheim, registre Agence Bio), notée ici sans nom.
+
+**Pistes non publiées** (anonymes) : Schiltigheim (67), magasin bio associatif, déblocage : adresse et horaires publiés par le magasin ; Schiltigheim (67), boulangerie bio au levain, déblocage : confirmation du nom et de la vente par le commerce ; Schiltigheim (67), marché hebdomadaire, déblocage : page officielle de la Ville lisible avec jour et horaires ; Schiltigheim (67), halle couverte, déblocage : source officielle ou site de la halle.
+
+**Contradictions consignées (règle 5).** Jour du marché de Schiltigheim : jeudi matin (un annuaire) contre aucun marché (un agrégateur participatif). Non tranché faute de source municipale.
+
+**Point d'arrêt.** Passe suivante : Bas-Rhin (67) reste ouvert (la passe précédente visait la Haute-Garonne). Schiltigheim reprise seulement si la page marchés de la Ville ou la carte de l'Eurométropole est lisible ; sinon descente à la commune suivante du 67 sans fiche par population, selon la règle 247.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
