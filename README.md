@@ -61112,3 +61112,29 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : hors Provence-Alpes-Côte d'Azur (règle 41.c). Manosque se reprend ensuite, avec une photo pour les deux magasins déjà sondés.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 2 décembre 2026 (planifiée, mode 2, Somme (80) : Péronne reprise sur le site de la Ville, marché hebdomadaire seul, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucun courriel à envoyer.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. La passe précédente visait la Provence-Alpes-Côte d'Azur (Manosque, 04) : la région est écartée par la règle 41.c. Clos ou épuisés écartés, comme dans la note de 11 h. Retenu : la Somme (80, Hauts-de-France), qui reste ouverte. Commune : Péronne (7 090 habitants), point d'arrêt de la passe de 13 h.
+
+**Recherche sur Péronne, à partir du site de la Ville.**
+- Page « Marché hebdomadaire » du site de la Ville (ville-peronne.fr, joignable cette passe) : marché tous les samedis de 7 h à 13 h, place André Audinot et place Louis Daudré. La page décrit une vingtaine de producteurs sur la place André Audinot (fromage, volaille, poisson, viande, charcuterie, plats à emporter), le reste du marché étant composé de commerçants non alimentaires. Aucune liste nominative de producteurs ni adresse d'exploitation n'est publiée.
+- Annuaire « Commerces et artisans » du même site : pas de rubrique de vente directe identifiable, sans entrée alimentaire de producteur.
+- Registre Agence Bio et registre des entreprises : traités dans la note de 13 h, rien de nouveau.
+
+**Vérifié.** Un seul objet publiable : le marché hebdomadaire, confirmé par la Ville (jour et horaires officiels). Aucun groupe de cinq fiches vérifiables sur la commune. La règle 52 interdit de publier une zone partielle : rien n'est publié.
+
+**Fiches écartées pour doute sur une personne.** Aucune.
+
+**Contradictions consignées (règle 5).** Aucune.
+
+**Pistes non publiées** (anonymes) :
+- Péronne (80) : marché hebdomadaire du samedi, confirmé par la Ville. À reprendre seulement si un groupe de cinq points de vente vérifiables apparaît sur la commune.
+- Corbie (80) : site de la Ville injoignable depuis cet environnement à la date de cette passe ; à retenter, sinon à sonder par le registre Agence Bio et l'office de tourisme.
+- Montdidier (80) : rappel de la note de 11 h, exploitation maraîchère inscrite au registre avec vente aux particuliers, à instruire (site, adresse, horaires). Site de la Ville injoignable à la même date.
+
+**Point d'arrêt.** Passe suivante : la Somme reste ouverte (région non visée deux passes de suite). Péronne est éprouvée et ne se rouvre que sur un déblocage nommé ; la descente suit la règle 247 vers Corbie, puis Montdidier.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
