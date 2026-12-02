@@ -61094,3 +61094,21 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : trouver une photo pour Couleurs Paysannes et La Terre Ferme ; sinon, descente à Digne-les-Bains (04000) selon la règle 248, en retenant la première commune qui rend cinq fiches complètes.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 2 décembre 2026 (soir, mode 2 : aucune fiche publiée)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucun courriel à envoyer. Compteurs inchangés : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c, 52, 93, 177 et 248.** Métropole seule, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Classement relu : La Réunion et les autres outre-mer écartés (règles 93 et 177, le contrôle de construction refuse leurs coordonnées). Provence-Alpes-Côte d'Azur visée par la passe précédente (Manosque, 04) : la règle 41.c interdit de la reprendre à la passe suivante. Le reste du haut du classement est clos ou épuisé dans les notes précédentes.
+
+**Ce qui a été lu cette passe.** Rien de nouveau n'a été ouvert : Manosque (04) reste à deux fiches entières, faute de photo vérifiée ; la règle 52 interdit de publier une zone partielle.
+
+**Pourquoi rien n'est publié.** Aucune commune du tirage n'a atteint cinq fiches complètes et vérifiées sur une seule zone cette passe. La règle 248 veut qu'une passe qui ne trouve sa zone dans aucun département éprouvé ne publie rien.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Pistes non publiées** (anonymes) : aucune nouvelle ; les pistes de Manosque (04) de la passe précédente restent valables.
+
+**Point d'arrêt.** Passe suivante : hors Provence-Alpes-Côte d'Azur (règle 41.c). Manosque se reprend ensuite, avec une photo pour les deux magasins déjà sondés.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
