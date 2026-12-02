@@ -13663,6 +13663,23 @@ Lignes anonymes, écrites à la passe du 8 octobre 2026 (cent quatre-vingt-quatr
   454) ; sa page sur le marché de Vannes a été ouverte avant ses mentions, rien de ce qu'elle porte ne nourrit une
   fiche (règle 252). **Arradon** : le site de la commune n'ouvre aucune connexion.
 
+### Passe autonome du 2 décembre 2026 (Nord visé, Wattrelos resondée sur le site de la Ville et sur le web) : aucune publication
+
+**Mode.** Le backlog était vide : mode 2, enrichissement de la couverture. Aucune demande, aucun email.
+
+**Classement, règle 41.** L'outre-mer sort (le validateur ne rend que la métropole). En métropole, le Nord (59) reste en tête à 4,7, devant la Haute-Garonne (31, 4,0), l'Oise (60, 3,8), la Loire (42, 3,7) et la Corse (2B, 3,6). Les deux passes précédentes visaient l'Auvergne-Rhône-Alpes (Cantal) et la Bretagne (Finistère) : la réserve de la règle 41.c ne bloque pas le Nord.
+
+**Commune, règle 41.d.** Wattrelos (40 847 habitants) reste la plus peuplée du Nord sans fiche. Elle a déjà été sondée à plusieurs passes ; celle-ci reprend les deux sources qui manquaient.
+- Site officiel de la Ville, page d'accueil relue : aucune rubrique marchés ni producteurs en page d'accueil, l'actualité ne mentionne aucun marché.
+- Recherche web : trois marchés sont recensés (Beaulieu le mercredi après-midi, Centre le jeudi matin, Mousserie le vendredi matin) par des annuaires de marchés et une source secondaire ; aucun exposant, aucun produit, aucune date de mise à jour n'est lisible. Les producteurs répertoriés pour le département sont à plusieurs dizaines de kilomètres.
+
+**Pourquoi rien n'est publié.** Les marchés ont des horaires, mais aucun produit n'est vérifié, alors que le validateur exige au moins un produit et qu'une fiche de marché sans produits relevés serait incomplète (règle de fait : pas d'inventaire type). Aucune commune du Nord ne rend cinq fiches vérifiables ; la descente par population (Marcq-en-Barœul, Cambrai, Lambersart, Armentières) a déjà été faite dans les passes précédentes sans résultat.
+
+**Fiches écartées pour doute sur une personne** : aucune cette passe.
+
+**Point d'arrêt.** Ne pas reprendre le Nord avant qu'une source datée existe : rubrique marchés du site de la Ville, ou exposants publiés par les marchés eux-mêmes. Le déficit recalculé dans cette passe restera le même tant que la base ne bouge pas.
+
+
 ### Passe autonome du 12 novembre 2026 (quarante-cinquième, Nord repris, Armentières et Lambersart sondées sur le web) : aucune publication
 
 **Backlog.** Aucune demande « nouvelle ». La demande n° 13 reste « en_cours » (doute sur une personne, rien n'est publié).
