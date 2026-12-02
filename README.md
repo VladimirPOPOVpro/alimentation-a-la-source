@@ -60903,3 +60903,19 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : Ille-et-Vilaine (35) reste ouverte, Cesson-Sévigné reprise avec la page marchés du site de la Ville et le site de l'enseigne Biocoop. À défaut de cinq points vérifiables, descente à Pacé (11 703 habitants, sans fiche), règle 41.d, et compte des communes éprouvées pour la borne de la règle 247.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 2 décembre 2026, 07 h 45 (mode 2, Nord (59) épuisé par la règle 247 : rien publié)
+
+**Backlog.** Vide : aucune demande à traiter, aucun email à envoyer.
+
+**Secteur, règles 41, 41.c, 247 et 248.** Métropole seule, outre-mer exclu, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr` relues ce jour. Le déficit le plus fort reste le Nord (59, ≈ 4,7). La passe précédente visait la Bretagne (35), donc la réserve de la règle 41.c ne bloque pas. Mais la descente du Nord a déjà éprouvé plus de douze communes sans succès (Wattrelos, Marcq-en-Barœul, Mons-en-Barœul, Cambrai, Lambersart, Armentières, Maubeuge, La Madeleine, Croix, Coudekerque-Branche, Wasquehal, entre autres) : la règle 247 ferme ce département à la descente. La Haute-Garonne (31), deuxième du classement, a une descente déjà longue et plusieurs passes sans fiche ; le Calvados (14) a été visé récemment et ses marchés de Caen sont déjà publiés.
+
+**Vérifié.** Aucune fiche retenue. Aucune commune nouvelle n'a été éprouvée au-delà des descentes déjà documentées : la règle 248 interdit de continuer un criblage sans fin.
+
+**Pistes non publiées.** Aucune nouvelle piste à consigner.
+
+**Contradictions consignées (règle 5).** Aucune.
+
+**Point d'arrêt.** Passe suivante : recalculer le classement (règle 41) ; le Nord reste fermé tant qu'un déblocage nommé n'est pas consigné dans les pistes. Un commerce de vente directe à zone déjà couverte ne justifie pas à lui seul une dérogation.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
