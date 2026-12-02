@@ -60992,3 +60992,30 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : Somme (80) reste ouverte (règle 41.c : le département n'est pas la région de la passe précédente, mais la commune d'Albert est épuisée au titre de la règle 41.d). Commune suivante par population sans fiche : **Péronne** (7 090 habitants), puis Corbie (5 982) et Montdidier (5 935) ; Montdidier se sonde d'abord à partir des pistes ci-dessus. Le groupe de cinq reste à atteindre sur une seule commune ou agglomération avant toute publication.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+### Passe autonome du 2 décembre 2026 (Yvelines (78), Montigny-le-Bretonneux sondée : aucune fiche publiée)
+
+**Secteur, règles 41, 41.c, 93 et 247.** Métropole seule, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Le 93 est épuisé (douze communes éprouvées, règle 247). Les Hauts-de-France sont clos : la passe précédente visait la Somme (règle 41.c). Le Nord, l'Oise et le Pas-de-Calais sortent du tirage. Le premier département éligible est donc les Yvelines (78), déficit ≈ 4,4.
+
+**Commune, règle 41.d.** Montigny-le-Bretonneux (32 465 habitants) est la plus peuplée du 78 sans fiche après Mantes-la-Jolie, Poissy, Conflans-Sainte-Honorine et Trappes, éprouvées. Point d'arrêt de la passe précédente respecté.
+
+**Ce qui est vérifié :**
+- Marché de la place Étienne-Marcel : horaires donnés par la Ville (montigny78.fr, page « Le marché », juin 2025) — mercredi 12 h à 19 h (marché mixte), samedi 8 h à 12 h 30 (alimentaire et mixte), jusqu'à 19 h pour le non-alimentaire. Source officielle, mais marché mixte : pas de fiche de producteur à elle seule.
+
+**Ce qui ne tient pas une fiche :**
+- Biocoop « Pleinchamp dans la Ville » (place Étienne-Marcel) : adresse et téléphone par des annuaires seulement ; le site de l'enseigne n'a pas été relu cette passe.
+- La Vie Claire : deux adresses contradictoires (boulevard Vauban / place Paul-Claudel), non tranchées.
+- Marché artisanal et bio de la place Jacques-Cœur (dimanche 8 h 30 à 13 h) : une seule source, un agrégateur.
+- Ma Petite Ferme Bio : horaires partiels, un seul annuaire.
+- AMAP Saint-Martin : citée par un document de Magny-les-Hameaux (2024), sans jour, sans adresse.
+- Un producteur de fruits et maraîchage relevé dans un annuaire, sans adresse.
+
+**Pourquoi rien n'est publié.** Une fiche isolée ne rend pas la commune utilisable, et la passe n'atteint ni les cinq commerces vérifiables ni une source indépendante par commerce. Aucune fiche, aucun géocodage, aucune photo ; `data/` et les images sont inchangés.
+
+**Contradictions (règle 5).** Horaires du marché Étienne-Marcel : la page officielle (samedi 8 h à 12 h 30) et un agrégateur (8 h 30 à 13 h, selon les annuaires) divergent ; la version officielle est retenue si la fiche se fait un jour. Adresses de La Vie Claire : consignées, non tranchées.
+
+**Fiches écartées pour doute sur une personne :** aucune cette passe.
+
+**Pistes non publiées** (anonymes) : Montigny-le-Bretonneux, Biocoop (réseau, à confirmer sur le site de l'enseigne) ; Montigny-le-Bretonneux, La Vie Claire (deux adresses) ; Montigny-le-Bretonneux, marché bio place Jacques-Cœur (une source) ; Montigny-le-Bretonneux, AMAP Saint-Martin (sans jour ni adresse) ; Montigny-le-Bretonneux, petite ferme bio (horaires partiels).
+
+**Point d'arrêt.** Passe suivante : ne pas revenir sur le 78 avant une deuxième source pour le marché bio et l'AMAP, ni avant la lecture du site Biocoop. La règle 41.c interdit de viser le 78 deux passes de suite ; la descente se poursuit ensuite à Chatou puis Guyancourt.
