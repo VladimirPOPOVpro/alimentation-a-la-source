@@ -60806,3 +60806,30 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : Cantal reste ouvert et Aurillac reste la commune. Chercher une photo libre pour les Fermiers du Cantal (Ville ou office, ou photo thématique nette) et le téléphone publié par le magasin ; relire la page de la Ville pour le marché couvert. Si Aurillac n'atteint toujours pas cinq points vérifiables, descente à Saint-Flour puis Murat (règle 41.d), et le dire dans le compte rendu.
 
 **Publication.** Cette note seule est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 2 décembre 2026, 03 h 45 (mode 2, Haute-Garonne (31) : Muret sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». La demande en_cours (ajout, Var) reste inchangée.
+
+**Secteur, règles 41, 41.c, 93 et 247.** Métropole seule, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr` relues ce jour (34 969 communes). Réserve 41.c : la passe précédente visait le Nord, dans les Hauts-de-France ; toute la région est donc écartée (Nord, Oise, Pas-de-Calais, Somme, Aisne). Retenu : **Haute-Garonne (31, Occitanie, déficit ≈ 3,96, 24 fiches)**, région non visée la veille. Commune la plus peuplée sans fiche : **Muret** (26 079 habitants) ; Toulouse, Colomiers, Tournefeuille, Blagnac et Cugnaux ont déjà des fiches. Pour mémoire, la note du 1er décembre (Cantal) range la Haute-Garonne parmi les départements « clos ou en veille », alors que la passe du 1er décembre (fin de journée) la laisse ouverte avec Plaisance-du-Touch en repli : contradiction consignée (règle 5), tranchée ici en faveur de la passe, qui n'a pas épuisé la commune.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, Haute-Garonne : pas de nouvel opérateur de vente au public à Muret qui ne soit déjà consigné.
+- Recherche web, marchés de Muret : les agrégateurs (jours-de-marche.fr, cirkwi) donnent un marché le mardi ; le site de la mairie n'est pas lisible depuis cet environnement (aucune réponse), et la seule pièce municipale trouvée est l'appel à candidatures du marché de Noël 2025, hors sujet.
+- Recherche web, producteur Biovercité (Muret) : aucune trace de boutique ou de vente à la ferme sous ce nom dans les annuaires consultés ; seule la fiche du producteur lue au 1er décembre tient le lieu, et son horaire du jeudi reste contradictoire (18 h 30 contre 18 h–19 h 30).
+- Magasin bio « Biocoop Muret » : annuaire participatif seulement (lundi au samedi, pause de midi, sans horaires exacts) ; le site de l'enseigne n'a pas été lu avec succès cette passe.
+
+**Pourquoi rien n'est publié.** Aucune fiche de Muret ne réunit une source officielle ouverte et deux sources indépendantes à jour ; les marchés restent contradictoires faute de page municipale lisible, et le producteur n'a toujours pas d'horaire confirmé. Le groupe de cinq n'est donc pas atteint, et la commune n'est pas épuisée (règle 41.d).
+
+**Pistes non publiées** (anonymes, Haute-Garonne) :
+- Muret (31), marché de plein vent (mardi selon les agrégateurs, samedi selon d'autres) : déblocage : page officielle de la Ville ou de l'agglomération, avec jours et horaires.
+- Muret (31), exploitation en vente directe (farines, producteur Biovercité) : déblocage : horaire de vente confirmé par le producteur (site ou téléphone publié).
+- Muret (31), magasin bio d'enseigne (Biocoop) : déblocage : horaires lus sur le site de l'enseigne.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Contradictions consignées (règle 5).** Horaires du producteur Biovercité (jeudi soir, 18 h 30 contre 18 h–19 h 30) ; jour du marché de Muret (mardi selon les agrégateurs, samedi selon la passe du 1er décembre) ; statut de la Haute-Garonne (« clos » dans la note du Cantal, « ouverte » dans la note de fin de journée du 1er décembre).
+
+**Point d'arrêt.** Passe suivante : Haute-Garonne (31) reste ouverte, Muret reprise avec la page officielle de la Ville pour les marchés et le site de l'enseigne Biocoop ; à défaut de cinq points vérifiables, descente à Plaisance-du-Touch (21 079 habitants), puis Cugnaux, la règle 41.d s'appliquant.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
