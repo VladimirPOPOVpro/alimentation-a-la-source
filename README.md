@@ -13663,6 +13663,23 @@ Lignes anonymes, écrites à la passe du 8 octobre 2026 (cent quatre-vingt-quatr
   454) ; sa page sur le marché de Vannes a été ouverte avant ses mentions, rien de ce qu'elle porte ne nourrit une
   fiche (règle 252). **Arradon** : le site de la commune n'ouvre aucune connexion.
 
+### Passe autonome du 2 décembre 2026 (Haute-Garonne, Muret puis Plaisance-du-Touch sondées) : aucune publication
+
+**Mode.** Backlog vide : mode 2. Aucune demande, aucun email.
+
+**Classement, règle 41.** Outre-mer écarté (le validateur ne rend que la métropole). Grand Est exclu (passe précédente, règle 41.c). Nord (59) : point d'arrêt maintenu, pas de source datée nouvelle. Retenu : Haute-Garonne (31), déficit 4,0, conformément au point d'arrêt de la passe de 08 h 45.
+
+**Commune, règle 41.d.** Muret (26 079 habitants) reste la plus peuplée sans fiche ; le site de la Ville (muret.fr) ne répond toujours pas. Descente à Plaisance-du-Touch (21 079 habitants), sans fiche.
+- Registre Agence Bio, Haute-Garonne, première centaine : un opérateur à Plaisance-du-Touch, nom patronymique d'une entreprise individuelle, en vente professionnelle seulement : écarté pour doute sur une personne, noté ici sans nom.
+- Site officiel de la Ville (plaisancedutouch.fr) : un seul marché de plein vent, place Bombail, jeudi et samedi de 8 h à 12 h 45, composé de commerçants titulaires ; aucune liste de producteurs ni de produits.
+- Recherche web : un marché de producteurs à Muret (la Cagette, mardi 17 h-19 h) déjà noté ; aucun autre producteur vérifiable à Plaisance-du-Touch.
+
+**Pourquoi rien n'est publié.** Une commune ne rend pas cinq commerces vérifiables : une seule fiche de marché municipal sans produits relevés, et un registre qui ne livre que des noms de personnes. La descente vers Balma (17 772 habitants, sans fiche) n'a pas été faite dans cette passe.
+
+**Fiches écartées pour doute sur une personne** : une (Plaisance-du-Touch, registre Agence Bio) ; quatre déjà notées à Muret (passe de 08 h 45).
+
+**Point d'arrêt.** Passe suivante : Haute-Garonne reste ouverte (région différente du Grand Est). Relire muret.fr dès qu'il répond ; sinon descendre à Balma (0 fiche), puis Castanet-Tolosan, en cherchant d'abord le marché et l'office de tourisme. Le marché de Plaisance-du-Touch reste une piste non publiée, à compléter par le site de l'enseigne ou les producteurs eux-mêmes.
+
 ### Passe autonome du 2 décembre 2026 (Oise, Nogent-sur-Oise sondée) : aucune publication
 
 **Mode.** Backlog vide : mode 2. Aucune demande, aucun email.
