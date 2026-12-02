@@ -60758,3 +60758,34 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : Quimper reste ouverte. Lire le site du magasin Biocoop pour trancher ses horaires, et chercher une photo thématique libre de droits pour la halle. Si Quimper ne rend pas cinq points vérifiables, descendre à Concarneau (20 845 habitants), déjà sondée le 12 novembre, et consigner la descente dans le compte rendu.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 2 décembre 2026 (mode 2, Cantal (15) : Aurillac reprise, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». La demande en_cours (ajout, Var) reste inchangée et n'est pas traitée cette passe.
+
+**Secteur, règles 41, 41.c, 93 et 247.** Métropole seule, 1 310 fiches comptées sur le code postal. Réserve 41.c : la passe précédente visait la Bretagne (Finistère), région exclue ; le Cantal (Auvergne-Rhône-Alpes) est donc éligible, et c'est le point d'arrêt de la passe du 1er décembre (20 h 45) qui le désignait. Aurillac, la commune la plus peuplée du Cantal sans fiche, reste la commune visée (règle 41.d).
+
+**Ce qui a été lu.**
+- Registre des entreprises : **LES FERMIERS DU CANTAL** existe, établissement actif, siège à l'adresse du magasin (26 rue du 139e Régiment d'Infanterie, 15000 Aurillac), code NAF de commerce de détail alimentaire.
+- Office de tourisme régional (fiche « Les Fermiers du Cantal ») : une cinquantaine de producteurs, produits de fermes locales (miel, fruits, viandes fraîches et découpe, fromages, légumes) ; ouverture du mardi au samedi (mardi 15 h à 19 h ; du mercredi au vendredi 9 h 30 à 13 h et 15 h à 19 h ; samedi 9 h 30 à 12 h 30). Adresse identique au registre.
+- Que Choisir (carte circuit court) : même adresse, mais des horaires différents selon les pages ; source non officielle, indication seulement.
+- Site propre de la boutique (`lesfermiersducantal.com`) : **hors ligne** (réponse 410, redirection vers un hébergeur de site inexistant). Le site n'est donc pas inscrit.
+- Géocodage BAN de « 26 rue du 139e Régiment d'Infanterie, 15000 Aurillac » : numéro trouvé, score 0,57, coordonnées 2,443498 / 44,924255 à reprendre si la fiche est publiée.
+- Photo : les images de la fiche de l'office de tourisme (trois adresses relevées) ne se téléchargent pas depuis cet environnement (réponse vide). Aucune autre photo libre n'a été trouvée.
+- Marché couvert (rue de la Coste) : un article touristique récent donne mercredi et samedi, 6 h 30 à 12 h 30 ; aucune page de la Ville n'a pu être lue cette passe. Non retenu.
+- Magasin bio d'enseigne (société au registre, avenue Georges-Pompidou) : adresse concordante entre registre et annuaires, mais aucun horaire vérifiable trouvé. Non retenu.
+
+**Pourquoi rien n'est publié.** Les Fermiers du Cantal est une fiche solide (existence, adresse, activité, horaires par l'office) mais elle ne peut pas être publiée sans image : l'entrée exige une photo, aucune photo n'est récupérable, et le téléphone n'est pas vérifié. Une fiche sans image n'est pas publiée ici, le schéma l'exige. Aucune photo n'a été prise sans licence. Le groupe de cinq n'est pas atteint.
+
+**Pistes non publiées** (anonymes) :
+- Aurillac (15), magasin de producteurs (une cinquantaine de producteurs selon l'office), existence et horaires confirmés, adresse confirmée par le registre : **déblocage** = une photo libre ou une image de la Ville ou de l'office de tourisme qui se télécharge, et un téléphone publié par le magasin.
+- Aurillac (15), magasin bio d'enseigne : **déblocage** = horaires publiés par le magasin ou l'enseigne.
+- Aurillac (15), « La Ferme de Chez Nous » : **déblocage** = seconde source indépendante avec adresse et horaires (non relue cette passe).
+
+**Fiches écartées pour doute sur une personne.** Aurillac (15) : plusieurs entrées du registre sont des personnes physiques (exploitations au nom propre), non nommées, non publiées.
+
+**Contradictions consignées (règle 5).** Horaires des Fermiers du Cantal : office de tourisme contre Que Choisir (mardi après-midi seul, samedi matin seul dans cette dernière). Retenu : l'office, source institutionnelle plus récente. Marché couvert : article touristique contre absence de confirmation par la Ville.
+
+**Point d'arrêt.** Passe suivante : Cantal reste ouvert et Aurillac reste la commune. Chercher une photo libre pour les Fermiers du Cantal (Ville ou office, ou photo thématique nette) et le téléphone publié par le magasin ; relire la page de la Ville pour le marché couvert. Si Aurillac n'atteint toujours pas cinq points vérifiables, descente à Saint-Flour puis Murat (règle 41.d), et le dire dans le compte rendu.
+
+**Publication.** Cette note seule est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
