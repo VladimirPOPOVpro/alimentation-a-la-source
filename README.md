@@ -60875,3 +60875,31 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : si Muret ne rend toujours pas cinq points vérifiables, descente à Plaisance-du-Touch (21 079 habitants) puis Cugnaux, règle 41.d, et le dire dans le compte rendu. Lire la page marchés de la Ville dès qu'elle est joignable.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 2 décembre 2026, 06 h 45 (mode 2, Ille-et-Vilaine (35) : Cesson-Sévigné sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». La demande en_cours (ajout, Var) reste inchangée.
+
+**Secteur, règles 41, 41.c, 93 et 247.** Métropole seule, outre-mer exclu, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr` relues ce jour (34 969 communes). Réserve 41.c : la passe précédente visait la Haute-Garonne (Occitanie), région exclue. Écartés comme clos ou épuisés : Nord (59), Oise (60), Loire (42), Savoie (73), Haute-Corse (2B), Calvados (14), Hérault (34), Isère (38), Vienne (86), Haute-Marne (52), Corse-du-Sud (2A), Alpes-de-Haute-Provence (04). Retenu : **Ille-et-Vilaine (35, Bretagne, déficit ≈ 3,3, 18 fiches)**, premier département ouvert hors Occitanie. Commune selon la règle 41.d : Rennes pourvue ; Fougères et Vitré déjà sondées sans publication (passe du 26 novembre) ; commune la plus peuplée de l'Ille-et-Vilaine sans fiche : **Cesson-Sévigné** (18 761 habitants).
+
+**Ce qui a été lu.**
+- Registre Agence Bio, Ille-et-Vilaine, première page (100 opérateurs) : à Cesson-Sévigné, un opérateur déclare la vente aux particuliers (enseigne « Au Fil des Cesson », partagée avec Acigné) ; sa présence ne suffit pas, aucun site officiel ni registre des entreprises lu sur cette enseigne cette passe : non retenu. Les autres opérateurs de la commune ne vendent qu'aux professionnels.
+- Recherche web, marché de Cesson-Sévigné : les agrégateurs (jours-de-marche.fr, Petit Futé) donnent un emplacement, place de l'Église, sans jour ni horaire confirmé ; le site de la Ville (ville-cesson-sevigne.fr) n'a pas été lu avec succès cette passe.
+- Recherche web, magasins bio : deux fiches participatives de l'enseigne Biocoop (avenue des Peupliers) donnent lundi et mardi de 9 h 30 à 19 h, une autre source donne jeudi et vendredi, horaires datés de 2021 : contradiction, non retenu. Le site de l'enseigne n'a pas été lu.
+- Point de retrait « Panier des Prés » (source : guide Que Choisir) : vendredi de 15 h à 19 h, vente en ligne avec retrait ; statut de point de vente direct non établi : non retenu.
+
+**Pourquoi rien n'est publié.** Aucune fiche de Cesson-Sévigné ne réunit une source officielle lisible et des horaires concordants ; le groupe de cinq n'est pas atteint.
+
+**Pistes non publiées** (anonymes, Ille-et-Vilaine) :
+- Cesson-Sévigné (35), marché de la place de l'Église : déblocage = jour et horaires publiés par la Ville.
+- Cesson-Sévigné (35), magasin bio d'enseigne (Biocoop) : déblocage = horaires lus sur le site de l'enseigne.
+- Cesson-Sévigné (35), enseigne « Au Fil des Cesson » (vente aux particuliers) : déblocage = établissement actif au registre et horaires donnés par le commerçant.
+- Cesson-Sévigné (35), point de retrait circuit court : déblocage = adresse et horaires confirmés par le point lui-même.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Contradictions consignées (règle 5).** Horaires du Biocoop de Cesson-Sévigné (lundi-mardi contre jeudi-vendredi, sources participatives) ; jour du marché de la place de l'Église (non publié par la Ville).
+
+**Point d'arrêt.** Passe suivante : Ille-et-Vilaine (35) reste ouverte, Cesson-Sévigné reprise avec la page marchés du site de la Ville et le site de l'enseigne Biocoop. À défaut de cinq points vérifiables, descente à Pacé (11 703 habitants, sans fiche), règle 41.d, et compte des communes éprouvées pour la borne de la règle 247.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
