@@ -61070,3 +61070,27 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : la Corse-du-Sud reste ouverte. Ajaccio ne se reprend qu'avec une source municipale ou de l'office qui nomme des producteurs, conformément à la note précédente. À défaut, descente à Porto-Vecchio (11 198 habitants), commune sans fiche à ce jour, selon la règle 41.d.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 2 décembre 2026 (planifiée, mode 2, Alpes-de-Haute-Provence (04) : Manosque resondée, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucun courriel à envoyer. Compteurs inchangés : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Les deux passes précédentes visaient la Corse (2A) puis les Hauts-de-France (Somme) : aucune des deux n'exclut la Provence-Alpes-Côte d'Azur. Le 04 a le déficit le plus élevé parmi les départements ouverts après les Hauts-de-France, la Corse et les départements clos. Commune reprise : Manosque (04100), la plus peuplée du 04 où une descente est déjà engagée (passes du 21 novembre).
+
+**Ce qui a été lu cette passe.**
+- Couleurs Paysannes (place du Terreau, 04100). Le site officiel de l'enseigne (rubrique « nos magasins ») donne l'adresse et les horaires : lundi à mercredi 9 h – 12 h 30 et 14 h 30 – 19 h, jeudi et vendredi 9 h – 19 h, samedi 8 h 30 – 19 h, dimanche fermé. Le téléphone publié par l'office régional du tourisme concorde. Le registre des établissements porte un établissement actif à cette adresse. **Le point de vente est donc désormais confirmé par le commerce lui-même**, ce qui lève le déblocage noté le 21 novembre. Photo : aucune vérifiée à ce jour, donc fiche non publiée.
+- La Terre Ferme (04100) : toujours sans photo vérifiée, rien de nouveau.
+- Ruches et Collines : pas d'entité active retrouvée sous l'enseigne, rien de nouveau.
+
+**Pourquoi rien n'est publié.** Manosque ne rend encore que deux commerces entiers ou presque (Couleurs Paysannes sans photo, La Terre Ferme sans photo). La règle 41.d exige cinq fiches complètes sur une seule commune, et la règle 52 interdit de publier une passe partielle.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe ; la fiche écartée le 21 novembre reste écartée et ne se rouvre pas.
+
+**Pistes non publiées** (anonymes) :
+- Manosque (04), magasin de producteurs (enseigne Couleurs Paysannes) : adresse et horaires confirmés par le site du commerce ; photo non trouvée. Déblocage : une photo nette sans personne reconnaissable, du site officiel ou thématique de la commune.
+- Manosque (04), maraîchage bio (La Terre Ferme) : aucune photo vérifiée. Déblocage : photo du site officiel ou thématique.
+- Manosque (04), magasin bio indépendant, à reprendre au registre ; aucune source complète à ce jour.
+
+**Point d'arrêt.** Passe suivante : trouver une photo pour Couleurs Paysannes et La Terre Ferme ; sinon, descente à Digne-les-Bains (04000) selon la règle 248, en retenant la première commune qui rend cinq fiches complètes.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
