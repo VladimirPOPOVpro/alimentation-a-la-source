@@ -60919,3 +60919,30 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : recalculer le classement (règle 41) ; le Nord reste fermé tant qu'un déblocage nommé n'est pas consigné dans les pistes. Un commerce de vente directe à zone déjà couverte ne justifie pas à lui seul une dérogation.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 2 décembre 2026, 08 h 45 (mode 2, Haute-Garonne (31) : Muret sondée, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucun email à envoyer.
+
+**Secteur, règles 41, 41.c, 247, 248 et 410.** Métropole seule, outre-mer exclu, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr` relues ce jour. Classement : La Réunion (974) et les autres outre-mer écartés par la règle 93 ; Nord (59) fermé par la règle 247 à la passe de 07 h 45 ; Oise (60) et Loire (42) écartées comme closes dans la note de 06 h 45 ; Corse (2B) écartée de même. Réserve 41.c : la passe de 07 h 45 visait le Nord (Hauts-de-France), donc les Hauts-de-France sont exclus ; la Haute-Garonne (Occitanie, déficit ≈ 4,0, 24 fiches) est le premier département ouvert de la région non visée. Commune selon la règle 41.d : Muret, reprise selon le point d'arrêt de la passe de 05 h 45.
+
+**Recherche sur Muret.**
+- Registre Agence Bio, Haute-Garonne (400 opérateurs lus sur 2 858) : quatre opérateurs à Muret portent un nom patronymique d'entreprise individuelle ; ils sont écartés pour doute sur une personne et ne sont pas notés autrement. Deux autres ne vendent pas aux particuliers. Aucune enseigne de vente directe retenue sur ce seul registre.
+- Marché du mardi (place Maïmat / avenue de l'Europe) : attesté par plusieurs annuaires, mais les horaires divergent (8 h–12 h 45 ou 7 h–13 h 30) : fait contesté, rien n'est publié sur ce point.
+- Grand marché du samedi (place de la Paix) : décrit comme marché « gros » avec bio et non bio, horaires 7 h 30–13 h selon un seul agrégateur ; pas de page de la Ville lue (site muret.fr injoignable cette passe).
+- Halle aux grains biologique (samedi 8 h–13 h) : une seule source, un agrégateur.
+- Biocoop Muret : annuaire participatif seulement, horaires exacts non lus sur le site de l'enseigne.
+
+**Vérifié.** Aucune fiche retenue : moins de cinq points vérifiables à Muret, et les horaires du marché du mardi ne sont pas tranchés par une source officielle. Aucune photo sélectionnée.
+
+**Descente à Plaisance-du-Touch (31830, 21 079 habitants), point d'arrêt de la passe de 03 h 45.** Une recherche a été faite : marché de plein vent jeudi et samedi, horaires divergents (8 h–12 h 45 ou 6 h–13 h selon les sources), composé en partie de commerçants non producteurs ; le magasin Point Vert (La Table des Producteurs) relève d'une coopérative agricole de grande distribution, écarté comme généraliste (MODERATION.md). Pas de cinq points vérifiables non plus : la descente n'est pas retenue cette passe.
+
+**Fiches écartées pour doute sur une personne.** Quatre (Muret, registre Agence Bio), notées ici sans nom.
+
+**Pistes non publiées.** Muret : marché du mardi (horaires à trancher), marché du samedi et halle aux grains (source unique), Biocoop Muret (horaires à lire sur le site de l'enseigne).
+
+**Contradictions consignées (règle 5).** Horaires du marché du mardi de Muret (8 h–12 h 45 contre 7 h–13 h 30) ; horaires du marché de Plaisance-du-Touch (8 h–12 h 45 contre 6 h–13 h, ou 6 h 30–12 h 30).
+
+**Point d'arrêt.** Passe suivante : Haute-Garonne (31) reste ouverte ; Muret reprise avec la page marchés de la Ville dès que muret.fr répond (sinon le site de l'office de tourisme) et le site de l'enseigne Biocoop. Si Muret et Plaisance-du-Touch ne rendent toujours pas cinq points vérifiables, descente à Cugnaux (règle 247 : compter les communes éprouvées, borne de douze).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
