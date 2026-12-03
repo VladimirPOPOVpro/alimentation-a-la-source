@@ -61762,3 +61762,30 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : Cambrai (59), par le même protocole, la commune encore vierge la plus peuplée après Marcq. Le Nord reste en tête tant que la base ne bouge pas. Pour le classement, la passe de 14 h 45 (Val-de-Marne) ne doit pas être répétée à la passe immédiatement après.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. La note de 14 h 45, restée non commitée, est commitée avec celle-ci.
+
+## Passe autonome du 3 décembre 2026, 17 h 45 (mode 2, Nord (59) : Cambrai sondée, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucun courriel. Compteurs inchangés : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c et 41.d.** Métropole seule, classement recalculé sur 1 310 fiches. Nord (59) en tête, déficit ≈ 4,69 (45 fiches publiées). La passe précédente (16 h 45) visait la Haute-Garonne (Occitanie) : la réserve 41.c ne bloque pas le Nord. Communes du Nord les plus peuplées sans fiche : Wattrelos et Marcq-en-Barœul, déjà sondées, puis Cambrai (point d'arrêt de la passe de 15 h 45).
+
+**Ce qui a été lu.**
+- Registre Agence Bio, département 59, pagination complète (1 600 opérateurs relus) filtrée sur Cambrai : vingt-huit entrées, presque toutes en préparation, stockage ou grossisme. Trois entrées déclarent la vente aux particuliers ou aux détaillants ; l'une porte une dénomination à nom de personne (écartée pour doute sur une personne, aucun nom consigné), une autre relève d'une activité sociale sans point de vente, la troisième n'a pas d'activité de vente vérifiable.
+- Recherche web (annuaires participatifs et carte de commerces en circuit court) : deux commerces de la commune signalés, un magasin de la ferme et un magasin bio. Le magasin de la ferme porte un nom qui pourrait être celui d'une personne : écarté pour doute sur une personne, rien publié de cette fiche. Le magasin bio n'a pas de source d'enseigne ouverte cette passe (horaires et téléphone non lus sur sa propre page). Une boutique de produits locaux près de la zone commerciale de Noyelles n'a pas été identifiée par nom.
+- Aucune AMAP à Cambrai trouvée ; le marché communal n'a ni jour ni horaire datés 2026.
+
+**Vérifié.** Rien publié. Cambrai ne rend aucun commerce vérifié sur deux sources indépendantes à ce jour.
+
+**Fiches écartées pour doute sur une personne.** Deux, à Cambrai : une exploitation et un magasin dont la dénomination porte un nom de personne. Aucun nom consigné.
+
+**Pistes non publiées** (anonymes) :
+- Nord (59), Cambrai : magasin de la ferme en centre (dénomination à nom de personne) ; déblocage = dénomination confirmée comme enseigne et entrée active au registre.
+- Nord (59), Cambrai : magasin bio de centre-ville ; déblocage = page de l'enseigne avec horaires, téléphone et source d'activité datée.
+- Nord (59), Cambrai : boutique de produits locaux près de la zone commerciale de Noyelles ; déblocage = nom et adresse vérifiés sur une source de la commune ou de l'office de tourisme.
+- Nord (59), Cambrai : marché communal, jour et horaires non datés ; déblocage = rubrique marchés de la Ville ou liste des exposants publiée.
+
+**Contradictions consignées (règle 5).** Aucune.
+
+**Point d'arrêt.** Passe suivante : ne pas revenir dans le Nord à la passe immédiatement après (règle 41.c). Cambrai ne rend pas cinq points : la descente de commune (règle 41.d) passe à la commune suivante du Nord sans fiche, en Hauts-de-France, par population, puis le classement se recalcule.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
