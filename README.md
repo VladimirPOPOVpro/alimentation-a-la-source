@@ -61589,3 +61589,31 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : l'Occitanie (Ariège) est écartée par la règle 41.c, puisque cette passe la vise. Foix reprendra à la passe qui suit, avec le déficit recalculé : si les horaires du Biocoop ou du vendredi ne sont toujours pas lisibles, la descente passe à Saint-Girons (6 008 habitants) selon la règle 247 (borne de douze communes, Pamiers et Foix comptées).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 3 décembre 2026, mode 2, Cantal (15) : Aurillac reprise, rien publié
+
+**Backlog.** Vide : aucune demande « nouvelle », aucun courriel à envoyer. Compteurs inchangés : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c, 177 et 247.** Métropole seule, dénominateur national, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Réserve 41.c : la passe précédente (09 h 44) visait l'Ariège (Occitanie), région exclue. Le Cantal, en descente depuis la passe de 3 h 47, n'avait pas été visé à la passe précédente : il est donc permis. Classement hors Occitanie et hors départements clos par la règle 247 : Charente-Maritime (17, déficit ≈ 2,77), Somme (80, ≈ 2,74), Cantal (15, ≈ 2,74) ; la Vienne et la Haute-Corse sont closes. Le Cantal est repris par la règle 41.d, puisque la descente y était ouverte.
+
+**Ce qui a été lu.**
+- Recherche sur le Biocoop d'Aurillac : l'enseigne tient le magasin coopératif de l'avenue du Général-Leclerc. Les annuaires donnent des horaires qui concordent en gros (ouvert du mardi au samedi, fermé le dimanche), mais pas le détail du lundi ; aucune page du magasin sur le site de l'enseigne n'a pu être lue (réponse 404 depuis ce poste).
+- Recherche sur le marché couvert : une seule source touristique (mercredi et samedi, de 6 h 30 à 12 h 30). La Ville n'a pas été lue : sa page d'accueil ne donne pas de rubrique marchés exploitable, la page « marchés publics » n'est pas une page de marchés alimentaires.
+- Recherche sur l'AMAP BIO'rillac : aucune trace d'une AMAP de ce nom sur les sources accessibles ; l'annuaire 2023 de la Chambre d'agriculture du Cantal ne la cite pas.
+- Marché de Marmiers : aucune source municipale lue pour le lieu ni les horaires.
+
+**Vérifié.** Rien publié. Aurillac ne rend, à cette passe, qu'un magasin sourcé par deux annuaires sans téléphone confirmé par l'enseigne, un marché sourcé par une seule source touristique, et aucune AMAP. La règle 52 interdit une zone partielle : aucune fiche n'est publiée.
+
+**Fiches écartées pour doute sur une personne.** La ferme-fromagerie déjà notée aux passes précédentes ; non reprise, non nommée, ne se rouvre pas.
+
+**Pistes non publiées** (anonymes) :
+- Cantal (15), Aurillac : magasin Biocoop (avenue du Général-Leclerc) ; déblocage = un téléphone publié par l'enseigne et des horaires confirmés, à lire sur sa page magasin quand elle est accessible.
+- Cantal (15), Aurillac : marché couvert (mercredi et samedi, 6 h 30 à 12 h 30, source touristique) ; déblocage = un horaire confirmé par la Ville.
+- Cantal (15), Aurillac : AMAP mentionnée dans les pistes précédentes ; aucune trace retrouvée, à retirer si une passe ultérieure ne la confirme pas.
+- Cantal (15), Aurillac : marché de Marmiers ; déblocage = une seconde source municipale pour le lieu et les horaires.
+
+**Contradictions consignées (règle 5).** Horaires du magasin coopératif d'Aurillac : les deux annuaires divergent sur le lundi (ouverture l'après-midi seulement, contre jour continu ou fermeture). Non tranché : rien publié sur ce point.
+
+**Point d'arrêt.** Le Cantal ne peut pas être visé deux passes de suite (règle 41.c) : la passe suivante doit viser un autre département hors Occitanie, par le classement, en commençant par la Charente-Maritime (17). Aurillac reste en descente et se reprendra à la passe qui suivra, avec Saint-Flour en repli selon la règle 247.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
