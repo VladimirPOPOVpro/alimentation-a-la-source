@@ -61536,3 +61536,30 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Le Calvados atteint la borne de douze communes éprouvées de la règle 247 (Honfleur comptée). Passe suivante : quitter le Calvados selon le classement, hors Occitanie (Hérault) et hors Hauts-de-France (Oise), en appliquant la règle 41.c.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 3 décembre 2026, 08 h 44 (mode 2, Savoie (73) : Aix-les-Bains resondée, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucun courriel à envoyer. Compteurs inchangés : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur.** Savoie (73) reprise, Aix-les-Bains restant la commune visée (passe de 21 h 45 la veille). Nord, Haute-Garonne, Loire et Calvados sont clos ou épuisés ; Hérault et Oise sont écartés par la réserve 41.c.
+
+**Ce qui a été lu cette passe.**
+- Site de la Ville d'Aix-les-Bains : page d'accueil seule, aucune rubrique marchés ni producteurs exploitable.
+- Recherche web, marché couvert : la fiche de l'office de tourisme Aix Riviera des Alpes donne le mercredi et le samedi matin ; aucune page officielle de la mairie avec des horaires à jour.
+- Recherche web, Biocoop : aucune adresse de magasin Biocoop vérifiée à Aix-les-Bains. Le seul magasin trouvé est à Grésy-sur-Aix, commune voisine, avec des horaires contradictoires selon les annuaires ; une certification Ecocert au nom « Biocoop Aix-les-Bains » renvoie à une adresse d'immatriculation hors commune, non retenue.
+- Un magasin « La Vie Claire » est signalé à Aix-les-Bains par un annuaire ; non sourcé par l'enseigne, non retenu.
+
+**Vérifié.** Un seul point sur cinq : le marché couvert (source officielle de l'office de tourisme). Insuffisant : la règle 52 n'autorise pas une zone partielle, et le groupement reste à cinq fiches. Rien publié.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Pistes non publiées** (anonymes) :
+- Aix-les-Bains (73) : marché couvert, point vérifié, à garder pour la reprise ; compléter par quatre points.
+- Aix-les-Bains (73) : Biocoop, aucune adresse d'un magasin de la commune vérifiée ; à sonder seulement par le localisateur officiel de l'enseigne.
+- Grésy-sur-Aix (73100), commune voisine : magasin Biocoop et magasin de producteurs à sonder, sur la règle 52 (même intercommunalité, à confirmer).
+
+**Contradictions consignées (règle 5).** Horaires du magasin Biocoop de Grésy-sur-Aix : les annuaires divergent sur le lundi (journée continue contre coupure à midi). Non tranché : rien publié sur ce point.
+
+**Point d'arrêt.** Aix-les-Bains compte deux passes sans quatre points vérifiés, la règle 247 ferme la commune à douze communes éprouvées : Aix-les-Bains et Chambéry sont comptées (Chambéry déjà couverte). Passe suivante : reprendre le localisateur officiel de l'enseigne et le site de la commune de Grésy-sur-Aix ; si la commune ne rend pas quatre points, descendre par la règle 247.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
