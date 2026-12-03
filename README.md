@@ -61345,3 +61345,29 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : Somme reste ouverte au titre du déficit (région non visée la veille). Reprendre Albert par le site de la Ville (marchés) et celui de l'office de tourisme de la Somme ; si la commune ne rend pas quatre points vérifiables, descendre à Péronne selon la règle 247.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 3 décembre 2026, fin de journée (mode 2, Vienne (86) : Montmorillon sondée, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle ». Compteurs inchangés : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c, 93, 177 et 247.** Métropole seule, dénominateur national (1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`, 34 969 communes). Réserve 41.c : la passe précédente (planifiée, 11 h 45 du jour) visait la Somme (Hauts-de-France) ; toute la région est écartée. Clos ou épuisés, écartés : Nord, Oise, Pas-de-Calais, Haute-Garonne (borne de la règle 247), Loire, Savoie, Calvados, Hérault, Seine-Saint-Denis, Val-de-Marne, Yvelines, Haute-Corse. Retenu : **Vienne (86, Nouvelle-Aquitaine, déficit ≈ 3,34)**, premier département éligible du classement hors réserve, et reprise de sa descente.
+
+**Commune, règles 41.d et 247.** Dix communes déjà éprouvées ou fichées (Poitiers, Châtellerault, Buxerolles, Chauvigny, Jaunay-Marigny, Saint-Benoît, Loudun, Vouneuil-sous-Biard, Naintré, Migné-Auxances). Commune visée cette passe : **Montmorillon (5 821 habitants)**, onzième de la descente, la plus peuplée restante hors Saint-Martin-la-Pallu.
+
+**Ce qui a été lu cette passe.**
+- Registre de l'Agence Bio, département 86 (une page de cent opérateurs) : à Montmorillon, l'opérateur inscrit ne déclare aucune vente aux particuliers. À Naintré, l'opérateur inscrit ne déclare que des productions céréalières.
+- Recherche web, Montmorillon : un magasin de producteurs local au centre-ville (annuaires Qui Choisir et Petit Futé), horaires donnés par une seule source tierce ; aucun site officiel du commerce, aucun téléphone vérifié. Un marché en halle place du Maréchal-Leclerc est signalé par des annuaires, sans jour ni horaires, et la mairie n'a pas été lue (son site n'a pas été ouvert cette passe).
+
+**Vérifié.** Rien. Le magasin de producteurs de Montmorillon n'atteint qu'une source tierce pour les horaires, et le marché n'a ni jour ni horaires confirmés : la règle 52 n'autorise pas une zone partielle.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Pistes non publiées** (anonymes) :
+- Montmorillon (86), magasin de producteurs centre-ville, déblocage = horaires confirmés par le commerce ou par téléphone, et site ou page du commerce.
+- Montmorillon (86), marché en halle place du Maréchal-Leclerc, déblocage = jour et horaires sur le site de la mairie ou de la Chambre d'agriculture de la Vienne.
+
+**Contradictions consignées (règle 5).** Aucune entre sources : seule une source tierce donne des horaires, et elle n'est pas contredite.
+
+**Point d'arrêt.** Passe suivante : Vienne reste ouverte au titre du déficit, mais la règle 247 borne la descente à douze communes. Il reste Saint-Martin-la-Pallu (onzième ou douzième) ; une fois Montmorillon ou Saint-Martin-la-Pallu éprouvée, Vienne est fermée à la descente et le département suivant prend la passe, avec la réserve 41.c. Reprendre Montmorillon par la mairie (marchés) et la Chambre d'agriculture de la Vienne avant toute autre piste.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
