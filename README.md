@@ -61672,3 +61672,24 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : ne pas revenir en PACA ni en Nouvelle-Aquitaine à la passe immédiatement après (règle 41.c). Reprise possible de Cagnes-sur-Mer une fois les horaires confirmés, puis Saint-Laurent-du-Var (règle 247).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 3 décembre 2026, 13 h 45 (mode 2, Nord (59) : Wattrelos reprise, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucun courriel. Compteurs inchangés : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c, 41.d et 93.** Métropole seule (les départements d'outre-mer sortent du calcul, le validateur les refuse). Nord (59) en tête, déficit ≈ 4,7. La passe précédente visait les Alpes-Maritimes (PACA) : la réserve 41.c ne bloque pas les Hauts-de-France. Commune la plus peuplée du Nord sans fiche : Wattrelos (40 847 habitants).
+
+**Ce qui a été lu.**
+- Site officiel de la Ville : page d'accueil, aucune rubrique marchés ni producteurs exploitable.
+- Registre Agence Bio, département 59, pagination complète filtrée sur la commune : quatre entrées. Une enseigne de grande distribution (écartée, règle 40 et MODERATION), une entrée de production associative (pas un point de vente vérifié), une entrée de distribution rattachée à un centre commercial de Roubaix, et une herboristerie diététique dont la dénomination porte un nom de personne (écartée pour doute sur une personne, aucun nom consigné).
+- Recherche web : trois marchés recensés par un annuaire participatif (jours seulement, non datés), aucun exposant ni produit lisible. Les producteurs listés pour le 59150 sont hors commune.
+
+**Vérifié.** Rien publié. Aucune commune du Nord ne rend cinq points vérifiés ; Wattrelos n'en rend aucun.
+
+**Fiches écartées pour doute sur une personne.** Une entrée du registre (Wattrelos, commerce de vente au détail), dénomination à nom de personne. Aucun nom consigné.
+
+**Contradictions (règle 5).** Aucune.
+
+**Point d'arrêt.** Ne pas reprendre Wattrelos sans source datée (rubrique marchés de la Ville ou liste des exposants publiée par les marchés). Passe suivante : Marcq-en-Barœul (40 184 habitants) par le même protocole, puis Cambrai. Le Nord reste en tête tant que la base ne bouge pas.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
