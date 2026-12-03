@@ -61407,7 +61407,7 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 
 **Secteur, règles 41, 41.c, 93, 177 et 247.** Métropole seule, dénominateur national (1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`, 34 969 communes). Réserve 41.c : la passe précédente (planifiée, Péronne) visait la Somme (Hauts-de-France), région exclue ; Nord, Oise et Pas-de-Calais sont donc écartés. Clos ou épuisés, écartés comme aux passes précédentes : Haute-Garonne, Loire, Isère, Savoie, Hérault, Calvados, Seine-Saint-Denis, Val-de-Marne, Yvelines, Vienne, Haute-Corse, Corse-du-Sud, Alpes-de-Haute-Provence, Eure-et-Loir, Landes, Ille-et-Vilaine, Seine-Maritime, Charente-Maritime, Loiret, Bas-Rhin, Seine-et-Marne, Dordogne, Ariège (descente en cours, Foix). Outre-mer écarté (règles 93 et 177). Retenu : **Cantal (15, Auvergne-Rhône-Alpes, déficit ≈ 2,74, 0 fiche)**.
 
-**Commune, règles 41.d et 247.** Commune la plus peuplée du Cantal sans fiche : **Aurillac (26 214 habitants)**. Descente de la règle 41.d : Aurillac d'abord, puis Saint-Flour (6 391) ou Arpajon-sur-Cère (6 361, même intercommunalité que la commune-centre) selon la règle 52.
+**Commune, règles 41.d et 247.** Commune la plus peuplée du Cantal sans fiche : **Aurillac (26 214 habitants)**. Descente de la règle 41.d : Aurillac d'abord, puis Saint-Flour (6 391) ou Arpajon-sur-Cère (6 361) selon la règle 52.
 
 **Ce qui a été lu cette passe.**
 - Registre de l'Agence Bio, département 15 (sept pages de cent, 687 opérateurs) : à Aurillac, la plupart des entrées sont des grossistes, des grandes surfaces ou des personnes sans vente aux particuliers. Entrées retenues : la Biocoop Le Châtaignier (coopérative L'Arbre à Pain) et l'association AMAP BIO'rillac, déjà croisées par ailleurs.
@@ -61434,6 +61434,6 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 
 **Contradictions consignées (règle 5).** Horaires du magasin Biocoop (page magasin contre annuaires tiers) ; horaires du marché couvert (7 h, 7 h 30 et 8 h selon les sources) ; adresse du marché de Marmiers (centre commercial contre rue Léon-Blum) ; ancien point de distribution de l'AMAP. Non tranchées faute de source du commerce ou de la commune.
 
-**Point d'arrêt.** Passe suivante : Cantal reste ouvert (non visé à la passe précédente, donc permis par la réserve 41.c). Reprendre Aurillac par les pistes de la liste ci-dessus, la mairie d'Aurillac en premier. Si Aurillac ne rend pas quatre points publiables, descendre à Saint-Flour (ou Arpajon-sur-Cère si la passe retient le même intercommunalité, règle 52) selon la règle 247 ; Ariège (Foix) reste en attente et Haute-Garonne reste écartée.
+**Point d'arrêt.** Passe suivante : Cantal reste ouvert (non visé à la passe précédente, donc permis par la réserve 41.c). Reprendre Aurillac par les pistes de la liste ci-dessus, la mairie d'Aurillac en premier. Si Aurillac ne rend pas quatre points publiables, descendre à Saint-Flour (ou Arpajon-sur-Cère, après vérification de la même intercommunalité, règle 52) selon la règle 247 ; Ariège (Foix) reste en attente et Haute-Garonne reste écartée.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
