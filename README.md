@@ -61869,3 +61869,30 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Contradictions consignées (règle 5).** Aucune contradiction d'adresse relevée ; le doute porte sur la présence et les horaires du marché de Propriano, consigné ci-dessus.
 
 **Point d'arrêt.** Propriano sondée sans fiche (2A : Ajaccio, Porto-Vecchio, Propriano : trois communes éprouvées). Passe suivante : reprendre la descente à Sartène (3 742 habitants) par le registre Agence Bio complet (pagination à finir), puis le site de la commune. Corse-du-Sud reste ouvert au classement (règle 247 : moins de douze communes éprouvées).
+
+## Passe autonome du 3 décembre 2026, 21 h 45 (mode 2, Alpes-de-Haute-Provence (04) : Manosque reprise, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucun courriel à envoyer. Compteurs inchangés : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c, 93, 177 et 247.** Métropole seule, dénominateur national, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr` (34 969 communes). Réserve 41.c : la passe précédente (soir) visait la Corse-du-Sud (2A), région exclue pour cette passe ; la Corse n'est donc pas reprise à Sartène malgré le point d'arrêt de la passe du soir, qui ne tenait pas compte de la réserve (consigné ici, règle 5). Clos ou épuisés, écartés : Nord, Oise, Haute-Garonne, Loire, Savoie, Calvados, Hérault, Seine-Saint-Denis, Val-de-Marne, Yvelines, Haute-Corse, Ille-et-Vilaine, Haute-Marne, Vienne, Eure-et-Loir, Corse-du-Sud pour cette passe. Premier département éligible du calcul : **Alpes-de-Haute-Provence (04, déficit 3,19, zéro fiche)**. Outre-mer écarté (règle 93).
+
+**Commune, règle 41.d et point d'arrêt du 2 décembre.** Manosque (04100) reste la commune la plus peuplée du 04 sans fiche. Le point d'arrêt demandait de trouver une photo pour les deux commerces déjà identifiés, sinon de descendre à Digne-les-Bains.
+
+**Ce qui a été lu.**
+- Recherche web sur les points de vente de Manosque : le site de l'enseigne Couleurs Paysannes (rubrique « nos magasins ») donne l'adresse, les horaires et le téléphone, et l'office régional du tourisme les reprend. La fiche de l'enseigne décrit un magasin de producteurs en centre-ville. Photo du site non récupérée lors de cette passe : pas de téléchargement, donc rien à publier.
+- La Terre Ferme (maraîchage bio) : toujours sans photo vérifiée, aucune nouvelle source lue.
+- Le registre Agence Bio et les pages de producteurs ont été survolés par la recherche ; aucune nouvelle enseigne non personnelle n'a été retenue.
+
+**Pourquoi rien n'est publié.** Manosque ne rend toujours que deux commerces, dont l'un sans photo vérifiée. La règle 41.d exige cinq fiches complètes sur une seule commune, et une fiche isolée ne fait pas une zone (règle 52) : rien ne part.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe. Les producteurs cités par les pages de l'enseigne sont des personnes physiques : non repris, non notés.
+
+**Pistes non publiées** (anonymes, Alpes-de-Haute-Provence) :
+- Manosque (04), magasin de producteurs (enseigne Couleurs Paysannes, centre-ville) : adresse, horaires et téléphone confirmés par le commerce et l'office régional. **Déblocage** : photo nette sans personne reconnaissable, du site officiel ou thématique de la commune, et les trois autres fiches du groupe de cinq.
+- Manosque (04), maraîchage bio (La Terre Ferme) : aucune photo vérifiée. **Déblocage** : photo du site officiel ou thématique.
+
+**Contradictions consignées (règle 5).** La passe du soir (Corse) donnait Sartène pour point d'arrêt, alors que la réserve 41.c interdit la même région deux passes de suite : la descente corse est reportée à une passe ultérieure. Aucune contradiction d'adresse relevée.
+
+**Point d'arrêt.** Passe suivante : hors Provence-Alpes-Côte d'Azur (règle 41.c). Si le 04 revient, reprendre Manosque sur le site de la Ville et l'office de tourisme pour trouver les trois fiches manquantes du groupe, sinon descendre à Digne-les-Bains (règle 248). Corse-du-Sud reste ouvert au classement, à reprendre à Sartène après une passe d'une autre région.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
