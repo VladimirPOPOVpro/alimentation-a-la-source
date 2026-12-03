@@ -61644,3 +61644,31 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : reprendre Saintes par la liste de producteurs de l'agglomération et le registre complet de la commune (pages 2 et suivantes de l'extraction Agence Bio, filtre sur Saintes). Si Saintes ne rend pas cinq points vérifiés, passer à Rochefort, puis à Royan (règle 247).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 3 décembre 2026, 12 h 45 (mode 2, Alpes-Maritimes (06) : Cagnes-sur-Mer sondée, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucun courriel à envoyer. Compteurs inchangés : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule, 1 310 fiches comptées sur le code postal. Réserve 41.c : la passe précédente (11 h 44) visait la Charente-Maritime (Nouvelle-Aquitaine), région exclue pour cette passe. Alpes-Maritimes retenu (PACA, déficit ≈ 3,3, 19 fiches publiées, dont Nice, Antibes, Cannes, Grasse et Vallauris). La commune la plus peuplée sans fiche est Cagnes-sur-Mer ; Saint-Laurent-du-Var, Menton et Mandelieu-la-Napoule suivent dans la descente.
+
+**Ce qui a été lu.**
+- Registre de l'Agence Bio, Alpes-Maritimes, première page (100 opérateurs sur 1 480) : presque uniquement des grossistes et des magasins généralistes ; les rares entrées de vente aux particuliers des communes visées sont des exploitations à nom de personne, écartées sans être décrites.
+- Recherche sur le marché des producteurs de Cagnes-sur-Mer : l'office de tourisme donne 8 h – 12 h 30 du mardi au samedi, l'agenda régional donne le dimanche, avec annulation par mauvais temps. Les deux sources se contredisent sur les jours ; rien n'est tranché.
+- Recherche magasins bio et producteurs de Cagnes-sur-Mer, Saint-Laurent-du-Var et Villeneuve-Loubet : des enseignes apparaissent dans des annuaires (Biocoop, Biobulle, La Vie Claire, Naturalia, un maraîcher bio à Villeneuve-Loubet), mais aucune fiche d'enseigne ni de producteur n'a été ouverte cette passe pour confirmer adresse, horaires et activité.
+- Bienvenue à la Ferme 06 : aucune exploitation membre confirmée à Vence, Carros ou Mougins par la recherche.
+
+**Vérifié.** Rien publié. Aucune fiche ne rend cinq points vérifiés : le marché de Cagnes a des horaires contradictoires, et les enseignes restent à confirmer sur leur propre site.
+
+**Fiches écartées pour doute sur une personne.** Deux exploitations du registre, portant un nom de personne dans leur dénomination, écartées cette passe (Alpes-Maritimes, communes de la côte et de l'arrière-pays). Aucun nom consigné.
+
+**Pistes non publiées** (anonymes) :
+- Alpes-Maritimes (06), Cagnes-sur-Mer : marché des producteurs locaux (Cité Marchande) ; déblocage = horaires confirmés par la Ville ou l'office de tourisme.
+- Alpes-Maritimes (06), Saint-Laurent-du-Var : enseigne bio de quartier ; déblocage = site de l'enseigne, téléphone et horaires vérifiés.
+- Alpes-Maritimes (06), Villeneuve-Loubet : maraîchage bio en vente directe ; déblocage = site ou fiche de l'exploitation et entrée active au registre bio.
+- Alpes-Maritimes (06), Cagnes-sur-Mer : magasin bio de centre-ville et enseigne spécialisée ; déblocage = fiche de l'enseigne et entrée active au registre.
+
+**Contradictions consignées (règle 5).** Jours du marché de Cagnes-sur-Mer : office de tourisme (du mardi au samedi) contre agenda régional (dimanche). Non tranchée ; à confirmer à la reprise.
+
+**Point d'arrêt.** Passe suivante : ne pas revenir en PACA ni en Nouvelle-Aquitaine à la passe immédiatement après (règle 41.c). Reprise possible de Cagnes-sur-Mer une fois les horaires confirmés, puis Saint-Laurent-du-Var (règle 247).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
