@@ -61816,3 +61816,30 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Contradictions consignées (règle 5).** Aucune contradiction d'adresse ; le seul doute porte sur la nature de l'entité (code 94.99Z), consigné ci-dessus.
 
 **Point d'arrêt.** Montmorillon éprouvée : Vienne est fermée à la descente (règle 247). Passe suivante : prochain département ouvert du classement, hors Hauts-de-France et hors départements clos, en tenant compte de la réserve 41.c.
+
+## Passe autonome du 3 décembre 2026, planifiée (mode 2, Eure-et-Loir (28) : Châteaudun sondée, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle ». Compteurs inchangés : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c, 93, 177 et 247.** Métropole seule (règle 93), dénominateur national, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr` (34 969 communes). Réserve 41.c : la passe précédente (planifiée, Vienne) visait la Nouvelle-Aquitaine, région exclue. Clos, épuisés ou en veille, écartés : Nord, Oise, Haute-Garonne, Loire, Savoie, Calvados, Hérault, Seine-Saint-Denis, Val-de-Marne, Yvelines, Haute-Corse, Ille-et-Vilaine, Haute-Marne, Vienne (descente fermée par la règle 247). Premier département éligible du classement : Eure-et-Loir (28, déficit 3,23, 5 fiches publiées). Le point d'arrêt de la passe du 16 novembre désignait Châteaudun puis Vernouillet.
+
+**Ce qui a été lu.**
+- Châteaudun (28200, 12 830 habitants), commune la plus peuplée sans fiche publiée après Dreux et Lucé (déjà éprouvées, règle 247).
+- Registre Agence Bio, département 28 : une seule entrée à Châteaudun, un opérateur de distribution sans vente aux particuliers. Aucun producteur vendant en direct n'y figure.
+- Le site chateaudun.fr est un annuaire commercial privé (« Site commercial privé »), pas le site de la Ville : non retenu comme source officielle.
+- Office de tourisme du Grand Châteaudun, rubrique « Les marchés » : quatre marchés listés (Châteaudun, Brou, La Bazoche-Gouet, Cloyes-les-Trois-Rivières), sans fiche de producteur, sans horaires détaillés, sans produits.
+- Page de la Ville sur les marchés (publication réseau social) : deux marchés hebdomadaires à Châteaudun, un jeudi matin et un samedi matin, datée de plus de six mois, non recoupée par le site de la Ville.
+- Un annuaire de pages jaunes donne un primeur à Châteaudun (rue de la Brouaze) sans preuve de vente directe de producteur : écarté, faute de pouvoir qualifier l'activité. Le primeur homonyme de Vernouillet trouvé dans la même recherche est dans les Yvelines (78540) : hors sujet.
+
+**Vérifié.** Un marché (au mieux) à Châteaudun, sources concordantes sur le jour mais pas sur les horaires. Aucun commerce de producteur ou de magasin bio indépendant qu'une source indépendante atteste. Cinq commerces vérifiables non atteints. Rien publié : aucune fiche, aucune photo, aucun changement de `data/marchands.json`. Total inchangé : 1 310 fiches.
+
+**Pistes non publiées** (anonymes) :
+- Eure-et-Loir (28), Châteaudun : marché du jeudi matin, place du 18-Octobre. **Déblocage** = horaires et liste des producteurs publiés par la Ville, ou confirmés par son service marchés.
+- Eure-et-Loir (28), Châteaudun : marché du samedi matin, place de la Liberté. **Déblocage** = même critère que ci-dessus.
+- Eure-et-Loir (28), Châteaudun : primeur de la rue de la Brouaze, activité de vente directe de producteur non qualifiée. **Déblocage** = site ou page du commerce montrant la provenance des produits, et téléphone publié par lui-même.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Contradictions consignées (règle 5).** L'adresse du registre Agence Bio et celle de l'annuaire régional concordent ; le doute porte sur l'activité réelle du primeur, consigné ci-dessus. Aucune contradiction d'adresse.
+
+**Point d'arrêt.** Châteaudun éprouvée sans fiche (règle 247). Prochaine commune de la descente : Vernouillet (12 310 habitants, Eure-et-Loir). Dans le registre Agence Bio, Vernouillet ne porte que des établissements de préparation sans vente aux particuliers : passe suivante à reprendre par l'annuaire régional ou la mairie avant toute recherche de producteurs. Hors Centre-Val de Loire à la passe suivante (règle 41.c).
