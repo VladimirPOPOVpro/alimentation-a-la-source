@@ -61789,3 +61789,30 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : ne pas revenir dans le Nord à la passe immédiatement après (règle 41.c). Cambrai ne rend pas cinq points : la descente de commune (règle 41.d) passe à la commune suivante du Nord sans fiche, en Hauts-de-France, par population, puis le classement se recalcule.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 3 décembre 2026, planifiée (mode 2, Vienne (86) : Montmorillon sondée, une piste solide, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle ». Compteurs inchangés : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c, 247 et 410.** Métropole seule. Classement recalculé sur 1 310 fiches. Hauts-de-France exclus (passe précédente : Nord). Clos ou épuisés, écartés : Nord, Oise, Haute-Garonne, Loire, Savoie, Calvados, Hérault, Seine-Saint-Denis, Val-de-Marne, Yvelines, Haute-Corse, Ille-et-Vilaine, Haute-Marne. Vienne (86, déficit 3,34) ouverte par son point d'arrêt : reprendre Montmorillon avant toute autre piste.
+
+**Ce qui a été lu.**
+- Montmorillon (86165, 5 821 habitants), commune la plus peuplée de la Vienne sans fiche publiée.
+- Registre des entreprises : un établissement actif (siège, 2 boulevard Gambetta, 86500), avec un établissement ouvert sur deux déclarés.
+- Que Choisir (carte circuit court) et Petit Futé donnent la même adresse pour un magasin de producteurs. Seul Que Choisir donne des horaires, sans vérification sur le site ou au téléphone du commerce.
+- Le code d'activité du registre (94.99Z, organisations associatives) ne correspond pas à un commerce de détail : à vérifier avant toute publication (statut associatif ou non).
+- Marché de la place du Maréchal-Leclerc : présence confirmée par deux annuaires, jour et horaires non datés en 2026 (mairie introuvable dans les résultats).
+- Cannelle Citron (magasin bio, place du Maréchal-Leclerc) : signalé par une seule recherche, aucune source d'enseigne lue.
+
+**Vérifié.** Une piste solide (adresse concordante, établissement actif), mais pas cinq commerces vérifiables : la règle de la commune (cinq fiches) n'est pas atteinte. Rien publié, donc aucune fiche ni photo ajoutée. Total inchangé : 1 310 fiches.
+
+**Pistes non publiées** (anonymes) :
+- Vienne (86), Montmorillon : magasin de producteurs, boulevard Gambetta (« March' Équitable »). Adresse et activité confirmées ; déblocage = statut associatif ou non tranché, horaires confirmés par le commerce ou par téléphone, et site ou page du commerce.
+- Vienne (86), Montmorillon : marché de la place du Maréchal-Leclerc. Déblocage = jour et horaires sur le site de la mairie ou de la Chambre d'agriculture de la Vienne.
+- Vienne (86), Montmorillon : magasin bio du centre. Déblocage = source d'enseigne ouverte avec horaires et téléphone.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Contradictions consignées (règle 5).** Aucune contradiction d'adresse ; le seul doute porte sur la nature de l'entité (code 94.99Z), consigné ci-dessus.
+
+**Point d'arrêt.** Montmorillon éprouvée : Vienne est fermée à la descente (règle 247). Passe suivante : prochain département ouvert du classement, hors Hauts-de-France et hors départements clos, en tenant compte de la réserve 41.c.
