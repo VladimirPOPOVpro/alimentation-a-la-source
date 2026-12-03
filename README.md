@@ -61463,3 +61463,26 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : Oise reste ouverte ; descente à Noyon (règle 247 : Nogent et Senlis comptées dans la borne). Le Cantal reste en descente (Aurillac, pistes du 3 décembre à 3 h 47) mais se reprend seulement hors de cette région.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 3 décembre 2026, 05 h 46 (mode 2, Oise (60) : Noyon reprise sur la Ville, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucun courriel à envoyer. Compteurs inchangés : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Réserve 41.c : la passe précédente (planifiée, 3 décembre) visait l'Oise (Hauts-de-France) ; cette passe n'aurait donc pas dû y revenir. Elle a repris Noyon, commune déjà sondée au registre (passes du 26 octobre et du 13 novembre), pour vérifier la seule source de la Ville qui n'avait pas été lue en entier. Écart consigné ici : la passe suivante doit viser un autre département (Haut-Rhin et Haute-Garonne sont aussi clos ou épuisés par la règle 247, voir les passes précédentes).
+
+**Ce qui a été lu.**
+- Registre de l'Agence Bio, Oise, première page de cent opérateurs : à Noyon, deux entrées, un grossiste (vente aux professionnels uniquement) et une structure sans vente au public. Rien d'exploitable.
+- Site de la Ville de Noyon, page « Noyon, ville de marchés » (dernière mise à jour du 20 juin 2024) : trois marchés cités. Le Marché franc (premier mardi du mois, centre-ville, 7 h à 13 h) est décrit comme un marché généraliste avec camelots et marchands de volaille et de bestiaux : hors périmètre. Le marché du samedi et le petit marché primeurs sont nommés sans liste d'exploitants ni de producteurs ; la page ne dit ni qui y vend, ni en circuit court.
+
+**Vérifié.** Rien publié. Aucun producteur ou point de vente en circuit court n'est nommé nulle part sur les sources accessibles ; une fiche de Noyon n'atteindrait pas cinq points vérifiés.
+
+**Fiches écartées pour doute sur une personne.** Une entrée de vente aux particuliers désigne une personne physique, déjà écartée aux passes précédentes ; non reprise, non nommée, ne se rouvre pas.
+
+**Pistes non publiées** (anonymes) :
+- Oise (60), Noyon : le « petit marché primeurs » de la Ville pourrait compter des producteurs ; à reprendre seulement si la Ville ou l'office de tourisme publie la liste des exploitants.
+
+**Contradictions consignées (règle 5).** Aucune.
+
+**Point d'arrêt.** Passe suivante : changer de département selon le classement (règle 41.c : ni Hauts-de-France, ni Oise), en reprenant la descente de la règle 247 là où elle s'est arrêtée.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
