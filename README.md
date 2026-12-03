@@ -61400,3 +61400,40 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Somme reste ouverte au titre de la descente (Albert et Péronne sondées : deux communes sur douze de la règle 247). La passe suivante doit d'abord recalculer le classement : le Cantal (15) est à 0,003 de la Somme et ne l'est plus si la Somme gagne une fiche. Sur la Somme, reprendre la page officielle de la Ville de Péronne pour le marché, puis descendre à la commune suivante par population sans fiche (Doullens, non vérifiée à cette passe). Le Cantal reste en second.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 3 décembre 2026, 3 h 47 (mode 2, Cantal (15) : Aurillac sondée, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucun courriel à envoyer. Compteurs inchangés : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c, 93, 177 et 247.** Métropole seule, dénominateur national (1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`, 34 969 communes). Réserve 41.c : la passe précédente (planifiée, Péronne) visait la Somme (Hauts-de-France), région exclue ; Nord, Oise et Pas-de-Calais sont donc écartés. Clos ou épuisés, écartés comme aux passes précédentes : Haute-Garonne, Loire, Isère, Savoie, Hérault, Calvados, Seine-Saint-Denis, Val-de-Marne, Yvelines, Vienne, Haute-Corse, Corse-du-Sud, Alpes-de-Haute-Provence, Eure-et-Loir, Landes, Ille-et-Vilaine, Seine-Maritime, Charente-Maritime, Loiret, Bas-Rhin, Seine-et-Marne, Dordogne, Ariège (descente en cours, Foix). Outre-mer écarté (règles 93 et 177). Retenu : **Cantal (15, Auvergne-Rhône-Alpes, déficit ≈ 2,74, 0 fiche)**.
+
+**Commune, règles 41.d et 247.** Commune la plus peuplée du Cantal sans fiche : **Aurillac (26 214 habitants)**. Descente de la règle 41.d : Aurillac d'abord, puis Saint-Flour (6 391) ou Arpajon-sur-Cère (6 361, même intercommunalité que la commune-centre) selon la règle 52.
+
+**Ce qui a été lu cette passe.**
+- Registre de l'Agence Bio, département 15 (sept pages de cent, 687 opérateurs) : à Aurillac, la plupart des entrées sont des grossistes, des grandes surfaces ou des personnes sans vente aux particuliers. Entrées retenues : la Biocoop Le Châtaignier (coopérative L'Arbre à Pain) et l'association AMAP BIO'rillac, déjà croisées par ailleurs.
+- Biocoop Le Châtaignier, 18 rue Victor Hugo : page magasin du réseau (arbreapain.biocoop.net, fiche Biocoop), horaires lundi 14 h–19 h, mardi à samedi 9 h 30–19 h, fermé le dimanche ; téléphone publié par le magasin ; géocodage BAN (lon 2,445726, lat 44,928707, score 0,97). Le siège de la coopérative, avenue du Général-Leclerc, est distinct du magasin : le registre le cite sous la raison sociale de la coopérative, ce qui explique l'écart d'adresse. Deux annuaires tiers donnent un autre téléphone et d'autres horaires, non retenus.
+- AMAP BIO'rillac, 1 rue Jean Moulin (Oustal del Telh) : site de l'association (amapbiorillac.com), distribution les mercredis de 17 h 30 à 19 h, paniers de saison, œufs, volailles, miel, viandes locales. Les annuaires tiers donnent d'anciens points de distribution (Maison du Garric, Ferme de l'Enclos Delteil), écartés comme obsolètes. Géocodage BAN (lon 2,426578, lat 44,917798, score 0,96). Bannière du site retenue comme image (1024 × 236).
+- Marché couvert, place de l'Hôtel de Ville : page officielle de la Ville (mercredis et samedis matin, producteurs locaux), géocodage BAN (lon 2,445141, lat 44,930222, score 0,96). Horaires contradictoires : samedi 7 h–13 h (site d'un producteur), 7 h 30–12 h 30 (office de tourisme), 8 h–13 h (annuaire tiers). Une adresse de la rue de la Coste apparaît dans un article tiers, non retenue.
+- Marché de Marmiers (jeudi matin, parking du centre commercial) : indiqué par la Ville, horaires 8 h–13 h donnés par un seul annuaire, environ cinquante commerçants mêlés aux producteurs ; adresse rue Léon-Blum contradictoire.
+- Ferme-fromagerie du centre-ville (AOP Cantal et Salers, charcuterie fermière) : site de l'exploitation, horaires mardi au samedi 9 h–12 h 30 et 14 h–19 h, fermé lundi et dimanche, confirmés par deux annuaires. Le nom de l'entreprise et le nom de domaine reprennent un patronyme : écartée pour doute sur une personne, voir ci-dessous.
+- Jardins de Laroquevieille (paniers bio en livraison à Aurillac) : pages datant de treize ans, activité et tarifs non vérifiés, écartée.
+- Ferme du Bruel (Saint-Illide) : marché d'Aurillac le samedi, mais l'exploitation est hors commune : écartée pour ce secteur.
+- Arpajon-sur-Cère, marché dominical : horaires contradictoires entre deux sources (8 h–12 h contre 8 h–13 h), pas de liste officielle de producteurs : non retenu.
+
+**Vérifié.** Rien publié. Aurillac rend trois points vérifiables avec deux sources ou plus (Biocoop, AMAP, marché couvert) et une ferme-fromagerie dont la publication est bloquée par le doute sur le nom, soit moins de quatre points publiables : la règle 52 n'autorise pas une zone partielle, et la règle 41.d reprend la descente.
+
+**Fiches écartées pour doute sur une personne.** Une ferme-fromagerie d'Aurillac dont le nom d'entreprise et le nom de domaine reprennent un patronyme ; aucune donnée personnelle reprise dans la fiche. Non reprise.
+
+**Pistes non publiées** (anonymes) :
+- Aurillac (15), magasin Biocoop Le Châtaignier : déblocage = un seul téléphone et des horaires confirmés, la coopérative ayant déjà publié la page magasin (réserve : deux annuaires tiers donnent d'autres horaires).
+- Aurillac (15), AMAP BIO'rillac : déblocage = un téléphone de contact ou une confirmation de la distribution du mercredi par l'association (site seul source).
+- Aurillac (15), marché couvert : déblocage = horaires du samedi confirmés par la Ville ; la page de la Ville ne donne pas d'horaires.
+- Aurillac (15), marché de Marmiers : déblocage = deuxième source municipale pour le lieu (rue Léon-Blum ou centre commercial) et horaires ; photo à trouver.
+- Aurillac (15), ferme-fromagerie AOP (motif : nom d'entreprise pouvant être patronymique) : déblocage = avis de la commune ou du registre sur la dénomination, ou un nom d'enseigne neutre fourni par l'exploitant.
+- Arpajon-sur-Cère (15), marché dominical : déblocage = horaires confirmés par la mairie.
+
+**Contradictions consignées (règle 5).** Horaires du magasin Biocoop (page magasin contre annuaires tiers) ; horaires du marché couvert (7 h, 7 h 30 et 8 h selon les sources) ; adresse du marché de Marmiers (centre commercial contre rue Léon-Blum) ; ancien point de distribution de l'AMAP. Non tranchées faute de source du commerce ou de la commune.
+
+**Point d'arrêt.** Passe suivante : Cantal reste ouvert (non visé à la passe précédente, donc permis par la réserve 41.c). Reprendre Aurillac par les pistes de la liste ci-dessus, la mairie d'Aurillac en premier. Si Aurillac ne rend pas quatre points publiables, descendre à Saint-Flour (ou Arpajon-sur-Cère si la passe retient le même intercommunalité, règle 52) selon la règle 247 ; Ariège (Foix) reste en attente et Haute-Garonne reste écartée.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
