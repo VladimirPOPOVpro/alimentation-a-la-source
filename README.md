@@ -61486,3 +61486,27 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : changer de département selon le classement (règle 41.c : ni Hauts-de-France, ni Oise), en reprenant la descente de la règle 247 là où elle s'est arrêtée.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 3 décembre 2026, 06 h 44 (mode 2, Hérault (34) : Mauguio ouverte, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». Une demande reste « en_cours » (#13, Var) : son enseigne est un prénom, et son message privé ne se consigne pas ici. Rien publié, aucun courriel envoyé. Compteurs : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`, DOM-TOM exclus (la validation de `lib/validateMerchants.ts` refuse hors métropole). Réserve 41.c : la passe précédente visait l'Oise (Hauts-de-France), les deux passes de la veille visaient la Somme et l'Oise ; l'Hérault n'était pas visé à la passe précédente. La descente de l'Hérault était ouverte (point d'arrêt de la passe du 5 octobre : Lunel, puis Castelnau-le-Lez, Lattes, Juvignac) ; la règle 247 la reprend à la commune suivante sans fiche : **Mauguio** (16 522).
+
+**Ce qui a été lu.**
+- Registre de l'Agence Bio, Hérault, première page de cent opérateurs. Dans les communes de la descente (Castelnau-le-Lez, Lunel, Mauguio, Agde), les entrées sont soit des grossistes, soit des structures sans vente au public, soit des personnes physiques : écartées pour doute sur une personne, non nommées, non rouvrables. Une entrée de Castelnau-le-Lez, de boulangerie et d'épicerie en vente aux particuliers, n'a pas de source indépendante à ce jour : rien publié.
+- Aucune source de la Ville de Mauguio n'a été relue dans cette passe. Sa page « Les marchés » et ses mentions légales restent à lire (la note du 5 octobre signale des photographies fermées).
+
+**Vérifié.** Rien publié. Aucune fiche de Mauguio ou de Castelnau-le-Lez ne rendrait cinq points vérifiés avec les sources lues.
+
+**Fiches écartées pour doute sur une personne.** Deux entrées de Mauguio, un nombre non précisé de Castelnau-le-Lez ; non nommées, ne se rouvrent pas.
+
+**Pistes non publiées** (anonymes) :
+- Hérault (34), Mauguio : marché et boutiques à lire sur la Ville et son registre ; à reprendre à son rang (règle 247).
+- Var (83), Villecroze : la demande en_cours (#13) reste ouverte ; l'enseigne est un prénom, rien ne se publie tant qu'un nom d'exploitant et une source indépendante ne sont pas connus.
+
+**Contradictions consignées (règle 5).** Aucune.
+
+**Point d'arrêt.** Passe suivante : reprendre Mauguio (Ville, mentions légales, registre complet de la commune), puis Lattes si Mauguio ne rend rien. Si l'Hérault est épuisé au sens de la règle 247, changer de département selon le classement, en dehors des Hauts-de-France, de l'Oise et de l'Auvergne-Rhône-Alpes du Cantal.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
