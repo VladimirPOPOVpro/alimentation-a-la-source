@@ -61510,3 +61510,29 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : reprendre Mauguio (Ville, mentions légales, registre complet de la commune), puis Lattes si Mauguio ne rend rien. Si l'Hérault est épuisé au sens de la règle 247, changer de département selon le classement, en dehors des Hauts-de-France, de l'Oise et de l'Auvergne-Rhône-Alpes du Cantal.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 3 décembre 2026, 07 h 44 (mode 2, Calvados (14) : Honfleur sondée, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucun courriel à envoyer. Compteurs inchangés : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule, outre-mer exclu, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Réserve 41.c : la passe précédente visait l'Hérault (Occitanie), région exclue ; la passe d'avant visait l'Oise (Hauts-de-France), également écartée par la note de la passe précédente. Le classement hors ces régions donne le Calvados en tête (déficit ≈ 3,5), la Loire et la Savoie ensuite ; la Loire est close par la règle 247 (plus de douze communes éprouvées), le Calvados n'est donc pas quitté. Descente : Honfleur (14600), commune suivante par population sans fiche après Ifs, Ouistreham, Mézidon-Vallée-d'Auge, Hérouville-Saint-Clair, Lisieux, Bayeux, Falaise, Mondeville et Vire. Colombelles reste en attente d'une enseigne propre.
+
+**Ce qui a été lu.**
+- Site de la Ville de Honfleur, rubrique « Marché alimentaire » : page vide, article daté du 18 mai 2020, aucune liste de marchés ni de producteurs.
+- Registre de l'Agence Bio, Calvados, page de cent opérateurs : à Honfleur, une entrée de vente aux particuliers sous un sigle sans enseigne identifiable, une entrée de grossiste (vente aux professionnels seulement) et deux structures sans vente au public. Rien d'exploitable en circuit court, et la première entrée ne se nomme pas ici.
+- Annuaire jours-de-marche.fr, commune de Honfleur : aucun producteur localisé à Honfleur même ; les fermes citées sont à Tourville-en-Auge et à Saint-Vincent-Cramesnil, hors commune, et l'annuaire agrège sans source primaire.
+- Recherche web : un guide régional de 2020 et une brochure de l'office de tourisme (2023) mentionnent des marchés (mardi et samedi place du Marché, mercredi et vendredi près du château) et une ferme maraîchère bio proche, sans nom de producteur vérifié à Honfleur même. Les horaires viennent de sources contradictoires ou anciennes.
+
+**Vérifié.** Rien publié. Aucune fiche de Honfleur ne rend cinq points vérifiés sur une source indépendante : la Ville ne liste ni marchés ni producteurs, et le registre n'en donne aucun dans la commune.
+
+**Fiches écartées pour doute sur une personne.** Une entrée du registre à Honfleur désignée par un sigle qui pourrait être celui d'une personne physique ; non nommée, non reprise, ne se rouvre pas.
+
+**Pistes non publiées** (anonymes) :
+- Calvados (14), Honfleur : la brochure de l'office de tourisme (2023) cite des marchés à horaires à confirmer ; à reprendre seulement si la Ville ou l'office publie une liste de producteurs.
+- Calvados (14), Colombelles : entrée du registre sans enseigne propre ; à examiner si une enseigne publique apparaît.
+
+**Contradictions consignées (règle 5).** Les horaires des marchés de Honfleur diffèrent entre le guide de 2020 et la publication de Normandie Tourisme (décembre 2023). Non tranché : rien publié sur ce point.
+
+**Point d'arrêt.** Le Calvados atteint la borne de douze communes éprouvées de la règle 247 (Honfleur comptée). Passe suivante : quitter le Calvados selon le classement, hors Occitanie (Hérault) et hors Hauts-de-France (Oise), en appliquant la règle 41.c.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
