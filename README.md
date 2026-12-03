@@ -61896,3 +61896,47 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : hors Provence-Alpes-Côte d'Azur (règle 41.c). Si le 04 revient, reprendre Manosque sur le site de la Ville et l'office de tourisme pour trouver les trois fiches manquantes du groupe, sinon descendre à Digne-les-Bains (règle 248). Corse-du-Sud reste ouvert au classement, à reprendre à Sartène après une passe d'une autre région.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 3 décembre 2026, 22 h 44 (mode 2, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». La demande n° 13 reste `en_cours`, inchangée : doute sur une personne (le nom de l'enseigne peut être un prénom, et le libellé des horaires est incomplet). Rien n'est publié, aucune réponse envoyée. Compteurs : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c, 93, 177 et 247.** Métropole seule, dénominateur national, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr` (34 969 communes). Réserve 41.c : la passe précédente (21 h 45) visait les Alpes-de-Haute-Provence (PACA), région exclue. Le classement brut donne en tête : Nord (59, +6,79), Haute-Garonne (31, +5,13), Seine-Saint-Denis (93, +4,74), Oise (60), Yvelines (78), Hérault (34), Loire (42), Val-de-Marne (94), Ille-et-Vilaine (35), Seine-et-Marne (77, +4,07), Calvados (14), Bas-Rhin (67, +4,04), Seine-Maritime (76, +3,97), Savoie (73), Pas-de-Calais (62). Tous ces départements sont clos ou épuisés par les passes précédentes (règle 247 : douze communes éprouvées sans succès, dont treize en Seine-et-Marne et douze en Bas-Rhin). Aucun département neuf ne porte donc une zone que la règle 248 autorise à éprouver : la passe s'arrête là, sans recherche de fiche.
+
+**Ce qui a été lu.** Rien de nouveau : le classement et l'historique des descentes (Seine-et-Marne, Bas-Rhin, Seine-Maritime, Pas-de-Calais) ont été relus dans ce README. Aucun site de commerce ni registre n'a été interrogé cette passe.
+
+**Pourquoi rien n'est publié.** Aucune zone neuve répondant aux règles 41.c, 247 et 248 ; aucune fiche isolée ne fait une zone (règle 52). Rien ne part, rien n'est modifié dans `data/marchands.json`, `public/images/` ou le code.
+
+**Fiches écartées pour doute sur une personne.** Aucune nouvelle cette passe. La demande n° 13 reste en attente pour le même motif que les passes précédentes.
+
+**Contradictions consignées (règle 5).** Aucune cette passe.
+
+**Point d'arrêt.** La descente par classement est épuisée pour les départements en tête. Passe suivante : une décision du responsable du site sur l'élargissement de la règle 247 (ou sur une autre source que le registre Agence Bio et les sites de communes) serait nécessaire pour débloquer une zone neuve ; sans elle, la passe suivante reproduira ce constat.
+
+**Publication.** Seule cette note est ajoutée au README. Total inchangé : 1 310 fiches.
+
+## Passe autonome du 3 décembre 2026, 23 h 45 (mode 2, Loiret (45) : Olivet sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». La demande n° 13 reste `en_cours`, inchangée : doute sur une personne. Rien n'est publié, aucune réponse envoyée. Compteurs : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c, 93, 177 et 247.** Métropole seule, dénominateur national, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr` (34 969 communes). Réserve 41.c : la passe précédente (22 h 44) ne visait aucune région ; la passe de 21 h 45 visait PACA, donc PACA reste exclue ici. Le classement recalculé par cette passe place en tête : Nord (59, +4,69), Haute-Garonne (31, +3,96), Oise (60, +3,77), Loire (42, +3,71), Savoie (73, +3,52), Calvados (14, +3,48), Seine-Saint-Denis (93, +3,38), Hérault (34, +3,37). Les écarts absolus ne reproduisent pas ceux de la passe de 22 h 44 (Nord +6,79) : le dénominateur diffère ; le classement, lui, est repris tel quel. Les départements déjà marqués clos ou épuisés dans les notes récentes sont écartés, comme le 22 h 44. Premier département éligible hors ces listes : **Loiret (45)**, Centre-Val de Loire, région non visée par la passe précédente. Outre-mer exclu (règle 177 et garde-fou de `lib/validateMerchants.ts`).
+
+**Commune, règle 41.d.** Commune la plus peuplée du 45 sans aucune fiche : **Olivet** (23 507 habitants). Les fiches du département sont à Orléans, Saran, Fleury-les-Aubrais, Saint-Jean-de-Braye et Saint-Cyr-en-Val ; Olivet n'en porte aucune.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, Loiret, première page (100 opérateurs) : les opérateurs domiciliés à Olivet sont des établissements de transformation, de distribution ou des particuliers ; un seul en vente directe aux particuliers, et son nom est celui d'une personne physique. Rien de publiable à ce stade.
+- Ni le site de la Ville ni l'office de tourisme n'ont été rouverts ici : la note de la passe du 7 octobre (Olivet : la Ville n'écrit que le jour, l'heure et la place de son marché du vendredi) reste la seule source de commune, et elle ne donne ni photo ni cinq commerces.
+
+**Vérifié.** Aucun commerce d'Olivet n'atteint deux sources indépendantes avec adresse et horaires confirmés. Moins de cinq commerces vérifiables. Rien publié : aucune fiche, aucune photo, aucun changement de `data/marchands.json`. Total inchangé : 1 310 fiches.
+
+**Pistes non publiées** (anonymes) :
+- Loiret (45), Olivet : marché du vendredi, jour et lieu publiés par la Ville, horaires et produits non confirmés. **Déblocage** : horaires et liste des producteurs sur une page de la Ville ou de l'office, et une photo.
+- Loiret (45), Olivet : un opérateur bio en vente directe enregistré au registre sous un nom de personne physique. **Déblocage** : aucun ; écarté pour doute sur une personne, ne se rouvre pas.
+
+**Fiches écartées pour doute sur une personne.** Une cette passe, à Olivet (une seule ligne, sans nom). La demande n° 13 reste en attente pour le même motif.
+
+**Contradictions consignées (règle 5).** Le dénominateur de la passe de 22 h 44 ne se retrouve pas avec les 1 310 fiches comptées sur le code postal ; le classement est donc relu ici sans correction de l'écart. Aucune contradiction d'adresse.
+
+**Point d'arrêt.** Olivet sondée sans fiche. Passe suivante : hors Centre-Val de Loire (règle 41.c). Le Loiret reste ouvert au classement ; Saint-Jean-de-Braye et Fleury-les-Aubrais sont ses suivantes par population, la descente est à reprendre au site de la Ville avant tout recensement par le registre.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
