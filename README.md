@@ -61693,3 +61693,54 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Ne pas reprendre Wattrelos sans source datée (rubrique marchés de la Ville ou liste des exposants publiée par les marchés). Passe suivante : Marcq-en-Barœul (40 184 habitants) par le même protocole, puis Cambrai. Le Nord reste en tête tant que la base ne bouge pas.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 3 décembre 2026, 14 h 45 (mode 2, Val-de-Marne (94) : Champigny-sur-Marne sondée, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucun courriel. Compteurs inchangés : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c et 410.** Métropole seule. Classement recalculé entier sur 1 310 fiches. Hauts-de-France exclus (la passe précédente visait le Nord). Haute-Garonne, Seine-Saint-Denis, Yvelines, Loire, Savoie, Calvados, Hérault, Ille-et-Vilaine et Haute-Corse tiennent leur état des notes précédentes et sont sautés. Premier éligible : le Val-de-Marne (94), déficit ≈ 4,25. Commune selon la règle 41.d : Champigny-sur-Marne (78 072 habitants), la plus peuplée du 94 sans fiche après Vitry-sur-Seine et Créteil, qui en ont. Champigny est déjà consignée dans les passes précédentes.
+
+**Ce qui a été lu.**
+- Site officiel de la Ville (champignysurmarne.fr) : refusé à l'accès automatisé (403), comme consigné plus haut. Ses PDF publics ont été repérés par recherche, sans liste de producteurs : le cahier des charges des commerçants de marché (2025 et 2026) n'énumère pas les exposants.
+- Registre Agence Bio, 94, première page relue (100 opérateurs) : à Champigny, des grossistes et distributeurs qui ne vendent ni aux particuliers ni en détail. Aucun point de vente en vente directe identifiable.
+- Recherche web : un marché du centre-ville (place Lénine) relevé par un annuaire participatif, sans jour ni horaire ; une épicerie participative (COOPALI) dont les horaires ne viennent que de Que Choisir (jeudi 20 h-21 h, samedi 10 h-11 h) ; un marché de Noël de décembre, qui n'est pas un marché de producteurs.
+
+**Vérifié.** Rien publié. Aucune fiche ne rend cinq commerces vérifiables sur deux sources indépendantes à Champigny : le marché n'a ni jour ni horaire officiel, l'épicerie n'a qu'une source.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Pistes non publiées** (anonymes) :
+- Champigny-sur-Marne (94), marché du centre-ville (place Lénine) : jours et horaires non confirmés par la Ville. Déblocage : liste ou page des marchés publiée par la Ville, ou fiche de l'office de tourisme qui nomme les producteurs.
+- Champigny-sur-Marne (94), épicerie participative : une seule source (Que Choisir), horaires partiels. Déblocage : site de l'épicerie, ou second annuaire concordant.
+- Champigny-sur-Marne (94), halle gourmande : projet municipal, aucun état actuel. Déblocage : confirmation d'ouverture par la Ville.
+
+**Contradictions consignées (règle 5).** Aucune.
+
+**Point d'arrêt.** Passe suivante : ne pas viser l'Île-de-France (règle 41.c, la passe présente y est). Le 94 reste ouvert tant que Champigny ne rend pas cinq points vérifiés ; la descente de commune se poursuit ensuite à Villejuif, déjà sondée à zéro, puis Ivry-sur-Seine, éprouvée. Le classement suivant, hors Île-de-France, hors Hauts-de-France et hors départements clos, donne le Bas-Rhin (67, déficit ≈ 4,04), puis la Seine-Maritime (76, ≈ 3,97) ; à recalculer au moment de la passe.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 3 décembre 2026, 15 h 45 (mode 2, Nord (59) : Marcq-en-Barœul sondée, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucun courriel. Compteurs inchangés : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c et 41.d.** Métropole seule. Passe précédente (14 h 45) : Île-de-France, donc exclue. Nord (59) en tête du classement recalculé, déficit ≈ 4,7. Commune la plus peuplée du Nord sans fiche et qui n'a pas encore été sondée : Marcq-en-Barœul (40 184 habitants), comme annoncé au point d'arrêt de la passe de 13 h 45.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, département 59, pagination complète filtrée sur la commune : quatre entrées à Marcq-en-Barœul, toutes en préparation, distribution en gros, ou sans vente aux particuliers. Une seule entrée déclare la vente aux particuliers avec une activité de distribution ; elle n'a pas été retenue, faute de dénomination et de site vérifiables.
+- Recherche web : trois marchés recensés par un annuaire participatif (jours non datés, aucun exposant), un magasin bio d'enseigne nationale (Label Vie, boulevard Clémenceau) cité par un article de presse, aucun magasin de producteurs identifié. Le guide de la Métropole lilloise n'a pas été accessible dans sa version détaillée.
+
+**Vérifié.** Rien publié. Marcq-en-Barœul ne rend aucun commerce de producteurs vérifié sur deux sources indépendantes ; la seule enseigne bio trouvée (Label Vie) n'a pas encore sa fiche : il faut son horaire, son téléphone et son site lus sur la source de l'enseigne, et une entrée active au registre.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Pistes non publiées** (anonymes) :
+- Marcq-en-Barœul (59), magasin bio d'enseigne nationale, boulevard Clémenceau : déblocage = page de l'enseigne avec horaires, téléphone, et entrée active au registre (règle 6).
+- Marcq-en-Barœul (59), trois marchés (jours non datés) : déblocage = rubrique marchés de la Ville, ou liste des exposants publiée par le marché.
+- Marcq-en-Barœul (59), entrée du registre Agence Bio en distribution (vente aux particuliers) : déblocage = dénomination et site vérifiés.
+
+**Contradictions consignées (règle 5).** Aucune.
+
+**Point d'arrêt.** Passe suivante : Cambrai (59), par le même protocole, la commune encore vierge la plus peuplée après Marcq. Le Nord reste en tête tant que la base ne bouge pas. Pour le classement, la passe de 14 h 45 (Val-de-Marne) ne doit pas être répétée à la passe immédiatement après.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. La note de 14 h 45, restée non commitée, est commitée avec celle-ci.
