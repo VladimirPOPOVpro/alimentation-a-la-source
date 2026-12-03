@@ -61437,3 +61437,29 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : Cantal reste ouvert (non visé à la passe précédente, donc permis par la réserve 41.c). Reprendre Aurillac par les pistes de la liste ci-dessus, la mairie d'Aurillac en premier. Si Aurillac ne rend pas quatre points publiables, descendre à Saint-Flour (ou Arpajon-sur-Cère, après vérification de la même intercommunalité, règle 52) selon la règle 247 ; Ariège (Foix) reste en attente et Haute-Garonne reste écartée.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 3 décembre 2026, planifiée (mode 2, Oise (60) : Senlis sondée, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucun courriel à envoyer. Compteurs inchangés : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Réserve 41.c : la passe précédente visait le Cantal (Auvergne-Rhône-Alpes), région exclue. Le Nord (59, déficit en tête) reste fermé par la règle 247. La Haute-Garonne, les Hauts-de-France hors Oise, la Haute-Corse et les autres départements clos ou épuisés sont écartés comme aux passes précédentes. Retenu : **Oise (60, Hauts-de-France, déficit ≈ 4,4)**, la descente étant déjà ouverte à Nogent-sur-Oise (passe du 2 décembre).
+
+**Commune, règles 41.d et 247.** Nogent-sur-Oise (21 907 habitants) n'a rendu aucun commerce vérifiable (registre bio : aucun opérateur déclaré à Nogent). La descente passe à **Senlis (15 157 habitants, 0 fiche)**.
+
+**Ce qui a été lu cette passe.**
+- Registre de l'Agence Bio, département 60 (sept pages de cent, 614 opérateurs) : à Senlis, une seule entrée, une enseigne de supermarché (Franprix). Écartée (commerce généraliste, MODERATION.md).
+- Aucune autre entrée de vente aux particuliers à Senlis. Pas de vérification de site, de photo ni de géocodage : sans source de producteur, rien à publier.
+
+**Vérifié.** Rien publié. Aucune fiche ne rend de source de vente directe à Senlis ; Nogent-sur-Oise non plus.
+
+**Fiches écartées pour doute sur une personne.** Aucune.
+
+**Pistes non publiées** (anonymes) :
+- Oise (60), Senlis : aucun producteur ou magasin de circuit court au registre bio ; à reprendre seulement si l'office de tourisme ou la Ville publie une liste de marchés ou de producteurs.
+- Oise (60), Noyon (12 971 habitants, 0 fiche) : une entrée du registre (association de territoire déclarée en vente aux particuliers) à examiner ; prochaine commune de la descente si Senlis reste sans source.
+
+**Contradictions consignées (règle 5).** Aucune.
+
+**Point d'arrêt.** Passe suivante : Oise reste ouverte ; descente à Noyon (règle 247 : Nogent et Senlis comptées dans la borne). Le Cantal reste en descente (Aurillac, pistes du 3 décembre à 3 h 47) mais se reprend seulement hors de cette région.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
