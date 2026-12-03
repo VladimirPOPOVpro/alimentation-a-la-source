@@ -61843,3 +61843,29 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Contradictions consignées (règle 5).** L'adresse du registre Agence Bio et celle de l'annuaire régional concordent ; le doute porte sur l'activité réelle du primeur, consigné ci-dessus. Aucune contradiction d'adresse.
 
 **Point d'arrêt.** Châteaudun éprouvée sans fiche (règle 247). Prochaine commune de la descente : Vernouillet (12 310 habitants, Eure-et-Loir). Dans le registre Agence Bio, Vernouillet ne porte que des établissements de préparation sans vente aux particuliers : passe suivante à reprendre par l'annuaire régional ou la mairie avant toute recherche de producteurs. Hors Centre-Val de Loire à la passe suivante (règle 41.c).
+
+### Passe autonome du 3 décembre 2026, soir (mode 2, Corse-du-Sud (2A) : Propriano sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». La demande n° 13 reste `en_cours`, inchangée : doute sur une personne (le nom de l'enseigne n'est pas distinguable d'un prénom, et le libellé des horaires est incomplet). Rien n'est publié, aucune réponse envoyée. Compteurs : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c, 93, 177 et 247.** Métropole seule, dénominateur national : 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr` (34 969 communes). Réserve 41.c : la passe précédente visait l'Eure-et-Loir (Centre-Val de Loire), région exclue ; la Corse est éligible. Clos ou épuisés, écartés : Nord, Oise, Haute-Garonne, Loire, Savoie, Calvados, Hérault, Seine-Saint-Denis, Val-de-Marne, Yvelines, Haute-Corse, Ille-et-Vilaine, Haute-Marne, Vienne, Eure-et-Loir. Outre-mer exclu par le garde-fou de `lib/validateMerchants.ts`. Premier département éligible du calcul : Corse-du-Sud (2A, déficit ≈ 3,2, zéro fiche).
+
+**Commune, règle 41.d.** Ajaccio et Porto-Vecchio ont déjà été sondées (passes d'octobre et de novembre) sans fiche publiée. Descente à la commune suivante de 2A par population : **Propriano** (3 996 habitants).
+
+**Ce qui a été lu.**
+- Recherche web sur Propriano (marché, producteurs, magasins bio) : trois résultats utiles, aucun site de la Ville ni de l'office de tourisme consulté ici ; un magasin bio de réseau national (franchise) à la zone commerciale de Santa Giulia ; un maraîcher bio en vente directe sur la route de Propriano, horaires non lus ; un marché de Propriano pour lequel aucun jour ni horaire n'a été confirmé. Le reste est un supermarché (exclu par `MODERATION.md`) ou un annuaire sans source d'enseigne.
+- Registre Agence Bio, Corse-du-Sud : la première page (100 opérateurs sur 437) lue ; pas de nouvel opérateur de vente directe à Propriano relevé dans cette page, mais la pagination n'a pas été complétée.
+- Géocodage BAN : l'adresse d'un commerce d'Ajaccio se rattache à une esplanade (score 0,44), pas à l'immeuble. Confirme la note de la passe d'octobre sur la coordonnée à l'estime.
+
+**Vérifié.** Aucun commerce de Propriano n'atteint deux sources indépendantes avec horaires et adresse confirmés. Cinq commerces vérifiables non atteints. Rien publié : aucune fiche, aucune photo, aucun changement de `data/marchands.json`. Total inchangé : 1 310 fiches.
+
+**Pistes non publiées** (anonymes) :
+- Corse-du-Sud (2A), Propriano : magasin bio de réseau national, zone commerciale de Santa Giulia. **Déblocage** = horaires et téléphone lus sur la page du réseau ou de l'enseigne, et critère « magasin bio indépendant » tranché (règle 40 et `MODERATION.md`, réseau franchisé).
+- Corse-du-Sud (2A), Propriano : maraîcher bio en vente directe, route de Propriano. **Déblocage** = horaires et produits publiés par l'exploitant, et une seconde source indépendante.
+- Corse-du-Sud (2A), Propriano : marché. **Déblocage** = jour et horaires sur le site de la Ville (rubrique marchés).
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe. La demande n° 13 (Villecroze, 83) reste en attente : rien n'est publié tant que le doute n'est pas levé.
+
+**Contradictions consignées (règle 5).** Aucune contradiction d'adresse relevée ; le doute porte sur la présence et les horaires du marché de Propriano, consigné ci-dessus.
+
+**Point d'arrêt.** Propriano sondée sans fiche (2A : Ajaccio, Porto-Vecchio, Propriano : trois communes éprouvées). Passe suivante : reprendre la descente à Sartène (3 742 habitants) par le registre Agence Bio complet (pagination à finir), puis le site de la commune. Corse-du-Sud reste ouvert au classement (règle 247 : moins de douze communes éprouvées).
