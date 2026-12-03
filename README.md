@@ -61563,3 +61563,29 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Aix-les-Bains compte deux passes sans quatre points vérifiés, la règle 247 ferme la commune à douze communes éprouvées : Aix-les-Bains et Chambéry sont comptées (Chambéry déjà couverte). Passe suivante : reprendre le localisateur officiel de l'enseigne et le site de la commune de Grésy-sur-Aix ; si la commune ne rend pas quatre points, descendre par la règle 247.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 3 décembre 2026, 09 h 44 (mode 2, Ariège (09) : Foix reprise, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucun courriel à envoyer. Compteurs inchangés : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c, 93, 177 et 247.** Métropole seule, dénominateur national, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr` (34 969 communes). Réserve 41.c : la passe précédente (08 h 44) visait la Savoie (Auvergne-Rhône-Alpes), région exclue ; le Cantal et l'Ain sortent donc du tirage. Outre-mer écarté (règles 93 et 177). Clos ou épuisés, écartés comme aux passes précédentes : Nord, Haute-Garonne, Oise, Loire, Savoie, Calvados, Hérault, Seine-Saint-Denis, Seine-et-Marne, Dordogne, Yvelines, Val-de-Marne, Vienne, Haute-Corse, Corse-du-Sud, Alpes-de-Haute-Provence, Seine-Maritime, Ille-et-Vilaine, Loiret, Bas-Rhin, Eure-et-Loir, Haute-Marne, Landes, Charente-Maritime, Isère, Pas-de-Calais, Somme, Haut-Rhin. Retenu : **Ariège (09, Occitanie, déficit ≈ 2,96, 0 fiche)**, département ouvert depuis le point d'arrêt de la passe de 23 h 45 ; Foix (9 934 habitants) est la commune suivante de la descente après Pamiers (16 473 habitants), déjà éprouvée sans fiche.
+
+**Ce qui a été lu cette passe.**
+- Site de la Ville de Foix (mairie-foix.fr, rubrique « Foires et marchés ») : page officielle des marchés. Le mardi : « marché local et alimentaire », sous la Halle aux grains, de 7 h 30 à 13 h 30, producteurs locaux prioritaires, revente autorisée sous conditions. Le vendredi : Allées de Villote, Halle aux grains, Halle Saint-Volusien et Place Violet, produits du terroir, artisanat, fleurs, légumes et habillement ; aucun horaire dans le texte lu de la page.
+- Registre des établissements : BIOCOOP MIRABELLE, 20 rue Saint-Vincent, établissement actif. Le site de l'enseigne ne rend pas ses pages de magasin sans exécution de script : horaires non lus.
+
+**Vérifié.** Rien publié. La Ville confirme désormais les deux marchés (lieux et jour) : c'est la deuxième source municipale attendue pour le marché du mardi, et la première pour le lieu du vendredi. Mais Foix ne rend que deux points sourcés sur la Ville, et l'horaire du vendredi reste absent de sa page. Le magasin Biocoop est actif au registre sans horaire lu sur une source de l'enseigne. La règle 52 et le groupement de cinq fiches sur une même commune interdisent de publier une fiche isolée ou un lot de trois ou quatre points.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Pistes non publiées** (anonymes) :
+- Foix (09) : marché du mardi, désormais sourcé sur la page de la Ville (7 h 30 à 13 h 30) ; à publier avec quatre autres points.
+- Foix (09) : marché du vendredi, lieux sourcés par la Ville ; horaire à trouver (7 h 30 ou 8 h selon les sources).
+- Foix (09) : Biocoop rue Saint-Vincent, actif au registre ; horaires à lire sur l'enseigne quand son magasin est accessible.
+- Foix (09) : brasserie, ferme du Vignoble, chocolaterie, et Biocoop avenue du Général-Leclerc (raison sociale contradictoire), déjà listées aux passes précédentes.
+
+**Contradictions consignées (règle 5).** Horaires du marché du vendredi de Foix (7 h 30 contre 8 h) : non tranchés, la page de la Ville ne les donne pas. Rien publié sur ce point.
+
+**Point d'arrêt.** Passe suivante : l'Occitanie (Ariège) est écartée par la règle 41.c, puisque cette passe la vise. Foix reprendra à la passe qui suit, avec le déficit recalculé : si les horaires du Biocoop ou du vendredi ne sont toujours pas lisibles, la descente passe à Saint-Girons (6 008 habitants) selon la règle 247 (borne de douze communes, Pamiers et Foix comptées).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
