@@ -61371,3 +61371,32 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : Vienne reste ouverte au titre du déficit, mais la règle 247 borne la descente à douze communes. Il reste Saint-Martin-la-Pallu (onzième ou douzième) ; une fois Montmorillon ou Saint-Martin-la-Pallu éprouvée, Vienne est fermée à la descente et le département suivant prend la passe, avec la réserve 41.c. Reprendre Montmorillon par la mairie (marchés) et la Chambre d'agriculture de la Vienne avant toute autre piste.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 3 décembre 2026, planifiée (mode 2, Somme (80) : Péronne sondée, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucun courriel à envoyer. Compteurs inchangés : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c, 93 et 177.** Métropole seule, dénominateur national (1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`, 34 969 communes). Réserve 41.c : la passe précédente (fin de journée) visait la Vienne (Nouvelle-Aquitaine), région exclue. Outre-mer écarté (règles 93 et 177). Clos ou épuisés, écartés comme aux passes précédentes. Classement après retraits : **Somme (80, Hauts-de-France, déficit ≈ 2,742)**, devant le Cantal (15, ≈ 2,740), à 0,003 près. La Somme est retenue : sa descente est ouverte (Albert sondée le 3 décembre, passe de 11 h 45), et sa région n'a pas été visée à la passe précédente.
+
+**Commune, règles 41.d et 247.** Descente ouverte : Albert (80300) sondée à la passe de 11 h 45 ; Péronne (80200) reprend la descente, selon la note de cette passe.
+
+**Ce qui a été lu cette passe.**
+- Registre de l'Agence Bio, département 80 (cinq pages de cent, 594 opérateurs) : à Péronne, huit entrées, toutes des opérateurs de préparation, de distribution ou de stockage, sans vente aux particuliers. Une entrée est au nom d'une personne : écartée pour doute sur une personne, ne se rouvre pas.
+- Marché hebdomadaire de Péronne : samedi, 7 h à 13 h, places André-Audinot et Louis-Daudré ; une vingtaine de producteurs selon les sources, mêlés à des commerçants itinérants. Trouvé par quatre sources (ville-peronne.fr, office de tourisme Peronne Haute Somme, Saveur Marché, cacaoapp) ; une source (PanierPrêt) donne 7 h à 12 h, contradiction consignée. La page de la Ville citée par le moteur de recherche n'a pas été ouverte directement : son URL n'a pas répondu lors de la passe.
+- La Vie Claire, rue d'Athènes : magasin bio confirmé par deux sources tierces (Best of Bio, PagesJaunes) et par l'aperçu du moteur de recherche, qui donne un horaire mardi et jeudi de 9 h–12 h puis 14 h–19 h, mercredi 14 h–18 h, vendredi et samedi 9 h–19 h, fermé le lundi. Le site de l'enseigne n'a pas été ouvert (URL testée : 404).
+- Mangeons Frais, avenue de l'Europe : primeur sans label bio, écarté (règle 40).
+- Producteurs bio en vente directe autour de Péronne (local.bio) : hors commune, non retenus.
+
+**Vérifié.** Rien publié. Péronne ne rend qu'un point vérifié à deux sources (le marché) et un magasin bio dont les horaires diffèrent selon les sources ; le compte n'atteint pas quatre points, et la règle 52 n'autorise pas une zone partielle.
+
+**Fiches écartées pour doute sur une personne.** Une entrée du registre Agence Bio à Péronne, au nom d'une personne. Non reprise.
+
+**Pistes non publiées** (anonymes) :
+- Péronne (80) : marché hebdomadaire du samedi, déblocage = horaires tranchés entre 7 h–12 h et 7 h–13 h sur la page officielle de la Ville, plus une liste de producteurs publiée par la Ville ou l'office.
+- Péronne (80) : magasin bio rue d'Athènes (La Vie Claire), déblocage = horaires confirmés sur le site de l'enseigne ou par le magasin.
+
+**Contradictions consignées (règle 5).** Horaires du marché de Péronne (7 h–13 h contre 7 h–12 h). Horaires du magasin bio de la rue d'Athènes (sources tierces seulement). Non tranchées faute de source officielle lisible.
+
+**Point d'arrêt.** Somme reste ouverte au titre de la descente (Albert et Péronne sondées : deux communes sur douze de la règle 247). La passe suivante doit d'abord recalculer le classement : le Cantal (15) est à 0,003 de la Somme et ne l'est plus si la Somme gagne une fiche. Sur la Somme, reprendre la page officielle de la Ville de Péronne pour le marché, puis descendre à la commune suivante par population sans fiche (Doullens, non vérifiée à cette passe). Le Cantal reste en second.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
