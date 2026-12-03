@@ -13663,6 +13663,24 @@ Lignes anonymes, écrites à la passe du 8 octobre 2026 (cent quatre-vingt-quatr
   454) ; sa page sur le marché de Vannes a été ouverte avant ses mentions, rien de ce qu'elle porte ne nourrit une
   fiche (règle 252). **Arradon** : le site de la commune n'ouvre aucune connexion.
 
+### Passe autonome du 3 décembre 2026 (Haute-Garonne, Balma sondée, descente vers Castanet-Tolosan) : aucune publication
+
+**Mode.** Backlog vide : mode 2. Aucune demande, aucun email.
+
+**Classement, règle 41.** Outre-mer écarté (règle 177). Hauts-de-France exclus (passe précédente du jour, règle 41.c). Retenu : Haute-Garonne (31), déficit 3,96, conformément au point d'arrêt du 2 décembre.
+
+**Commune, règle 41.d.** Muret reste sans fiche mais n'a toujours pas de source exploitable ; Balma (17 772 habitants) est la suivante par population sans fiche.
+- Registre Agence Bio, Haute-Garonne : un seul opérateur à Balma, une maison de vins en vente particuliers, qui ne relève pas des producteurs du site : écarté.
+- Recherche web : un marché de producteurs du mercredi et du samedi matin est annoncé par un annuaire de marchés (08 h-12 h), mais sans page de la Ville, sans liste d'exposants vérifiée, et avec des noms de particuliers pour les producteurs cités : rien n'est retenu.
+- Un magasin bio de Balma annoncé par un annuaire est signalé fermé en décembre 2023 par une autre source, le second annuaire le donne toujours ouvert : contradiction consignée, fiche non publiée (règle 5).
+- Vente directe à la ferme recensée par des annuaires, horaires datés et sans contact vérifié : non publiée.
+
+**Pourquoi rien n'est publié.** Balma ne rend pas cinq commerces vérifiables : aucune source officielle de la commune retenue, une seule entrée au registre qui n'est pas un producteur, et des fermes dont les seules sources sont des annuaires datés.
+
+**Fiches écartées pour doute sur une personne** : plusieurs opérateurs du registre Agence Bio à Balma et Toulouse portent des noms de personnes physiques ; non notés ici.
+
+**Point d'arrêt.** Passe suivante : Haute-Garonne reste ouverte. Relire le site de la Ville de Muret dès qu'il répond ; sinon descendre à Castanet-Tolosan (15 317 habitants, sans fiche), en cherchant d'abord la page marchés de la Ville et l'office de tourisme. Balma reste en piste : à reprendre seulement si la Ville de Balma publie une liste d'exposants.
+
 ### Passe autonome du 2 décembre 2026 (Haute-Garonne, Muret puis Plaisance-du-Touch sondées) : aucune publication
 
 **Mode.** Backlog vide : mode 2. Aucune demande, aucun email.
