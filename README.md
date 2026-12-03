@@ -61617,3 +61617,30 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Le Cantal ne peut pas être visé deux passes de suite (règle 41.c) : la passe suivante doit viser un autre département hors Occitanie, par le classement, en commençant par la Charente-Maritime (17). Aurillac reste en descente et se reprendra à la passe qui suivra, avec Saint-Flour en repli selon la règle 247.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 3 décembre 2026, mode 2, Charente-Maritime (17) : Saintes et Rochefort sondées, rien publié
+
+**Backlog.** Vide : aucune demande « nouvelle », aucun courriel à envoyer. Compteurs inchangés : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule, 1 310 fiches comptées sur le code postal. Réserve 41.c : la passe précédente (10 h 45) visait le Cantal (Auvergne-Rhône-Alpes), et la note de cette passe désignait la Charente-Maritime (17) comme passe suivante, hors Occitanie. Charente-Maritime retenue. Dix fiches déjà publiées, dont cinq à La Rochelle (marchés et une ferme de Saint-Xandre, Salles-sur-Mer et Châtelaillon-Plage). La commune la plus peuplée sans fiche est Saintes ; Rochefort vient ensuite, Royan et Saint-Jean-d'Angély après.
+
+**Ce qui a été lu.**
+- Recherche sur les marchés de Saintes : les horaires trouvés (marché Saint-Pierre, marché de la Gare, marché de Chaniers, marché de Pisany) viennent d'agendas dont la période de validité s'achève fin 2025. Aucun n'est confirmé pour 2026. Les pages de l'office de tourisme de Saintes et la liste de producteurs publiée par l'agglomération de Saintes n'ont pas été ouvertes en entier cette passe.
+- Recherche sur Rochefort : une ferme-magasin (La Ferme des 4 Ânes) apparaît sur un annuaire de magasins de producteurs, avec des horaires qui datent d'une fiche ancienne ; une épicerie régionale et bio (Le Petit Commerce) et une boutique bio (Biomonde) sont citées par l'office de tourisme local. Aucun marché de producteurs vérifié à Rochefort même.
+- Registre de l'Agence Bio, Charente-Maritime, première page (100 opérateurs sur 1 419) : aucune entrée à Saintes, Rochefort ou Royan avec vente aux particuliers, hors une pépinière bio hors circuit alimentaire. Les pages suivantes ne sont pas encore lues.
+
+**Vérifié.** Rien publié. Aucune fiche de Saintes ou de Rochefort ne rend cinq points vérifiés : les marchés ont des horaires périmés, les magasins ont des horaires non confirmés par l'enseigne, et les sources de registre sont incomplètes.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Pistes non publiées** (anonymes) :
+- Charente-Maritime (17), Saintes : marchés Saint-Pierre, de la Gare, de Chaniers et de Pisany ; déblocage = horaires 2026 confirmés par la Ville ou l'office de tourisme.
+- Charente-Maritime (17), Saintes : liste de producteurs publiée par l'agglomération (PDF) ; à lire entièrement à la reprise, et à croiser avec le registre pour chaque exploitant.
+- Charente-Maritime (17), Rochefort : ferme-magasin (Les 4 Ânes) ; déblocage = téléphone et horaires confirmés par la ferme elle-même.
+- Charente-Maritime (17), Rochefort : boutique bio Biomonde et épicerie régionale Le Petit Commerce ; déblocage = fiche de l'enseigne et entrée active au registre.
+
+**Contradictions consignées (règle 5).** Aucune à trancher cette passe.
+
+**Point d'arrêt.** Passe suivante : reprendre Saintes par la liste de producteurs de l'agglomération et le registre complet de la commune (pages 2 et suivantes de l'extraction Agence Bio, filtre sur Saintes). Si Saintes ne rend pas cinq points vérifiés, passer à Rochefort, puis à Royan (règle 247).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
