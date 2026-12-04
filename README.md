@@ -62333,3 +62333,29 @@ Une fiche isolée ne rend pas la zone utilisable (règle 52). Rien n'est ajouté
 **Point d'arrêt.** Passe suivante : Landerneau reprise au registre (Biocoop et autres commerces de la commune) et au registre Agence Bio du 29 ; si la commune ne rend toujours pas cinq points, descendre au suivant de la descente du Finistère (règle 247), et sinon la passe suivante recalcule le classement.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 4 décembre 2026, passe de nuit (mode 2, Loire (42) : Roanne sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». Compteurs inchangés : en_cours 1, intégrées 6, refusées 6. Aucun email envoyé.
+
+**Secteur, règles 41 et 41.c.** Métropole seule, dénominateur national (34 969 communes, 66,7 millions d'habitants), 1 310 fiches comptées sur le code postal, 2A et 2B séparés. Déficit le plus élevé en métropole : Ain et Loiret non retenus faute de passe ouverte ; la passe précédente visait la Haute-Garonne (réserve 41.c, région Occitanie), la Seine-Saint-Denis et le Nord sont déjà éprouvés. Retenu : **Loire (42)**, dont la commune la plus peuplée sans aucune fiche est **Roanne (42300, 35 409 habitants)** ; Saint-Chamond, plus peuplée, porte déjà une fiche.
+
+**Ce qui a été trouvé.**
+- Marché de la place du Marché : vendredi matin (et mardi selon une fiche touristique). Sources datées (2020 à 2024), aucun horaire 2026 confirmé.
+- Magasin bio du centre-ville, avec horaires mercredi et vendredi matin : source de 2019, non actualisée.
+- Marché de producteurs fermiers annoncé : date passée (décembre 2025), non retenu.
+- Registre Agence Bio, département 42 (1 414 opérateurs, pagination complète) : la commune compte une vingtaine d'opérateurs, pour l'essentiel des grossistes, des logisticiens, des laboratoires de préparation et des enseignes de grande distribution ; deux exploitants en entreprise individuelle déclarent une vente aux particuliers avec le nom patronymique dans la raison sociale : **écartés pour doute sur une personne, ne se rouvrent pas**.
+
+**Pourquoi rien n'est publié.** Roanne ne rend que deux points, dont les horaires ne sont attestés que par des sources anciennes. Aucune commune ne peut être éprouvée à cinq fiches vérifiées avec horaires actuels. Une fiche isolée n'est pas publiée. Aucune photo n'est déposée.
+
+**Pistes non publiées** (anonymes) :
+- Loire (42), Roanne : marché de la place du Marché ; **déblocage** : jours et horaires 2026 confirmés par la ville ou l'agglomération, puis trois fiches de producteurs ou de commerces.
+- Loire (42), Roanne : magasin bio du centre-ville ; **déblocage** : horaires actuels publiés par le magasin.
+
+**Fiches écartées pour doute sur une personne.** Deux (Roanne, registre Agence Bio), sans nom.
+
+**Contradictions consignées (règle 5).** Aucune contradiction de fait ; l'absence d'horaires 2026 est une lacune, pas une contradiction.
+
+**Point d'arrêt.** Passe suivante : recalculer le classement (règle 41) ; si Roanne doit être reprise, elle l'est avec le marché de la ville et le magasin bio ; sinon descendre à Saint-Chamond (une fiche déjà publiée, à compléter).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
