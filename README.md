@@ -62279,3 +62279,31 @@ Une fiche isolée ne rend pas la zone utilisable (règle 52). Rien n'est ajouté
 **Point d'arrêt.** Passe suivante : recalculer le classement (règle 41) sur les départements non encore éprouvés, et reprendre au premier d'entre eux la descente des communes les plus peuplées sans fiche.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 4 décembre 2026, soir (mode 2, Haute-Garonne (31) : Castanet-Tolosan sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». Compteurs inchangés : en_cours 1, intégrées 6, refusées 6. Aucun email envoyé.
+
+**Secteur.** Classement recalculé sur `geo.api.gouv.fr` (34 969 communes, 1 310 fiches comptées sur le code postal, 2A et 2B traités à part). Nord (59) et Oise (60) restent closes. Haute-Garonne (31) est retenue : la passe précédente visait Balma, mais la passe de fin de journée n'en visait aucun, donc la réserve 41.c ne l'exclut plus. Commune : **Castanet-Tolosan (31320, 15 317 habitants)**, point d'arrêt indiqué par la passe de l'après-midi (règle 247).
+
+**Ce qui a été trouvé.**
+- Marchés : un marché se tient le **samedi** place Argyroupoli (avenue Pierre-Mendès-France), et un marché **le vendredi** sous la Halle Lauragaise. Source : agendas d'événements municipaux et annuaire participatif. Le site officiel de la commune n'est pas sorti dans les résultats de recherche ; jours et horaires précis non confirmés.
+- Registre Agence Bio, département 31 (2 860 opérateurs lus sur 29 pages) : deux exploitants déclarent une vente aux particuliers à Castanet-Tolosan. L'un est une entreprise individuelle dont le nom patronymique figure dans la raison sociale : **écarté pour doute sur une personne**, ne se rouvre pas. L'autre est une ferme, sans site ni horaires trouvés ; non publiée.
+- Une ferme de vente directe, nommée dans un annuaire tiers, n'a ni site ni horaires trouvés dans les sources consultées.
+- Un magasin bio, sur l'avenue du Lauragais, est inscrit au registre comme vendant aux professionnels seulement : non retenu.
+- Le lycée agricole d'Auzeville et la ferme de la Cité des Sciences Vertes (commune) vendent au public par intermittence ; aucune information d'horaires vérifiée : non retenus.
+
+**Pourquoi rien n'est publié.** Castanet-Tolosan ne rend qu'un ou deux points vérifiables (les marchés, sans horaires officiels confirmés). Aucune fiche n'atteint le seuil de cinq fiches vérifiées groupées sur la commune. Une fiche isolée n'est pas publiée.
+
+**Pistes non publiées** (anonymes) :
+- Haute-Garonne (31), Castanet-Tolosan : marchés du vendredi et du samedi ; **déblocage** : horaires et jours confirmés par le site de la commune ou la mairie, puis trois à quatre fiches de producteurs ou de fermes.
+- Haute-Garonne (31), Castanet-Tolosan : ferme de vente directe signalée au registre Agence Bio ; **déblocage** : site ou horaires publiés par la ferme.
+- Haute-Garonne (31), Castanet-Tolosan : exploitant en entreprise individuelle en vente aux particuliers ; **écartée pour doute sur une personne**, ne se rouvre pas.
+
+**Fiches écartées pour doute sur une personne.** Une (Castanet-Tolosan, registre Agence Bio), sans nom.
+
+**Contradictions consignées (règle 5).** Aucune contradiction de fait ; l'absence de confirmation officielle des jours de marché est une lacune, pas une contradiction.
+
+**Point d'arrêt.** Passe suivante : reprendre Castanet-Tolosan si le site de la commune apparaît, sinon passer à la commune suivante du 31 par population (Balma reste ouverte, selon la note de l'après-midi).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
