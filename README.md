@@ -62307,3 +62307,29 @@ Une fiche isolée ne rend pas la zone utilisable (règle 52). Rien n'est ajouté
 **Point d'arrêt.** Passe suivante : reprendre Castanet-Tolosan si le site de la commune apparaît, sinon passer à la commune suivante du 31 par population (Balma reste ouverte, selon la note de l'après-midi).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 4 décembre 2026, planifiée (mode 2, Finistère (29) : Landerneau sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle » ; compteurs inchangés : en_cours 1, intégrées 6, refusées 6. Aucun email envoyé.
+
+**Secteur, règles 41, 41.c, 247 et 248.** Métropole seule (outre-mer exclu), dénominateur national (34 969 communes, 66,2 millions d'habitants), 1 310 fiches comptées sur le code postal, 2A et 2B séparés. Le Nord et l'Oise sont clos, la Haute-Garonne est visée par la passe précédente (réserve 41.c, région Occitanie), la Seine-Saint-Denis est épuisée selon les notes antérieures. La descente du Finistère, engagée par les passes de 02 h 50 et 03 h 46, reprend à **Landerneau (29800, 16 363 habitants, 0 fiche)** selon la règle 247.
+
+**Ce qui a été trouvé.**
+- Marché de Landerneau : marché hebdomadaire du centre historique, les mardis, vendredis et samedis matin, une vingtaine d'exposants (mardi excepté). Source : fiche de l'office de tourisme du Pays de Landerneau-Daoulas. Jours et horaires à reconfirmer auprès de la commune.
+- Magasin Biocoop, 11 rue Henri Dunant, 29800 Landerneau, téléphone publié par l'enseigne. Enseigne à plusieurs magasins, admise par la règle 3 ; horaires complets non relevés cette passe (lundi à partir de 12 h), donc `a_confirmer` si publié.
+- Un producteur de marchés (ferme de vente sur les marchés de producteurs de la ville) n'est attesté que par un réseau social : non retenu.
+- Le marché de La Forest-Landerneau et le marché de Daoulas relèvent d'autres communes : non comptés.
+- Le registre des entreprises n'a pas été relu pour Landerneau cette passe, et le registre Agence Bio du Finistère n'a pas été parcouru : ce sont les pièces à réunir pour atteindre cinq points.
+
+**Pourquoi rien n'est publié.** Landerneau ne rend que deux points vérifiables (le marché et le magasin bio), loin du seuil de cinq fiches groupées sur une commune. Une fiche isolée n'est pas une zone (règle 52) ; elle attend en pistes avec son travail.
+
+**Pistes non publiées** :
+- Finistère (29), Landerneau : marché du centre historique (office de tourisme) ; **déblocage** : jours et horaires confirmés par la commune, puis trois fiches de producteurs ou de commerces.
+- Finistère (29), Landerneau : magasin bio de l'enseigne Biocoop ; **déblocage** : horaires publiés par le magasin (page de l'enseigne).
+- Finistère (29), Landerneau : producteurs des marchés de producteurs de la ville ; **déblocage** : site ou adresse publiés par chaque producteur.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Point d'arrêt.** Passe suivante : Landerneau reprise au registre (Biocoop et autres commerces de la commune) et au registre Agence Bio du 29 ; si la commune ne rend toujours pas cinq points, descendre au suivant de la descente du Finistère (règle 247), et sinon la passe suivante recalcule le classement.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
