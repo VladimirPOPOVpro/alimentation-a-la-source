@@ -62114,3 +62114,35 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : hors PACA et hors Ariège si Foix reste sans déblocage après une seconde tentative, selon la règle 247 ; la piste la plus avancée reste la descente du Finistère (Landerneau, note du 02 h 50), en commençant par une photographie permise du lieu.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 4 décembre 2026, 10 h 44 (mode 2, Alpes-Maritimes (06) : Cagnes-sur-Mer reprise, rien publié)
+
+**Backlog.** Aucune demande « nouvelle » ; compteurs inchangés : en_cours 1, intégrées 6, refusées 6. Aucun email envoyé.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule, outre-mer exclu, dénominateur national (34 969 communes, 68,95 millions d'habitants), 1 310 fiches comptées sur le code postal. Réserve 41.c : la passe précédente (07 h 45) visait l'Ariège (Occitanie), région exclue ; PACA n'est donc pas interdite. Les départements écrits comme clos ou épuisés dans les notes précédentes sont sautés. Premier département ouvert au classement : **Alpes-Maritimes (06), déficit ≈ 3,34, 19 fiches**. Dans ce département, la commune la plus peuplée sans fiche est **Cagnes-sur-Mer (06800, 53 354 habitants, 0 fiche)**.
+
+**Ce qui a été fait.** Relecture du registre Agence Bio pour le 06 (trois pages de cent) : une quinzaine d'opérateurs à Cagnes-sur-Mer, dont la plupart sont des personnes physiques ou des fournisseurs de gros ; écartés pour doute sur une personne, ils ne se rouvrent pas. Recherche de sources sur le marché des producteurs locaux, sur le magasin bio de l'avenue Auguste-Renoir (Biocoop) et sur le magasin bio de l'avenue de Nice (Que Choisir, circuit court).
+
+**Pourquoi rien n'est publié.** Cagnes-sur-Mer ne rend pas cinq points vérifiables :
+- le magasin bio de l'avenue Auguste-Renoir est un point Biocoop dont le registre d'entreprises confirme une entité active, mais l'adresse diffère entre sources (9-11 et 7-9 avenue Auguste-Renoir) : contradiction de fait, règle 5 ;
+- le magasin bio de l'avenue de Nice n'a pas de correspondance active à Cagnes au registre (la seule entité trouvée sous ce nom est dans les Bouches-du-Rhône) : règle 6, non publié ;
+- le marché des producteurs locaux (zone piétonne, Cité marchande) est confirmé par plusieurs fiches, mais les jours diffèrent selon les sources (dimanche seul, ou du mardi au samedi) : fait contesté, non publié tant que la mairie ne tranche pas ;
+- une épicerie « anti-gaspi » et une épicerie de producteurs de l'avenue des Oliviers et de l'avenue de Verdun figurent sur une liste de commerces labellisés (CCI), sans site propre ni téléphone vérifié : pas encore publiables ;
+- aucun AMAP ni ferme en vente directe identifiée à Cagnes-sur-Mer dans les sources consultées.
+
+Une fiche isolée ne rend pas la zone utilisable (règle 52). Rien n'est ajouté à `data/marchands.json`, aucune photo n'est déposée.
+
+**Pistes non publiées** (anonymes) :
+- Alpes-Maritimes (06), Cagnes-sur-Mer : marché des producteurs locaux de la Cité marchande ; **déblocage** : jours de marché confirmés par la mairie, photo permise.
+- Alpes-Maritimes (06), Cagnes-sur-Mer : magasin bio de l'avenue Auguste-Renoir ; **déblocage** : adresse confirmée par le site Biocoop, téléphone publié par le magasin.
+- Alpes-Maritimes (06), Cagnes-sur-Mer : magasin bio de l'avenue de Nice ; **déblocage** : entité active au registre sous son enseigne, à cette adresse.
+- Alpes-Maritimes (06), Cagnes-sur-Mer : deux épiceries labellisées (avenues des Oliviers et de Verdun) ; **déblocage** : site propre, registre actif, horaires publiés par le commerce.
+- Alpes-Maritimes (06), Cagnes-sur-Mer : une quinzaine d'opérateurs au registre Agence Bio ; **écartés pour doute sur une personne**, ne se rouvrent pas.
+
+**Fiches écartées pour doute sur une personne.** Plusieurs, toutes du registre Agence Bio du 06 (une ligne chacune, sans nom).
+
+**Contradictions consignées (règle 5).** Adresse du point Biocoop de Cagnes (deux numéros) ; jours du marché des producteurs locaux (de dimanche seul à mardi-samedi).
+
+**Point d'arrêt.** Passe suivante : Cagnes-sur-Mer reste la commune de référence du 06 (règle 247). À réunir d'abord : les jours de marché confirmés par la mairie, et l'adresse du point Biocoop vérifiée sur le site de l'enseigne. Si Cagnes ne rend pas cinq points d'ici là, descendre à la commune suivante par population (Le Cannet, 41 938 habitants, 0 fiche).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
