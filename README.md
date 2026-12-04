@@ -62091,3 +62091,26 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Passe suivante : hors Occitanie ; reprendre le classement, puis sonder Gap (05, commune la plus peuplée des Hautes-Alpes sans fiche) par le site de la Ville et l'office de tourisme. Si Gap ne rend pas cinq points vérifiables, descendre selon la règle 248.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 4 décembre 2026, planifiée (mode 2, Ariège (09) : Foix reprise, rien publié)
+
+**Backlog.** Aucune demande « nouvelle » ; demande n° 13 inchangée (`en_cours`, doute sur une personne). Aucun email envoyé. Compteurs : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41 et 41.c.** Métropole seule, dénominateur national (34 969 communes, 68,95 millions d'habitants, 1 310 fiches comptées sur le code postal). Réserve 41.c : la passe précédente (Hautes-Alpes, PACA) interdit la région Provence-Alpes-Côte d'Azur ; les départements PACA sont donc exclus de cette passe. Les départements déjà écrits comme clos ou épuisés sont sautés. Le premier ouvert restant reste l'Ariège (09), 0 fiche, déficit ≈ 2,96, reprise à Foix selon la note précédente.
+
+**Ce qui a été fait.** Relecture du registre Agence Bio pour le département 09 (100 opérateurs, une page). Trois raisons sociales d'entreprises situées à Foix, Pamiers, Saint-Girons ou Mirepoix ont été regardées ; aucune n'a pu être reliée, dans le temps de la passe, à un point de vente public sourcé par le commerce ou la commune. Plusieurs autres opérateurs du département sont des personnes physiques : écartés pour doute sur une personne, ils ne se rouvrent pas.
+
+**Pourquoi rien n'est publié.** Foix ne rend pas cinq points vérifiables (la piste de boutique de produits locaux attend encore son site, son registre et son téléphone publié par le commerce ; les marchés de l'office de tourisme attendent une photographie permise). Une fiche isolée ne rend pas la zone utilisable (règle 52). Rien n'est ajouté à `data/marchands.json`, aucune photo n'est déposée.
+
+**Pistes non publiées** (anonymes) :
+- Ariège (09), Foix : marché du mardi (Halle aux grains, sourcé par l'office de tourisme) ; **déblocage** : une photographie permise et trois autres points entiers. Inchangé.
+- Ariège (09), Foix : une boutique de produits locaux ; **déblocage** : site propre, registre actif, téléphone publié par le commerce.
+- Ariège (09), Pamiers, Mirepoix : opérateurs à titulaire personne physique au registre ; **écartés pour doute sur une personne**, ne se rouvrent pas.
+
+**Fiches écartées pour doute sur une personne.** Plusieurs, dans le registre du 09 (une ligne chacune, sans nom). Nombre exact non compté ici.
+
+**Contradictions consignées (règle 5).** Aucune nouvelle ; celles de la note précédente (horaires du marché du vendredi de Foix, Biocoop) restent ouvertes.
+
+**Point d'arrêt.** Passe suivante : hors PACA et hors Ariège si Foix reste sans déblocage après une seconde tentative, selon la règle 247 ; la piste la plus avancée reste la descente du Finistère (Landerneau, note du 02 h 50), en commençant par une photographie permise du lieu.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
