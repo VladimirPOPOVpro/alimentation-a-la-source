@@ -62020,3 +62020,34 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Concarneau reste en piste, sans fiche. Passe suivante : la réserve 41.c ne vise que l'Île-de-France ; le Finistère reste ouvert et la descente passe à **Landerneau (29, 16 363 habitants)**, selon la règle 247 ; Concarneau pourra être reprise si la Ville ou la brasserie publient un calendrier.
 
 **Publication.** Seule cette note est ajoutée au README (les notes des passes 00 h 45 et 01 h 55, restées non commitées, sont commitées avec elle) ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 4 décembre 2026, 03 h 46 (mode 2, Ariège (09) : Foix reprise, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». La demande n° 13 reste `en_cours`, inchangée (doute sur une personne). Aucun email envoyé. Compteurs : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c, 177 et 247.** Métropole seule, dénominateur national (34 969 communes), 1 310 fiches comptées sur le code postal. Réserve 41.c : la passe précédente (02 h 50) visait le Finistère (Bretagne), région exclue. Départements clos ou épuisés écartés, selon la liste de la passe de 02 h 50 (Nord, Haute-Garonne, Oise, Loire, Isère, Savoie, Hérault, Calvados, Seine-Saint-Denis, Val-de-Marne, Yvelines, Vienne, Haute-Marne, Corse, Alpes-de-Haute-Provence, Eure-et-Loir, Landes, Ille-et-Vilaine, Seine-Maritime, Charente-Maritime, Loiret, Bas-Rhin, Seine-et-Marne, Dordogne, Pas-de-Calais). Outre-mer exclu (règle 177). Premier département éligible au classement recalculé : **Ariège (09, Occitanie, déficit ≈ 2,96, 0 fiche)**, descente déjà ouverte à Foix (commune la plus peuplée sans fiche, après Pamiers éprouvée). La Gironde, reprise la même nuit, tombe au rang 20 avec ce dénominateur (déficit ≈ 2,12) : la note du 02 h 50 qui la donnait à 3,47 ne se retrouve pas avec les 1 310 fiches comptées ici.
+
+**Ce qui a été lu.**
+- Site de la Ville de Foix (rubrique « Foires et marchés ») : le mardi, marché local et alimentaire sous la Halle aux grains, 7 h 30 à 13 h 30 ; le vendredi, plusieurs lieux (Allées de Villote, Halle aux grains, Halle Saint-Volusien, place Violet), horaire absent de la page. Ces deux marchés sont désormais sourcés par la Ville.
+- Biocoop : l'enseigne est active au registre ; horaires des deux magasins non lus sur leur page (contradiction entre annuaires déjà consignée).
+- Gironde, descente reprise à La Teste-de-Buch (règle 247) : le site de la Ville (mentions légales) interdit la reproduction de ses photographies sans accord écrit ; ses trois marchés (Le Marché de La Teste, Cazaux le mardi 8 h 30 - 13 h, Pyla le vendredi 9 h - 13 h en juillet-août) ont des faits sourcés mais aucune photographie permise (règles 231 et 246). Le registre Agence Bio, paginé en entier pour la Gironde (3 761 opérateurs), donne à La Teste-de-Buch plusieurs points de vente aux particuliers dont les titulaires sont des personnes physiques : écartés pour doute sur une personne, sans nom ici. Une exploitation de Cazaux déclarant la vente aux particuliers n'a pas de fiche de commerce lisible : rien de publiable.
+
+**Vérifié.** Foix : deux points sourcés par la Ville (les deux marchés). Le registre ne donne qu'un Biocoop actif sans horaire lu. Aucun point de Foix n'a de photographie permise. La Gironde : trois marchés sourcés, aucun photographiable, pas de cinquième point.
+
+**Pourquoi rien n'est publié.** Foix ne rend pas cinq points vérifiables : deux marchés, un Biocoop sans horaire lu, une brasserie, une ferme et une chocolaterie dont l'adresse ou les horaires restent à confirmer, et aucune photographie permise. La Gironde ne rend pas de fiche complète, faute de photographie permise pour ses marchés. Une fiche isolée n'est pas une zone (règle 52) : rien n'est publié, ni fiche, ni photo, ni changement de `data/marchands.json`.
+
+**Pistes non publiées** (anonymes) :
+- Ariège (09), Foix : marché du mardi (Halle aux grains, 7 h 30 - 13 h 30, sourcé par la Ville) ; **déblocage** : une photographie permise du lieu et trois autres points entiers.
+- Ariège (09), Foix : marché du vendredi (plusieurs lieux, horaire contradictoire 7 h 30 / 8 h) ; **déblocage** : horaire tranché par la Ville.
+- Ariège (09), Foix : deux Biocoop, raisons sociales et horaires contradictoires ; **déblocage** : horaires lus sur la page du magasin.
+- Ariège (09), Foix : brasserie, ferme et chocolaterie, déjà listées ; **déblocage** : adresse de vente et une seconde source chacune.
+- Gironde (33), La Teste-de-Buch : les trois marchés municipaux (faits sourcés par la Ville) ; **déblocage** : une photographie permise (la Ville interdit la reproduction de ses images).
+- Gironde (33), La Teste-de-Buch : deux points de vente aux particuliers au registre, titulaires personnes physiques : **écartés pour doute sur une personne**, ne se rouvrent pas.
+
+**Fiches écartées pour doute sur une personne.** Deux, à La Teste-de-Buch (registre Agence Bio, une ligne chacune, sans nom). Aucune à Foix.
+
+**Contradictions consignées (règle 5).** Horaires du marché du vendredi de Foix (7 h 30 contre 8 h) ; horaires des deux Biocoop de Foix ; raison sociale de l'établissement avenue du Général-Leclerc. Non tranchées faute de source du commerce ou de la commune.
+
+**Point d'arrêt.** Ariège reste ouverte (non visée à la passe précédente, donc permise par la réserve 41.c). Passe suivante : reprendre Foix par les pistes ci-dessus ; si Foix ne rend pas quatre points publiables après une seconde tentative, la descente passe à Saint-Girons (6 008 habitants) selon la règle 247. La Gironde reste en descente à La Teste-de-Buch, sans photographie permise : elle ne se reprend qu'avec un déblocage nommé ci-dessus.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
