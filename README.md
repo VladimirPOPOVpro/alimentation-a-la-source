@@ -62065,3 +62065,17 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Prochaine passe : reprendre la descente du Finistère (Landerneau, selon la note du 02 h 50) ou de l'Ariège (Foix, selon la note du 03 h 46), en privilégiant une photographie permise du lieu comme première pièce à réunir.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 4 décembre 2026, planifiée (mode 2, Ariège (09) : Foix sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle » ; demande n° 13 inchangée (`en_cours`, doute sur une personne). Aucun email envoyé. Compteurs : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41 et 41.c.** Métropole seule, dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal). Outre-mer exclu : `lib/validateMerchants.ts` refuse les coordonnées hors métropole (règle 177), donc la Réunion et les autres DOM ne peuvent pas être publiés. Réserve 41.c : la passe précédente (04 h 44, sans secteur visé) ne bloque pas l'Ariège. Ariège (09) : 0 fiche, déficit ≈ 2,96, commune la plus peuplée sans fiche : Foix (commune reprise, Pamiers déjà éprouvée).
+
+**Ce qui a été trouvé.** Une recherche : le site de l'office de tourisme Ariège Pyrénées indique un marché hebdomadaire à Foix le mardi (7 h 30 - 13 h 30, sous la Halle aux grains), un grand marché du vendredi, et des marchés de producteurs à Foix, Saint-Girons, Mirepoix et Ax-les-Thermes. Une piste de commerce : une boutique de produits locaux avenue de Roquefixade, dont la fiche d'annuaire 118000 n'est qu'une source secondaire ; son site, son activité au registre et son téléphone restent à vérifier.
+
+**Pourquoi rien n'est publié.** Il manque cinq points vérifiables pour la zone : une seule piste de commerce, un marché (source de l'office de tourisme) et une boutique à confirmer. Une fiche isolée ne rend pas la zone utilisable (règle 52). Le marché hebdomadaire sourcé par l'office de tourisme reste un bon candidat pour la prochaine passe, avec les horaires indiqués par l'office.
+
+**Point d'arrêt.** Prochaine passe sur Foix : vérifier la boutique (site propre, registre des entreprises, téléphone publié par le commerce), ajouter les marchés sourcés par l'office de tourisme, et chercher les producteurs via la Chambre d'agriculture de l'Ariège et Bienvenue à la Ferme pour compléter les cinq fiches.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
