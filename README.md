@@ -62172,3 +62172,34 @@ Une fiche isolée ne rend pas la zone utilisable (règle 52). Rien n'est ajouté
 **Point d'arrêt.** Passe suivante : Wattrelos reste la commune de référence du 59 (règle 247). Il faut d'abord réunir les horaires confirmés par la mairie et une source d'enseigne pour le magasin bio. Si Wattrelos ne rend pas cinq points d'ici là, descendre à la commune suivante par population dans le Nord : Marcq-en-Barœul (40 184 habitants, 0 fiche), puis Cambrai (31 134, 0 fiche).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 4 décembre 2026 (mode 2, Haute-Garonne (31) : Muret sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle » ; compteurs inchangés : en_cours 1, intégrées 6, refusées 6. Aucun email envoyé.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule (outre-mer exclu), dénominateur national (34 969 communes, 66,7 millions d'habitants), 1 310 fiches comptées sur le code postal. Réserve 41.c : la passe précédente visait le Nord (Hauts-de-France), donc cette passe ne peut pas viser la même région. Le premier département au déficit hors Hauts-de-France et hors outre-mer est **Haute-Garonne (31), déficit ≈ 4,9, 24 fiches**. Dans ce département, la commune la plus peuplée sans aucune fiche est **Muret (31600, 26 079 habitants)**.
+
+**Ce qui a été fait.**
+- Registre Agence Bio, département 31 (300 opérateurs lus) : aucune entrée de vente au public identifiable à Muret ; les opérateurs de la commune sont des producteurs ou des importateurs vendant en gros, ou des personnes physiques, écartés pour doute sur une personne et non rouverts.
+- Marché : aucune source officielle de la mairie ne donne de marché de producteurs à Muret. Les annuaires tiers (jours-de-marche, alentoor, cirkwi) donnent des jours et lieux contradictoires, ou seulement un marché de Noël et un marché au parc de la Bourdette, sans jour hebdomadaire. Le site mairie-muret.fr ne publie que des avis de marchés publics. Fait contesté, rien n'est publié (règle 5).
+- Magasin bio : une enseigne Biocoop « Muret », 20 boulevard de Joffrery (adresse géocodée par la BAN, coordonnées 43,4790 ; 1,3356), correspond à une entité active au registre des entreprises, rattachée à un siège de Longages, enseigne BIOCOOP MURET listée. Mais les horaires diffèrent d'une source à l'autre (lundi 10 h-19 h 30 et mardi 9 h 30-14 h 30 puis 14 h 30-19 h 30, contre un calendrier HappyCow tout différent), et le téléphone ne vient que d'un annuaire tiers. Fait contesté sur les horaires, pas de site officiel de l'enseigne confirmé : piste conservée, pas publiée.
+- Producteurs : les seules fermes de vente directe listées autour de Muret (Cugnaux, Portet-sur-Garonne, Tournefeuille) sont dans d'autres communes ; les listings Que Choisir ne donnent pas d'horaires ni de téléphone vérifiés. Hors commune, donc hors du calcul.
+- Un petit magasin de produits bio à Muret est signalé par un annuaire sans correspondance vérifiée au registre : règle 6, non publié.
+
+**Pourquoi rien n'est publié.** Muret ne rend pas cinq fiches vérifiables : une seule enseigne active (Biocoop, horaires contradictoires), aucun marché confirmé par la commune, aucune ferme en vente directe identifiée dans la commune. Une fiche isolée ne rend pas la zone utilisable (règle 52). Rien n'est ajouté à `data/marchands.json` ; aucune photo n'est déposée.
+
+**Pistes non publiées** (anonymes) :
+- Haute-Garonne (31), Muret : magasin Biocoop, boulevard de Joffrery ; **déblocage** : horaires publiés par le magasin ou la page officielle de l'enseigne, téléphone publié par le magasin, photo permise.
+- Haute-Garonne (31), Muret : marché de producteurs ou marché hebdomadaire annoncé par des annuaires tiers ; **déblocage** : jour et lieu confirmés par la mairie ou l'office de tourisme.
+- Haute-Garonne (31), Muret : petit magasin de produits bio signalé dans un annuaire ; **déblocage** : entité active au registre sous son enseigne, à cette adresse.
+- Haute-Garonne (31), Muret : plusieurs opérateurs du registre Agence Bio, personnes physiques ou vente en gros ; **écartés pour doute sur une personne**, ne se rouvrent pas.
+
+**Fiches écartées pour doute sur une personne.** Plusieurs, toutes du registre Agence Bio du 31 (une ligne chacune, sans nom).
+
+**Contradictions consignées (règle 5).** Horaires du magasin Biocoop de Muret : deux annuaires donnent des horaires différents, le calendrier HappyCow encore un autre ; jours du marché annoncé à Muret : aucun jour confirmé, les sources ne se recoupent pas.
+
+**Point d'arrêt.** Passe suivante : Muret reste la commune de référence du 31 (règle 247), à réunir d'abord : horaires de l'enseigne et jours de marché confirmés par la commune. Si Muret ne rend pas cinq points d'ici là, descendre à la commune suivante par population dans le 31 : Plaisance-du-Touch (21 079 habitants, 0 fiche), puis Balma (17 772, 0 fiche).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+**Complément de la même passe.** Plaisance-du-Touch éprouvée (règle 247) : le site de la Ville ne donne qu'une annonce de marché de Noël 2026 ; le registre des entreprises ne fait apparaître aucun commerce bio ni vente de producteurs sous cette commune. Rien n'est publié. Point d'arrêt : Balma (17 772 habitants, 0 fiche) reste la commune suivante du 31, selon la règle 247.
