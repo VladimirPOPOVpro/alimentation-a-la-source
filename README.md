@@ -62382,3 +62382,25 @@ Une fiche isolée ne rend pas la zone utilisable (règle 52). Rien n'est ajouté
 **Point d'arrêt.** Passe suivante : Landerneau est encore sous le seuil. Recalculer le classement (règle 41) et, si la descente du Finistère doit se poursuivre, passer à la commune suivante par population (règle 247) ; sinon descendre vers la Gironde (33), Nouvelle-Aquitaine, ouverte.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 4 décembre 2026, planifiée (mode 2, Finistère (29) : Landerneau resondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». Compteurs inchangés : en_cours 1, intégrées 6, refusées 6. Aucun email envoyé.
+
+**Secteur.** Règle 247 : Landerneau (29800) reste la commune de référence du Finistère. Aucune fiche de la commune n'a été ajoutée.
+
+**Ce qui a été trouvé.** Le marché hebdomadaire du centre-ville n'a pas de jour ni d'horaire confirmés par une source officielle : les annuaires de marchés donnent un seul jour sans le préciser, et le site de la ville ne publie pas l'information dans les pages consultées. Pour le Biocoop de la commune, les deux annuaires tiers se contredisent sur les horaires (l'un ferme le lundi et ouvre de 9 h 30 à 19 h ; l'autre ouvre de 8 h à 20 h du lundi au samedi), et la page officielle de l'enseigne n'était pas accessible. Le registre Agence Bio ne donne aucun point de vente au public relié à une fiche vérifiable.
+
+**Pourquoi rien n'est publié.** Une fiche sans horaire vérifié ne se publie pas, et une commune ne rend pas cinq points vérifiés. Aucune photo n'est déposée.
+
+**Pistes non publiées** (anonymes) :
+- Finistère (29), Landerneau : marché du centre-ville ; **déblocage** : jour et horaires confirmés par la ville.
+- Finistère (29), Landerneau : Biocoop (11 rue Henri Dunant) ; **déblocage** : horaires publiés par l'enseigne ou par le magasin.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Contradictions consignées (règle 5).** Horaires du Biocoop de Landerneau : contradiction entre deux annuaires tiers. Non tranchée, rien publié.
+
+**Point d'arrêt.** Passe suivante : relire la page officielle de l'enseigne et la rubrique marchés de la ville ; sinon descendre à la commune suivante de la descente du Finistère (règle 247).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
