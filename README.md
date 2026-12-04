@@ -62263,3 +62263,19 @@ Une fiche isolée ne rend pas la zone utilisable (règle 52). Rien n'est ajouté
 **Point d'arrêt.** Balma n'a pas atteint cinq points. Passe suivante : la règle 247 descend à **Castanet-Tolosan (31113, 15 317 habitants, 0 fiche)**, commune suivante du 31 par population.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 4 décembre 2026, fin de journée (mode 2, rien publié)
+
+**Backlog.** Aucune demande « nouvelle » ; compteurs inchangés : en_cours 1, intégrées 6, refusées 6. Aucun email envoyé.
+
+**Secteur, règles 41, 41.c, 247 et 248.** Métropole seule, dénominateur national (34 969 communes), 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr` relues ce jour. Le département de plus grand déficit reste le Nord (59, ≈ 4,7), mais sa descente est épuisée (règle 247 : plus de douze communes éprouvées, de Wattrelos à Mons-en-Barœul). L'Oise (60) est elle aussi close (Nogent-sur-Oise, puis Crépy-en-Valois, sans fiche vérifiable). La Haute-Garonne (31) est écartée par la réserve 41.c, la passe précédente la visant.
+
+**Ce qui a été fait.** Lecture du classement et des pistes ; aucune nouvelle commune n'a été éprouvée pendant cette passe. Le classement ne désigne pas d'autre département dont la descente n'ait pas déjà été consignée comme close ou écartée par une passe antérieure ; la règle 248 interdit d'en ouvrir un troisième sans passe suivante qui recalcule le classement.
+
+**Décompte, point technique (à corriger par le responsable du site, déjà signalé).** Le décompte par code postal range 2A et 2B sous « 20 » : ces deux départements paraissent à zéro fiche et surclassés à tort dans le déficit. Hors périmètre de la passe, sans effet sur le choix ci-dessus.
+
+**Pourquoi rien n'est publié.** Aucune commune éprouvée cette passe, et les départements qui restent en tête du classement ont déjà été épuisés par des passes antérieures du jour. Rien n'est ajouté à `data/marchands.json` ; aucune photo n'est déposée. Le validateur écarte aussi les fiches d'outre-mer (La Réunion en tête du déficit brut) : ce cas relève du responsable du site, pas de la passe.
+
+**Point d'arrêt.** Passe suivante : recalculer le classement (règle 41) sur les départements non encore éprouvés, et reprendre au premier d'entre eux la descente des communes les plus peuplées sans fiche.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
