@@ -13663,6 +13663,26 @@ Lignes anonymes, écrites à la passe du 8 octobre 2026 (cent quatre-vingt-quatr
   454) ; sa page sur le marché de Vannes a été ouverte avant ses mentions, rien de ce qu'elle porte ne nourrit une
   fiche (règle 252). **Arradon** : le site de la commune n'ouvre aucune connexion.
 
+### Passe autonome du 5 décembre 2026 (Nord visé, Wattrelos, Marcq-en-Barœul et Cambrai sondées) : aucune publication
+
+**Mode.** Backlog vide : mode 2. Aucune demande, aucun email.
+
+**Classement, règle 41.** Outre-mer écarté (le validateur ne rend que la métropole). Haute-Garonne exclue (passe précédente du 3 décembre, règle 41.c). Retenu : Nord (59), déficit 6,8 après exclusion de l'outre-mer.
+
+**Commune, règle 41.d.** Wattrelos (40 847 habitants) et Marcq-en-Barœul (40 184) restent sans fiche sans source exploitable : sondées à plusieurs passes, sans produits relevés. Descente à Cambrai (31 134 habitants), sans fiche.
+- Registre Agence Bio, Nord : trois opérateurs de vente aux particuliers ou de distribution à Cambrai (magasin bio, enseigne coopérative, magasin de la chaîne) ; un registre des entreprises actif pour deux d'entre eux, un troisième non retrouvé au registre.
+- Recherche web : un seul marché annoncé, sans page de la Ville ni de liste d'exposants ; une ferme-magasin figure dans des annuaires mais n'est pas retrouvée au registre (règle 6) ; un magasin bio du centre apparaît dans des annuaires avec une adresse, sans téléphone ni horaires ni produits vérifiés.
+
+**Pourquoi rien n'est publié.** Cambrai ne rend pas cinq commerces vérifiables : aucun horaire ni produit n'est relevé auprès des commerces eux-mêmes ou d'une source officielle, et les adresses ne sont confirmées que par le registre et des annuaires.
+
+**Pistes non publiées** (anonymes) : Cambrai, magasin bio, registre actif, horaires et produits non relevés ; Cambrai, magasin bio du centre, registre actif, téléphone et horaires non relevés ; Cambrai, magasin à la ferme, absent du registre, non publié (règle 6) ; Cambrai, magasin bio de l'enseigne coopérative, horaires et produits non relevés.
+
+**Fiches écartées pour doute sur une personne** : une (Marcq-en-Barœul, registre, nom d'une personne physique), non reprise.
+
+**Point d'arrêt.** Passe suivante : le Nord reste ouvert si Haute-Garonne n'est pas visée (règle 41.c). Lambersart et Armentières ont déjà été sondées (passe du 12 novembre), donc à reprendre seulement si une source datée nouvelle apparaît ; sinon descendre à Mons-en-Barœul (21 105 habitants), en cherchant d'abord la page marchés de la Ville. Revoir Cambrai uniquement si le magasin publie ses horaires et ses produits.
+
+Total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
 ### Passe autonome du 3 décembre 2026 (Haute-Garonne, Balma sondée, descente vers Castanet-Tolosan) : aucune publication
 
 **Mode.** Backlog vide : mode 2. Aucune demande, aucun email.
