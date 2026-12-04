@@ -62051,3 +62051,17 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Ariège reste ouverte (non visée à la passe précédente, donc permise par la réserve 41.c). Passe suivante : reprendre Foix par les pistes ci-dessus ; si Foix ne rend pas quatre points publiables après une seconde tentative, la descente passe à Saint-Girons (6 008 habitants) selon la règle 247. La Gironde reste en descente à La Teste-de-Buch, sans photographie permise : elle ne se reprend qu'avec un déblocage nommé ci-dessus.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 4 décembre 2026, 04 h 44 (mode 2, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». La demande n° 13 reste `en_cours`, inchangée (doute sur une personne). Aucun email envoyé. Compteurs : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41 et 41.c.** Métropole seule, dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal). Réserve 41.c : la passe précédente (03 h 46) visait l'Ariège (Occitanie), région exclue. Classement recalculé : les quinze premiers départements métropolitains sont tous déjà listés comme clos ou épuisés dans les passes récentes (Nord, Oise, Loire, Haute-Garonne, Haute-Corse, Savoie, Calvados, Seine-Saint-Denis, Hérault, Vienne, Ille-et-Vilaine, Eure-et-Loir, Yvelines, Haute-Marne, Corse-du-Sud). La Gironde, l'Ariège et le Finistère restent ouverts mais leurs descentes sont déjà engagées sans déblocage (voir les passes de 02 h 50 et 03 h 46).
+
+**Ce qui a été fait.** Relecture de la note du 03 h 46 : Foix et La Teste-de-Buch n'ont pas de déblocage nouveau (photographie permise pour la Ville de Foix, photographies de la Ville de La Teste-de-Buch interdites). Pas de nouvelle source de commerce vérifiée dans le temps de la passe.
+
+**Pourquoi rien n'est publié.** Aucune zone ne rend cinq points vérifiables avec une source du commerce ou de la commune et une photographie permise. Une fiche isolée ne vaut pas une zone (règle 52).
+
+**Point d'arrêt.** Prochaine passe : reprendre la descente du Finistère (Landerneau, selon la note du 02 h 50) ou de l'Ariège (Foix, selon la note du 03 h 46), en privilégiant une photographie permise du lieu comme première pièce à réunir.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
