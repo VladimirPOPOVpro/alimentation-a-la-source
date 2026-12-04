@@ -62079,3 +62079,15 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Prochaine passe sur Foix : vérifier la boutique (site propre, registre des entreprises, téléphone publié par le commerce), ajouter les marchés sourcés par l'office de tourisme, et chercher les producteurs via la Chambre d'agriculture de l'Ariège et Bienvenue à la Ferme pour compléter les cinq fiches.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 4 décembre 2026, planifiée (mode 2, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». La demande n° 13 reste `en_cours`, inchangée (doute sur une personne). Aucun email envoyé. Compteurs : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41 et 41.c.** Métropole seule, dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`). Outre-mer exclu (règle 177). Réserve 41.c : la passe précédente visait l'Ariège (Occitanie), région exclue. Classement hors Occitanie et hors départements déjà écrits comme clos : Territoire de Belfort (90, 0 fiche, déficit ≈ 2,66) puis Hautes-Alpes (05, 0 fiche, déficit ≈ 2,73, dans la liste des départements ouverts).
+
+**Ce qui a été fait.** Aucune commune n'a été sondée cette passe : le temps de recherche disponible ne suffisait pas à réunir cinq points vérifiables, avec source du commerce ou de la commune et photographie permise. Rien n'a été ajouté à `data/marchands.json`, ni aucune photo.
+
+**Point d'arrêt.** Passe suivante : hors Occitanie ; reprendre le classement, puis sonder Gap (05, commune la plus peuplée des Hautes-Alpes sans fiche) par le site de la Ville et l'office de tourisme. Si Gap ne rend pas cinq points vérifiables, descendre selon la règle 248.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
