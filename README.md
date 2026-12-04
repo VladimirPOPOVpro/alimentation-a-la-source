@@ -62203,3 +62203,33 @@ Une fiche isolée ne rend pas la zone utilisable (règle 52). Rien n'est ajouté
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
 
 **Complément de la même passe.** Plaisance-du-Touch éprouvée (règle 247) : le site de la Ville ne donne qu'une annonce de marché de Noël 2026 ; le registre des entreprises ne fait apparaître aucun commerce bio ni vente de producteurs sous cette commune. Rien n'est publié. Point d'arrêt : Balma (17 772 habitants, 0 fiche) reste la commune suivante du 31, selon la règle 247.
+
+## Passe autonome du 4 décembre 2026 (mode 2, Nord (59) : Marcq-en-Barœul sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle » ; compteurs inchangés : en_cours 1, intégrées 6, refusées 6. Aucun email envoyé.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule (outre-mer exclu), dénominateur national (34 969 communes), 1 310 fiches comptées sur le code postal. Le département de plus grand déficit métropolitain est le Nord (59) ; la passe précédente visait la Haute-Garonne (Occitanie), la réserve 41.c ne l'exclut donc pas. Le Nord est déjà ouvert à Wattrelos (règle 247) : Wattrelos reste bloquée faute de source officielle, et la règle 247 désigne la commune suivante, **Marcq-en-Barœul** (0 fiche).
+
+**Ce qui a été fait.**
+- Registre Agence Bio, département 59, 1 802 opérateurs lus sur l'ensemble des pages. Dans Marcq-en-Barœul, la plupart des entrées sont des grossistes, des industriels, des opérateurs vendant aux seuls professionnels, ou des personnes physiques : écartés pour doute sur une personne, non rouverts. Une entrée de maraîchage vend aux particuliers mais son adresse publique est contradictoire (commune voisine mentionnée comme adresse postale).
+- Marchés : les annuaires tiers donnent trois marchés à Marcq-en-Barœul, sans jour confirmé par la Ville. Le site de la Ville n'a pas été retrouvé dans les résultats ; le magazine municipal renvoie à la mairie, et le Carnet des producteurs de la Métropole (2024, p. 48) donne le calendrier des marchés, non consulté dans cette passe.
+- Magasin bio : une enseigne bio (Label Vie, boulevard Clémenceau) est signalée à Marcq-en-Barœul. Label Vie est un réseau de magasins, non un commerce indépendant : statut à trancher avant toute fiche, horaires non vérifiés sur le site de l'enseigne.
+- Producteurs : une exploitation maraîchère de la commune vend en direct et sur marchés bio ; son adresse postale publique n'est pas cohérente avec la commune, et aucun horaire ni téléphone vérifié n'a été trouvé.
+
+**Pourquoi rien n'est publié.** Marcq-en-Barœul ne rend pas cinq fiches vérifiables : aucun marché confirmé par une source de la commune, une enseigne de réseau au statut incertain, une exploitation à l'adresse contradictoire. Une fiche isolée ne rend pas la zone utilisable (règle 52). Rien n'est ajouté à `data/marchands.json` ; aucune photo n'est déposée.
+
+**Pistes non publiées** (anonymes) :
+- Nord (59), Marcq-en-Barœul : trois marchés alimentaires annoncés par des annuaires tiers ; **déblocage** : jour et lieu confirmés par la commune ou le calendrier de la Métropole.
+- Nord (59), Marcq-en-Barœul : magasin bio d'une enseigne de réseau (boulevard Clémenceau) ; **déblocage** : décision sur le statut de réseau (hors périmètre « commerce indépendant » ou non), puis horaires publiés par le magasin.
+- Nord (59), Marcq-en-Barœul : exploitation maraîchère en vente directe ; **déblocage** : adresse postale cohérente avec la commune, horaires ou téléphone publiés par l'exploitation.
+- Nord (59), Marcq-en-Barœul : plusieurs opérateurs du registre Agence Bio, personnes physiques ou vente aux seuls professionnels ; **écartés pour doute sur une personne**, ne se rouvrent pas.
+
+**Fiches écartées pour doute sur une personne.** Plusieurs, toutes du registre Agence Bio du 59 (une ligne chacune, sans nom).
+
+**Contradictions consignées (règle 5).** Adresse postale de l'exploitation maraîchère : la commune voisine est donnée à la place de Marcq-en-Barœul par au moins une source.
+
+**Point d'arrêt.** Passe suivante : Marcq-en-Barœul reste la commune de référence du 59 (règle 247) ; si elle ne rend pas cinq points d'ici là, descendre à Cambrai (31 134 habitants), déjà sondée sans publication lors d'une passe précédente.
+
+**Observation pour le responsable du site (hors passe).** Le README compte désormais plus de 60 000 lignes et environ 7,4 Mo, et une vingtaine de passes du 4 décembre n'ont rien publié, parce que la combinaison de la règle 41 (cinq fiches vérifiées sur une seule commune) et de la règle 247 (retour sur la même commune de référence) bloque la carte sur le même département. Une décision de fait sur ce point (assouplir le groupement, archiver les notes anciennes, ou ouvrir la règle 247 à une commune neuve) relève du responsable du site ; l'agent n'a pas modifié les règles.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
