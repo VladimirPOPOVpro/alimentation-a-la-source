@@ -62434,3 +62434,29 @@ Une fiche isolée ne rend pas la zone utilisable (règle 52). Rien n'est ajouté
 **Point d'arrêt.** Passe suivante : la Gironde est ouverte au classement (règle 247, moins de douze communes éprouvées). Si la Gironde revient, reprendre à **La Teste-de-Buch** (27 566 habitants, sans fiche), puis Lormont, Le Bouscat, Libourne et Gujan-Mestras, en cherchant une source municipale autre que le domaine signalé ci-dessus. Pour la Bretagne, la descente reprend après une passe d'une autre région (règle 41.c).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 4 décembre 2026, passe planifiée (mode 2, Haute-Garonne (31) : Balma et Castanet-Tolosan sondées, rien publié)
+
+**Secteur, règles 41, 41.c, 247 et 248.** Métropole seule (outre-mer exclu), dénominateur national (34 969 communes), 1 310 fiches comptées sur le code postal, 2A et 2B séparés. Classement recalculé : Nord (59) et Oise (60) restent closes, la Seine-Saint-Denis et les départements déjà éprouvés sont écartés. La passe précédente visait la Gironde (région Nouvelle-Aquitaine) : la réserve 41.c exclut donc cette région. Le premier département ouvert hors Nouvelle-Aquitaine est la **Haute-Garonne (31, Occitanie), déficit ≈ 5,1, 24 fiches**. Descente déjà engagée par les passes précédentes ; Balma et Castanet-Tolosan y ont été sondées sans publication.
+
+**Ce qui a été fait.** Registre Agence Bio du 31 relu (400 opérateurs, filtre sur Balma, Castanet-Tolosan, Colomiers, Blagnac, Muret, Plaisance-du-Touch, Tournefeuille). Recherches web sur les marchés et magasins de Balma et de Castanet-Tolosan. Aucune fiche n'atteint le seuil de vérification : les sources trouvées datent de 2015, 2021 et 2023, et aucune ne confirme en 2026 les jours, horaires ou l'activité des commerces cités. Aucune ouverture de site, aucune géocodage BAN, aucune photo.
+
+**Pistes non publiées** (anonymes) :
+- Haute-Garonne (31), Balma : marché de plein vent du mercredi et du samedi matin (source : guide des commerçants de 2021, non reconfirmée) ; **déblocage** : jours et emplacement confirmés par la mairie.
+- Haute-Garonne (31), Balma : épicerie avec producteurs locaux et vrac bio (source : guide de 2021) ; **déblocage** : activité et horaires vérifiés au registre et sur le site de l'enseigne.
+- Haute-Garonne (31), Balma : point de vente direct inscrit à un annuaire de 2015 ; **déblocage** : activité actuelle confirmée.
+- Haute-Garonne (31), Castanet-Tolosan : marché de producteurs du vendredi après-midi (annuaire de 2015) ; **déblocage** : jours confirmés par la mairie ou l'office de tourisme.
+- Haute-Garonne (31), Castanet-Tolosan : magasin bio d'une enseigne spécialisée, ouvert en 2023 ; **déblocage** : fiche officielle de l'enseigne et horaires publiés.
+- Haute-Garonne (31), Castanet-Tolosan : vente directe sur commande, adresse mêlée à celle d'un particulier. **Écartée pour doute sur une personne** : rien n'est repris, cette piste ne se rouvre pas.
+
+**Fiches écartées pour doute sur une personne.** Une, à Castanet-Tolosan (vente directe sur commande, voir ci-dessus). Dans le registre Agence Bio du 31, plusieurs opérateurs sont des entreprises individuelles désignées par un nom de personne : aucun n'a été repris.
+
+**Contradictions consignées (règle 5).** Aucune contradiction tranchée cette passe, les sources étant simplement trop anciennes pour être comparées.
+
+**Décompte, point technique (déjà signalé).** Le décompte par code postal range toujours les départements 2A et 2B à part ; le calcul de cette passe en tient compte.
+
+**Pourquoi rien n'est publié.** Aucun commerce de Balma ni de Castanet-Tolosan n'atteint cinq points vérifiés à la date du jour. Rien n'est ajouté à `data/marchands.json` ; aucune photo n'est déposée. Total inchangé : 1 310 fiches.
+
+**Point d'arrêt.** Passe suivante : ne pas viser la Haute-Garonne (réserve 41.c, cette passe la visait). Reprendre le 31 à la passe d'après, par la rubrique marchés de la mairie de Balma et l'annuaire Agence Bio ; si Balma ne rend toujours pas cinq points, passer à la commune suivante du 31 par population (Tournefeuille, puis Colomiers). Pour la Gironde, la descente reste en attente (règle 41.c).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés.
