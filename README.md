@@ -62404,3 +62404,33 @@ Une fiche isolée ne rend pas la zone utilisable (règle 52). Rien n'est ajouté
 **Point d'arrêt.** Passe suivante : relire la page officielle de l'enseigne et la rubrique marchés de la ville ; sinon descendre à la commune suivante de la descente du Finistère (règle 247).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 4 décembre 2026, planifiée (mode 2, Gironde (33) : Villenave-d'Ornon sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». Compteurs inchangés : en_cours 1, intégrées 6, refusées 6. Aucun email envoyé.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule, dénominateur national, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Réserve 41.c : la passe précédente (Finistère, Bretagne) est une région exclue ; la Bretagne n'est donc pas reprise. Premier département ouvert hors Bretagne au classement : la **Gironde (33, Nouvelle-Aquitaine)**, déficit ≈ 3,47. Le Nord, la Haute-Garonne, l'Oise, la Loire, l'Isère, la Savoie, l'Hérault, le Calvados et les autres départements écrits clos ou épuisés restent écartés.
+
+**Commune, règle 41.d.** Bordeaux, Mérignac, Pessac, Talence, Saint-Médard-en-Jalles, Bègles, Gradignan, Cenon, Eysines et Floirac ont déjà des fiches. La commune la plus peuplée de la Gironde sans aucune fiche est **Villenave-d'Ornon** (42 545 habitants).
+
+**Ce qui a été lu.**
+- Registre Agence Bio, Gironde : 3 000 opérateurs lus sur la pagination disponible (30 pages de cent). Vingt-sept opérateurs ont une adresse à Villenave-d'Ornon, presque tous grossistes, distributeurs, logisticiens ou sièges sans vente au public. Quelques-uns déclarent une vente aux particuliers : une cidrerie et une distillerie partageant une même adresse, un domaine viticole, une marque d'épicerie en ligne et une entreprise individuelle portant un nom de personne. Aucun n'est relié à une fiche de commerce vérifiée ; la pagination du registre n'a peut-être pas été épuisée.
+- Recherche web : un magasin bio enseigne Biocoop, rue Jean-Pagès, dont l'adresse et le téléphone sont repris par deux annuaires, horaires partiels (ouvert le samedi, fermé le dimanche, le reste non lu sur une source officielle) ; une épicerie bio indépendante, route de Léognan, active selon un annuaire d'avis en ligne, sans site officiel ; un marché dont l'unique source (annuaire participatif) ne donne ni le jour ni l'horaire.
+- Site officiel de la commune : `villenavedornon.fr` répond, mais la page d'accueil liste des rubriques et des marchés qui ne sont pas ceux de Villenave-d'Ornon (intitulés d'une autre commune). **Domaine à ne pas faire confiance, règle 247 et règle 93 de la piste « domaine racheté »** : la rubrique marchés de la commune n'a donc pas pu être lue. Aucune fiche ne s'appuie sur cette adresse.
+
+**Pourquoi rien n'est publié.** Aucun commerce de Villenave-d'Ornon n'atteint deux sources indépendantes avec horaires et adresse confirmés. Le marché n'a ni jour ni horaire vérifiés, le site officiel de la commune n'est pas fiable pour cette information, et une fiche isolée ne fait pas une zone (règle 52). Cinq commerces vérifiables non atteints. Aucune photo n'est déposée.
+
+**Pistes non publiées** (anonymes, Gironde) :
+- Gironde (33), Villenave-d'Ornon : magasin bio à enseigne nationale, rue Jean-Pagès. **Déblocage** : horaires complets publiés par le magasin ou l'enseigne (règle 3 : chaque point de vente a sa fiche) et une seconde source.
+- Gironde (33), Villenave-d'Ornon : épicerie bio indépendante, route de Léognan. **Déblocage** : confirmation d'activité au registre des entreprises et horaires publiés par le commerce.
+- Gironde (33), Villenave-d'Ornon : marché. **Déblocage** : jour et horaires publiés par une source municipale vérifiée, ou par les marchands.
+- Gironde (33), Villenave-d'Ornon : cidrerie et distillerie de la même adresse, domaine viticole à vente directe, marque d'épicerie en ligne. **Déblocage** : point de vente public vérifié et activité confirmée au registre.
+- Gironde (33), Villenave-d'Ornon : une entreprise individuelle portant un nom de personne au registre Agence Bio. **Écartée pour doute sur une personne** : rien n'est repris, ni son nom, ni son activité, ni son adresse ; cette piste ne se rouvre pas.
+
+**Fiches écartées pour doute sur une personne.** Une, à Villenave-d'Ornon (entreprise individuelle, voir ci-dessus).
+
+**Contradictions consignées (règle 5).** Le site officiel de la commune affiche des rubriques d'une autre commune : contradiction entre le domaine et le contenu, non tranchée, rien publié sur cette base. Horaires du Biocoop : sources partielles, non tranchées.
+
+**Point d'arrêt.** Passe suivante : la Gironde est ouverte au classement (règle 247, moins de douze communes éprouvées). Si la Gironde revient, reprendre à **La Teste-de-Buch** (27 566 habitants, sans fiche), puis Lormont, Le Bouscat, Libourne et Gujan-Mestras, en cherchant une source municipale autre que le domaine signalé ci-dessus. Pour la Bretagne, la descente reprend après une passe d'une autre région (règle 41.c).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
