@@ -62233,3 +62233,33 @@ Une fiche isolée ne rend pas la zone utilisable (règle 52). Rien n'est ajouté
 **Observation pour le responsable du site (hors passe).** Le README compte désormais plus de 60 000 lignes et environ 7,4 Mo, et une vingtaine de passes du 4 décembre n'ont rien publié, parce que la combinaison de la règle 41 (cinq fiches vérifiées sur une seule commune) et de la règle 247 (retour sur la même commune de référence) bloque la carte sur le même département. Une décision de fait sur ce point (assouplir le groupement, archiver les notes anciennes, ou ouvrir la règle 247 à une commune neuve) relève du responsable du site ; l'agent n'a pas modifié les règles.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 4 décembre 2026, passe de l'après-midi (mode 2, Haute-Garonne (31) : Balma sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle » ; compteurs inchangés : en_cours 1, intégrées 6, refusées 6. Aucun email envoyé.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule (outre-mer exclu), dénominateur national (34 969 communes, 66,9 millions d'habitants), 1 310 fiches comptées sur le code postal. La passe précédente visait le Nord (Hauts-de-France) : le Nord est donc exclu par la réserve 41.c. Le premier département au déficit hors Hauts-de-France est **Haute-Garonne (31), déficit ≈ 4,0, 24 fiches**. Dans ce département, Muret et Plaisance-du-Touch ont déjà été sondées sans publication ; la règle 247 désigne **Balma (31130, 17 772 habitants, 0 fiche)**.
+
+**Observation technique (règle 41, à corriger par le responsable du site).** Le décompte par code postal range les codes 20xxx sous « 20 » ; les départements 2A et 2B paraissent donc à zéro fiche et surclassés à tort. Sans effet sur ce choix : le 31 reste le premier hors Hauts-de-France.
+
+**Ce qui a été fait.**
+- Site officiel de la mairie, page « Marché de plein vent » : marché le **mardi et le samedi matin**, avenue des Mimosas, producteurs, artisans et commerçants. Le samedi jusqu'à 13 h, un marché biologique se tient au-dessus du marché traditionnel, avec une dizaine de producteurs certifiés. Source officielle, donc retenue comme fait.
+- Registre Agence Bio, département 31, 2 860 opérateurs lus sur l'ensemble des pages. Ventes aux particuliers à Balma : une huile d'olive dont la dénomination comporte un nom de personne (entreprise individuelle), écartée pour doute sur une personne ; un négoce de vins, grossiste, non retenu comme commerce de détail. Les autres entrées sont des grandes surfaces, des grossistes, des sièges ou des structures sans vente au public.
+- Enseignes généralistes (hard-discount, supermarchés, Carrefour City, Grand Frais, C'bON) : écartées par MODERATION.md.
+- Un annuaire tiers signale un magasin Biocoop à Balma ; aucune confirmation par l'enseigne ni par la commune, horaires non vérifiés.
+- Aucune ferme en vente directe à Balma trouvée dans les sources consultées : les fermes des annuaires de vente directe sont dans d'autres communes.
+
+**Pourquoi rien n'est publié.** Balma ne rend qu'un point solide, le marché de plein vent (le marché bio se tient au même endroit, avenue des Mimosas, et ne compte donc pas comme une fiche indépendante). Sous les quatre points, la règle 52 ne s'applique pas et la descente d'échelle reprend : on ne publie pas une fiche isolée.
+
+**Contradiction consignée (règle 5).** Jours du marché : la mairie annonce mardi et samedi ; un annuaire tiers ne donne qu'un jour, sans précision. La source officielle prévaut.
+
+**Pistes non publiées** (anonymes) :
+- Haute-Garonne (31), Balma : marché de plein vent et marché biologique du samedi, avenue des Mimosas ; **déblocage** : deux points supplémentaires vérifiés dans la commune, ou une descente d'échelle selon la règle 52.
+- Haute-Garonne (31), Balma : magasin Biocoop signalé par un annuaire tiers ; **déblocage** : confirmation par le site officiel de l'enseigne, horaires publiés par le magasin.
+- Haute-Garonne (31), Balma : huile d'olive en vente aux particuliers, enseigne à nom patronymique ; **écartée pour doute sur une personne**, ne se rouvre pas.
+
+**Fiches écartées pour doute sur une personne.** Une (Balma, registre Agence Bio), sans nom.
+
+**Point d'arrêt.** Balma n'a pas atteint cinq points. Passe suivante : la règle 247 descend à **Castanet-Tolosan (31113, 15 317 habitants, 0 fiche)**, commune suivante du 31 par population.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
