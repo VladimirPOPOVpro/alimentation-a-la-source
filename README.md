@@ -62146,3 +62146,29 @@ Une fiche isolée ne rend pas la zone utilisable (règle 52). Rien n'est ajouté
 **Point d'arrêt.** Passe suivante : Cagnes-sur-Mer reste la commune de référence du 06 (règle 247). À réunir d'abord : les jours de marché confirmés par la mairie, et l'adresse du point Biocoop vérifiée sur le site de l'enseigne. Si Cagnes ne rend pas cinq points d'ici là, descendre à la commune suivante par population (Le Cannet, 41 938 habitants, 0 fiche).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 4 décembre 2026 (mode 2, Nord (59) : Wattrelos sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle » ; compteurs inchangés : en_cours 1, intégrées 6, refusées 6. Aucun email envoyé.
+
+**Secteur, règle 41.** Métropole seule, dénominateur national (34 969 communes, 66,2 millions d'habitants), 1 310 fiches comptées sur le code postal. Premier département au déficit, Nord (59), déficit ≈ 6,8, 45 fiches. Réserve 41.c : la passe précédente visait les Alpes-Maritimes (PACA), région différente, donc le Nord est permis. Dans le Nord, la commune la plus peuplée sans aucune fiche est **Wattrelos (59150, 40 847 habitants)**.
+
+**Ce qui a été fait.**
+- Registre Agence Bio, département 59 (1 300 opérateurs lus sur 1 802) : trois entrées à Wattrelos. Une désigne une entreprise individuelle au nom d'une personne, écartée pour doute sur une personne et non rouverte ; une est un établissement de travail protégé, non retenu comme commerce de proximité ; une est une grande surface, écartée par la règle MODERATION.
+- Marchés : l'annuaire Jours-de-Marché donne trois marchés à Wattrelos (dimanche place de la République, jeudi parking des Basanos, vendredi rue Frédéric-Chopin, tous de 8 h à 13 h). Une seconde source touristique, non datée, les confirme pour les jeudi et vendredi et nomme le dimanche « marché Laboureur » sur la même place. Aucune source officielle de la ville trouvée ; le site wattrelos.fr est un site commercial privé (annuaire Dataxy), pas celui de la mairie, et ne sert donc pas de source officielle.
+- Producteurs et magasins bio : aucune ferme identifiée dans la commune ; aucun magasin bio indépendant ni Biocoop confirmé à Wattrelos ; aucune AMAP ni « Bienvenue à la ferme » trouvée. Un magasin de produits diététiques et bio de la commune est signalé fermé dans un annuaire ; il n'est pas retenu tant que son activité n'est pas vérifiée.
+
+**Pourquoi rien n'est publié.** Une passe rend cinq fiches vérifiées sur une seule commune ; Wattrelos ne rend que trois marchés, dont deux sources se contredisent sur le dimanche et dont aucun n'a de source officielle. Une fiche isolée ne rend pas la zone utilisable (règle 52). Rien n'est ajouté à `data/marchands.json`, aucune photo n'est déposée.
+
+**Pistes non publiées** (anonymes) :
+- Nord (59), Wattrelos : trois marchés alimentaires (jeudi, vendredi, dimanche) ; **déblocage** : confirmation des jours et horaires par la mairie ou l'office de tourisme, et une photo permise du lieu.
+- Nord (59), Wattrelos : magasin bio signalé dans un annuaire ; **déblocage** : enseigne confirmée par le site de l'enseigne, activité active au registre, et horaires publiés par le commerce.
+- Nord (59), Wattrelos : entreprise individuelle inscrite au registre Agence Bio ; **écartée pour doute sur une personne**, ne se rouvre pas.
+
+**Fiches écartées pour doute sur une personne.** Une (Wattrelos, registre Agence Bio), sans nom.
+
+**Contradictions consignées (règle 5).** Jour du marché de la place de la République : le dimanche est signalé par un annuaire sous le nom de marché Laboureur, sans confirmation d'une source de la ville.
+
+**Point d'arrêt.** Passe suivante : Wattrelos reste la commune de référence du 59 (règle 247). Il faut d'abord réunir les horaires confirmés par la mairie et une source d'enseigne pour le magasin bio. Si Wattrelos ne rend pas cinq points d'ici là, descendre à la commune suivante par population dans le Nord : Marcq-en-Barœul (40 184 habitants, 0 fiche), puis Cambrai (31 134, 0 fiche).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
