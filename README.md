@@ -62359,3 +62359,26 @@ Une fiche isolée ne rend pas la zone utilisable (règle 52). Rien n'est ajouté
 **Point d'arrêt.** Passe suivante : recalculer le classement (règle 41) ; si Roanne doit être reprise, elle l'est avec le marché de la ville et le magasin bio ; sinon descendre à Saint-Chamond (une fiche déjà publiée, à compléter).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 4 décembre 2026, 20 h 45 (mode 2, Finistère (29) : Landerneau reprise au registre Agence Bio, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». Compteurs inchangés : en_cours 1, intégrées 6, refusées 6. Aucun email envoyé.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule, dénominateur national, 1 310 fiches comptées sur le code postal. Réserve 41.c : la passe précédente (Loire) n'est pas reprise ; le Finistère est ouvert et sa descente est en cours (Landerneau, règle 247). Le Nord, l'Oise et la Haute-Garonne restent écartés comme aux passes précédentes.
+
+**Ce qui a été trouvé.** Le registre Agence Bio du Finistère (2 100 opérateurs, pagination complète) compte seize opérateurs domiciliés à Landerneau. Quasi tous sont des grossistes, des logisticiens, des préparateurs ou des coopératives sans vente au public. Trois seulement déclarent une vente aux particuliers : un producteur apicole en entreprise individuelle, et deux opérateurs de préparation ou de distribution à la vente directe. Aucun n'est encore relié à une fiche de commerce ni à une source indépendante ; aucun n'est publié.
+
+**Pourquoi rien n'est publié.** Landerneau ne rend toujours que le marché du centre-ville et le magasin bio de l'enseigne, dont les horaires complets restent à relever. Le registre ajoute au mieux deux ou trois pistes, loin des cinq fiches vérifiées requises par commune. Aucune photo n'est déposée.
+
+**Pistes non publiées** (anonymes) :
+- Finistère (29), Landerneau : producteur apicole en vente directe, registre Agence Bio ; **déblocage** : site ou point de vente publié par le producteur, et au moins une source indépendante.
+- Finistère (29), Landerneau : deux opérateurs de vente aux particuliers (préparation et distribution) ; **déblocage** : une enseigne ou une adresse de commerce vérifiable, et l'activité confirmée au registre des entreprises.
+- Finistère (29), Landerneau : marché du centre-ville et magasin bio de l'enseigne (voir passe de 18 h 45) ; **déblocage** : jours et horaires confirmés par la commune ou par l'enseigne.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Contradictions consignées (règle 5).** Aucune contradiction de fait.
+
+**Point d'arrêt.** Passe suivante : Landerneau est encore sous le seuil. Recalculer le classement (règle 41) et, si la descente du Finistère doit se poursuivre, passer à la commune suivante par population (règle 247) ; sinon descendre vers la Gironde (33), Nouvelle-Aquitaine, ouverte.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
