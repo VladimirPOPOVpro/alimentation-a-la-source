@@ -61940,3 +61940,83 @@ Département retenu par le calcul du prorata de population (règle 41 de `AGENT.
 **Point d'arrêt.** Olivet sondée sans fiche. Passe suivante : hors Centre-Val de Loire (règle 41.c). Le Loiret reste ouvert au classement ; Saint-Jean-de-Braye et Fleury-les-Aubrais sont ses suivantes par population, la descente est à reprendre au site de la Ville avant tout recensement par le registre.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 4 décembre 2026, 00 h 45 (mode 2, Dordogne (24) : Périgueux reprise, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». La demande n° 13 reste `en_cours`, inchangée : doute sur une personne. Rien n'est publié, aucune réponse envoyée. Compteurs : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c, 247 et 248.** Métropole seule, dénominateur national, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Réserve 41.c : la passe précédente (23 h 45) visait le Loiret (Centre-Val de Loire), région exclue. Départements clos ou épuisés écartés comme aux passes précédentes (Hauts-de-France, Loire, Savoie, Calvados, Hérault, Haute-Garonne, Seine-Saint-Denis, Yvelines, Vienne, Eure-et-Loir, Loiret, Corse, Alpes-de-Haute-Provence, Ariège, Cantal, Charente-Maritime, Bas-Rhin, Ain, Seine-Maritime). Premier département éligible au classement : **Dordogne (24, Nouvelle-Aquitaine)**, déficit ≈ 2,9. La descente est déjà engagée : Périgueux (commune la plus peuplée sans fiche) avait été éprouvée à une passe précédente, avec pour déblocage « une photographie publiable » et « une source officielle de marché joignable ». Périgueux est donc reprise sur ce déblocage seul (règle 247).
+
+**Ce qui a été lu.**
+- Site de la Ville de Périgueux, rubrique « Les marchés de Périgueux » (saison 2026/2027) : marché au gras, place Saint-Louis, mercredi et samedi de 8 h 30 à 13 h, du 7 novembre au 13 mars ; marché aux truffes, samedi matin, du 5 décembre au 13 février, Maison du Pâtissier ; halle du Coderc, marché alimentaire chaque matin du mardi au dimanche, de 7 h à 13 h (14 h en été). **Déblocage 1 (source officielle de marché) : levé.**
+- Dordogne Périgord Tourisme, fiches « Marché au gras » et « Marché des producteurs » : concordent sur le lieu et le jour. Les pages de la Ville ne donnent pas de téléphone à jour pour les marchés ; deux numéros différents apparaissent dans les annuaires plus anciens, et aucun n'est retenu.
+- Registre Agence Bio, Dordogne, 400 premiers opérateurs : les opérateurs domiciliés à Périgueux sont des établissements de préparation ou de distribution, sans point de vente ouvert aux particuliers à vérifier. L'un est une société de distribution qui déclare vendre aux particuliers, sans adresse de commerce ni site : rien de publiable. Un autre porte un prénom comme nom d'entreprise : écarté pour doute sur une personne, sans nom dans ce README.
+
+**Vérifié.** Deux marchés récurrents à Périgueux atteignent deux sources indépendantes avec adresse et jours : le marché au gras (place Saint-Louis, saison hivernale, environ trente producteurs annoncés) et la halle du Coderc (marché alimentaire quotidien). Le marché aux truffes partage le lieu du marché au gras : il ne compte pas comme fiche distincte.
+
+**Ce qui manque.** Périgueux ne rend pas cinq commerces vérifiables : deux marchés, aucun magasin de producteurs ni maraîcher confirmé par une source indépendante. Déblocage 2 (photographie publiable du lieu) : **non levé**. Aucune photo trouvée sur le site de la Ville ni sur celui de l'office de tourisme ne peut être reprise sans droits, et la règle 70 écarte les banques d'images. Rien n'est donc publié ce soir : ni fiche, ni photo, ni changement de `data/marchands.json`.
+
+**Pistes non publiées** (anonymes) :
+- Périgueux (24), marché au gras, place Saint-Louis (saison novembre-mars). **Déblocage** : photographie publiable du lieu, et deux autres commerces vérifiés pour former le groupe de cinq.
+- Périgueux (24), halle du Coderc, marché alimentaire quotidien. **Déblocage** : photographie publiable, et une source qui confirme les horaires d'hiver (les sources divergent entre 6 h et 7 h).
+- Périgueux (24), marché aux truffes (samedi, Maison du Pâtissier) : saisonnier, même lieu que le marché au gras, à fusionner avec lui si la fiche est publiée.
+- Périgueux (24), site à l'adresse d'une société de distribution bio enregistrée à l'Agence Bio, déclarant vendre aux particuliers. **Déblocage** : adresse de vente et site du commerce.
+
+**Fiches écartées pour doute sur une personne.** Une cette passe, à Périgueux (une ligne, sans nom). La demande n° 13 reste en attente pour le même motif.
+
+**Contradictions consignées (règle 5).** Horaires de la halle du Coderc : 6 h à 12 h 30 (SNCF Connect), 7 h à 13 h (Easyvoyage), 8 h à 13 h les mercredis et samedis (Grand Périgueux Tourisme). Téléphones des marchés : deux numéros différents dans les annuaires. Aucune contradiction d'adresse ; le doute porte sur les horaires et le téléphone, consigné ici.
+
+**Point d'arrêt.** Périgueux reste ouverte, déblocage 1 levé, déblocage 2 non levé. Passe suivante : la réserve 41.c ne vise que le Centre-Val de Loire, donc la Dordogne reste permise. Si elle revient, reprendre Périgueux dès qu'une photographie publiable existe, et compléter le groupe de cinq par les producteurs de la halle et du marché au gras. Sinon, le classement se recalcule hors Dordogne.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 4 décembre 2026, 01 h 55 (mode 2, Seine-et-Marne (77) : Meaux sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». La demande n° 13 reste `en_cours`, inchangée (doute sur une personne). Aucun email envoyé. Compteurs : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c, 247 et 448.** Métropole seule, dénominateur national, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Réserve 41.c : la passe précédente (00 h 45) visait la Dordogne (Nouvelle-Aquitaine), région exclue pour cette passe. Départements clos ou épuisés écartés comme aux passes précédentes (Nord, Oise, Haute-Garonne, Loire, Savoie, Calvados, Hérault, Seine-Saint-Denis, Val-de-Marne, Yvelines, Haute-Corse, Ille-et-Vilaine, Haute-Marne, Eure-et-Loir, Loiret, Vienne, Corse, Alpes-de-Haute-Provence, Ariège, Cantal, Charente-Maritime, Bas-Rhin, Ain, Seine-Maritime). Premier département éligible au classement : **Seine-et-Marne (77)**, déficit ≈ 4,1, descente relue depuis la commune la plus peuplée sans fiche (règle 448).
+
+**Commune, règle 41.d.** Meaux (la plus peuplée sans fiche en Seine-et-Marne) :
+- Registre Agence Bio, Seine-et-Marne (deux pages de cent) : à Meaux, un magasin spécialisé déclaré (enseigne de nettoyage, sans lien avec l'alimentation) et un grossiste de distribution, qui n'est pas un point de vente ; à Mareuil-lès-Meaux et à Chelles, des magasins spécialisés, mais hors de la commune calculée. Aucun producteur en vente directe à Meaux.
+- Recherche web : un annuaire de marchés recense dix marchés à Meaux, sans jours, lieux ni liste d'exposants vérifiés ; le site de la Ville (ville-meaux.fr) n'est pas joignable depuis cet environnement (connexion refusée), donc pas de page marchés lue. Un annuaire de producteurs cite un producteur de fruits et légumes sans adresse ni horaires.
+- Aucune enseigne bio du registre ne se retrouve à une adresse ou un horaire vérifiable dans les annuaires consultés.
+
+**Pourquoi rien n'est publié.** Meaux ne rend pas cinq commerces vérifiables : la source officielle de la Ville est injoignable, le registre n'indique qu'un magasin spécialisé non alimentaire, et les annuaires de marchés ne donnent ni jours ni exposants. Aucune fiche n'est sortie, même partielle.
+
+**Fiches écartées pour doute sur une personne.** Plusieurs entrées du registre Agence Bio en Seine-et-Marne sont des personnes physiques ; non notées ici.
+
+**Point d'arrêt.** Meaux reste en piste : à reprendre dès que la page marchés de la Ville répond, ou que l'office de tourisme publie une liste d'exposants. Passe suivante : hors Île-de-France (règle 41.c) ; la Seine-et-Marne reste ouverte pour une passe ultérieure, en descendant à Chelles ou Lagny-sur-Marne (commune la plus peuplée sans fiche après Meaux, à vérifier).
+
+**Publication.** Seule cette note est ajoutée au README (la note de la passe de 00 h 45, restée non commitée, est commitée avec elle) ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 4 décembre 2026, 02 h 50 (mode 2, Finistère (29) : Concarneau reprise, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». La demande n° 13 reste `en_cours`, inchangée (doute sur une personne). Aucun email envoyé. Compteurs : en_cours 1, intégrées 6, refusées 6.
+
+**Secteur, règles 41, 41.c, 93, 247 et 248.** Métropole seule, outre-mer exclu, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Réserve 41.c : la passe précédente (01 h 55) visait la Seine-et-Marne (Île-de-France), région exclue. Clos ou épuisés, écartés comme aux passes précédentes : Nord, Haute-Garonne, Oise, Loire, Isère, Savoie, Hérault, Calvados, Seine-Saint-Denis, Val-de-Marne, Yvelines, Vienne, Haute-Marne, Haute-Corse, Corse-du-Sud, Alpes-de-Haute-Provence, Eure-et-Loir, Landes, Ille-et-Vilaine, Seine-Maritime, Charente-Maritime, Loiret, Bas-Rhin, Seine-et-Marne, Dordogne, Pas-de-Calais. Premier département ouvert hors Île-de-France : **Finistère (29, Bretagne)**, déficit ≈ 3,48, devant la Gironde (33, ≈ 3,47). Le Finistère n'est pas épuisé : sa descente est ouverte (Quimper éprouvée, Concarneau à reprendre, Landerneau ensuite, règle 247).
+
+**Commune, règles 41.d et 247.** Concarneau (29900), reprise à la page de la Ville et aux sites des enseignes Biocoop, comme la note du 2 décembre 22 h 50 le demandait.
+
+**Ce qui a été lu.**
+- Registre des entreprises : l'enseigne Biocoop Konkar'bio Centre Ville (place du Général-de-Gaulle) est **fermée depuis le 30 novembre 2022** (établissement inactif) ; une autre entrée au même nom (rue Lucien-Vidie) l'est aussi, depuis le 30 novembre 2022. La coopérative Konkar'bio compte deux établissements actifs à Concarneau (rue Lucien-Vidie et place du Général-de-Gaulle), dont les horaires ne sont confirmés par aucune source du commerce : un annuaire donne 9 h - 20 h du lundi au samedi pour l'établissement de la rue Lucien-Vidie, un autre annuaire donne un horaire d'ouverture pour le centre-ville qui est un instantané et non un horaire régulier.
+- Marché des producteurs de la brasserie Tri Martolod (zone de Colguen) : tourisme Bretagne et « Les jours de marché » concordent sur le lieu et la fréquence (mercredi de 18 h à 20 h, d'avril à décembre, avant-dernier mercredi du mois selon tourisme Bretagne), mais ne concordent pas sur le calendrier exact ; la Ville et l'office de tourisme ne le publient pas. Point non tranché, la fiche resterait en `a_confirmer`.
+- Halles de Concarneau, place Jean-Jaurès : deux sources (office de tourisme et site d'un hébergement) donnent 8 h - 13 h tous les jours ; un troisième site donne 8 h 30 - 13 h, et son numéro diffère. Contradiction consignée (règle 5).
+- Géocodage BAN : la rue de Colguen (zone de Colguen, 29900) est rendue au niveau de la voie, sans numéro, donc le point est le centre de la voie (règle 10, dernier recours, à dire dans la fiche).
+
+**Vérifié.** Deux points seulement sont en partie vérifiés : le marché de la brasserie (deux sources, jour et lieu) et les halles (deux sources concordantes, horaires). Aucun n'atteint cinq commerces vérifiables avec adresse, horaires et source du commerce ou de la Ville.
+
+**Pourquoi rien n'est publié.** Concarneau ne rend pas cinq points vérifiables : l'un des deux Biocoop est fermé au registre, l'autre n'a pas d'horaire confirmé par le commerce, le marché de la brasserie n'a pas de calendrier officiel, et la page de la Ville n'a pas pu être lue. Aucune fiche, aucune photo, aucun changement de `data/marchands.json`.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Pistes non publiées** (anonymes) :
+- Concarneau (29), marché de producteurs de la brasserie (mercredi soir, avril à décembre). **Déblocage** : calendrier confirmé par la brasserie ou l'office de tourisme ; et la règle 9 ne suffit pas, les deux sources ne donnent pas le même calendrier.
+- Concarneau (29), Biocoop Konkar'bio, établissement de la rue Lucien-Vidie (coopérative active au registre). **Déblocage** : horaires et adresse vérifiés sur le site de l'enseigne.
+- Concarneau (29), halles place Jean-Jaurès (8 h - 13 h). **Déblocage** : page officielle de la Ville ou confirmation de l'office de tourisme ; photographie publiable du lieu.
+- Concarneau (29), Biocoop centre-ville place du Général-de-Gaulle : **écartée**, établissement fermé au registre depuis 2022 (règle 6). Pas de piste.
+
+**Contradictions consignées (règle 5).** Horaires des halles (8 h - 13 h contre 8 h 30 - 13 h) ; calendrier du marché de la brasserie (deux sources) ; horaires de l'établissement Konkar'bio de la rue Lucien-Vidie (annuaire contre annuaire). Non tranchées faute de source du commerce ou de la Ville.
+
+**Point d'arrêt.** Concarneau reste en piste, sans fiche. Passe suivante : la réserve 41.c ne vise que l'Île-de-France ; le Finistère reste ouvert et la descente passe à **Landerneau (29, 16 363 habitants)**, selon la règle 247 ; Concarneau pourra être reprise si la Ville ou la brasserie publient un calendrier.
+
+**Publication.** Seule cette note est ajoutée au README (les notes des passes 00 h 45 et 01 h 55, restées non commitées, sont commitées avec elle) ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
