@@ -62852,3 +62852,31 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : recalculer le classement (règle 41). Loire reste ouverte à Firminy seulement si la Ville ou l'office de tourisme publient un calendrier 2026 ; sinon descente à la commune suivante de la Loire (règle 247). Le blocage du 974 ne se lève que par une modification de `lib/validateMerchants.ts`, hors périmètre de l'agent : à confier au responsable du site.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 5 décembre 2026, passe de soirée (mode 2, Haute-Garonne (31) : Plaisance-du-Touch sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». La demande n° 13 (producteur, Var) reste `en_cours` : doute sur une personne, rien publié, aucune réponse envoyée.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule, dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal). Réserve 41.c : la passe précédente visait la Loire (Auvergne-Rhône-Alpes), région exclue. Le Nord (59) reste en tête hors Occitanie, mais sa commune la plus peuplée sans fiche (Wattrelos) est déjà sondée à plusieurs passes (règle 247). Retenu : **Haute-Garonne (31)**, déficit 4,0. Commune selon la règle 41.d : **Plaisance-du-Touch (31830)**, 21 079 habitants, sans fiche ; Muret, la plus peuplée sans fiche, a été sondée lors de la passe du matin.
+
+**Ce qui a été vérifié.**
+- Registre Agence Bio, département 31, pagination arrêtée à 2 000 entrées par la passe, sans garantie d'exhaustivité pour le département : une douzaine d'opérateurs à Plaisance-du-Touch ou à proximité immédiate, pour l'essentiel des grossistes, des boucheries, des enseignes de grande distribution et des entreprises sans vente au public. Plusieurs entrées portent le nom patronymique d'un exploitant en entreprise individuelle : **écartées pour doute sur une personne, ne se rouvrent pas**.
+- Marché de Plaisance-du-Touch : les annuaires de marchés indiquent un jour de marché, sans horaire ni emplacement confirmés par la Ville. Non publié.
+- Un maraîcher bio du secteur, signalé par le registre : aucune trace d'une vente directe au public, ni de site, ni d'horaires relevés sur les pages consultées. Non publié.
+- Une fromagerie de la commune, visible sur les annuaires : son nom reprend un patronyme, et aucun horaire ni statut de vente directe n'a été relevé. Écartée pour doute sur une personne, sans nom.
+- Caviste de Balma inscrit au registre : aucun site, aucun horaire trouvé. Non publié.
+
+**Pistes non publiées** (anonymes, Haute-Garonne) :
+- 31, Plaisance-du-Touch : marché hebdomadaire ; **déblocage** : jour, horaires et emplacement 2026 confirmés par la Ville ou l'office de tourisme.
+- 31, Plaisance-du-Touch : maraîcher bio à vente directe ; **déblocage** : adresse, horaires et activité de vente au public confirmés par l'exploitant.
+- 31, Balma : caviste inscrit au registre ; **déblocage** : site ou horaires publiés par l'enseigne elle-même.
+
+**Fiches écartées pour doute sur une personne.** Plusieurs (Plaisance-du-Touch, registre Agence Bio et annuaires), sans nom.
+
+**Contradictions consignées (règle 5).** Aucune contradiction publiable : les sources manquent plutôt qu'elles ne se contredisent.
+
+**Pourquoi rien n'est publié.** Plaisance-du-Touch n'atteint pas cinq fiches vérifiées : aucun producteur en vente directe n'est confirmé avec adresse et horaires, et le marché n'a ni jour ni horaire confirmés par la Ville. Une fiche isolée ne se publie pas (règle 52). Aucune photo, aucun géocodage BAN retenu.
+
+**Point d'arrêt.** Passe suivante : recalculer le classement (règle 41). Haute-Garonne reste ouverte à Plaisance-du-Touch seulement si la Ville ou l'office de tourisme publient le calendrier du marché ; sinon descente à Balma (règle 247). Le blocage des départements d'outre-mer ne se lève que par une modification de `lib/validateMerchants.ts`, hors périmètre de l'agent : à confier au responsable du site.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
