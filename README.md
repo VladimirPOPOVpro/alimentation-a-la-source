@@ -62756,3 +62756,31 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** La passe suivante ne vise pas le 31 (règle 41.c). Ordre du classement hors Hauts-de-France et hors 31 : Loire (42, déficit 3,8) ; Fonsorbes reprise seulement si la Ville donne le marché ou si le magasin publie une page 2026, selon la règle 247. Le blocage du 974 ne se lève que par une modification de `lib/validateMerchants.ts`, hors périmètre de l'agent : à confier au responsable du site.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 5 décembre 2026, passe planifiée (mode 2, Alpes-de-Haute-Provence (04) : Manosque reprise, rien publié)
+
+**Backlog.** Aucune demande « nouvelle » ni « en_cours » ; rien à traiter, aucun email.
+
+**Secteur, règles 41, 41.c, 177 et 247.** Métropole seule, dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal). Réserve 41.c : la passe précédente (Savoie, Auvergne-Rhône-Alpes) est une région exclue. Départements clos ou épuisés écartés comme aux passes précédentes. Premier éligible : le Hérault (34) est épuisé ; retenu le 04 (Alpes-de-Haute-Provence, déficit 3,19, zéro fiche), point d'arrêt de la passe du 2 décembre. Commune selon la règle 41.d : Manosque (04100), la plus peuplée du 04 sans fiche.
+
+**Ce qui a été vérifié.**
+- La Terre Ferme (maraîchage bio, vente à la ferme) : horaires publiés par l'exploitation sur son propre site (mercredi 16 h à 19 h en été, 14 h 30 à 17 h 30 en hiver ; samedi 9 h à 12 h) ; adresse « Impasse de Valgas, 04100 Manosque » lue sur le même site. La photo du site montre deux personnes au travail, reconnaissables de près : **écartée**, règle 1 (photo thématique seulement).
+- Couleurs Paysannes (magasin de producteurs, place du Terreau) : adresse confirmée par une fiche de presse spécialisée ; **aucun horaire** trouvé sur le site du réseau ni dans les annuaires consultés. Non publiée.
+- Marché de Manosque : sources contradictoires. Luberon.fr annonce le samedi de 8 h à 13 h, réparti sur plusieurs places à cause de travaux ; JDS.fr annonce un mardi de 8 h à 13 h pour 2026 ; le marché vert est donné le mercredi de 8 h à 12 h par le tourisme régional. Consigné (règle 5) ; rien n'est publié sur ce marché.
+- Site officiel de la Ville (rubrique marchés) : réponse 403 au téléchargement depuis cet environnement, donc non lisible. Aucune confirmation par la Ville.
+- Autres noms vus dans les annuaires (magasin bio, miel bio, épicerie en vrac, magasin de producteurs de la Belle Ferme) : pas encore recoupés avec une source propre, non retenus.
+
+**Pistes non publiées** (anonymes, Alpes-de-Haute-Provence) :
+- 04, Manosque : maraîchage bio La Terre Ferme ; **déblocage** : une photo thématique honnête (le site ne publie que des photos de personnes au travail) et les trois autres fiches du groupe de cinq.
+- 04, Manosque : magasin de producteurs Couleurs Paysannes (place du Terreau) ; **déblocage** : horaires publiés par l'enseigne ou par son réseau, et une photo.
+- 04, Manosque : marché, jour contradictoire ; **déblocage** : jour et horaires sur le site de la Ville ou de l'office de tourisme, la page de la Ville restant inaccessible ici.
+
+**Fiches écartées pour doute sur une personne.** Aucune dans cette passe.
+
+**Contradictions consignées (règle 5).** Le marché hebdomadaire de Manosque : samedi (Luberon.fr) contre mardi (JDS.fr), et le marché vert du mercredi. Non tranché, rien publié.
+
+**Pourquoi rien n'est publié.** Manosque n'atteint pas cinq fiches complètes et vérifiées : une fiche avec horaires solides mais sans photo utilisable, une fiche sans horaires, et un marché aux jours contradictoires. Une passe ne publie pas une zone partielle (règle 52). Aucune fiche, aucune photo, aucun géocodage BAN lancé. Total inchangé : 1 310 fiches.
+
+**Point d'arrêt.** Passe suivante : hors Provence-Alpes-Côte d'Azur (règle 41.c). Si le 04 revient, reprendre Manosque par la page marchés de la Ville, par l'office de tourisme et par une photo thématique pour La Terre Ferme ; sinon descendre à Digne-les-Bains (règle 248). Le blocage du 974 ne se lève que par une modification de `lib/validateMerchants.ts`, hors périmètre de l'agent : à confier au responsable du site.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
