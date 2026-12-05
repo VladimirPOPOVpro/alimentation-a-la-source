@@ -62616,3 +62616,26 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Cambrai (31 134 habitants, vingt opérateurs au registre, un indépendant), puis Maubeuge (28 767 habitants, deux indépendants au registre), selon la règle 247. Le 59 reste ouvert, la passe d'après ne peut pas viser les Hauts-de-France (règle 41.c).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 5 décembre 2026, passe planifiée (mode 2, Haute-Garonne (31) : Ramonville-Saint-Agne reprise, rien publié)
+
+**Backlog.** Aucune demande « nouvelle » ; la demande n° 13 (producteur, Var) reste `en_cours`, doute sur une personne, rien publié, aucune réponse envoyée.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule, dénominateur national (34 969 communes), 1 310 fiches comptées sur le code postal. Le Nord (59) est en tête hors outre-mer, mais la passe précédente visait les Hauts-de-France : la réserve 41.c l'écarte. Le 31 (Haute-Garonne) est donc retenu, et la commune du point d'arrêt, Ramonville-Saint-Agne (31520, sans fiche), est reprise comme prévu.
+
+**Ce qui a été fait.**
+- Marché de plein vent, avenue d'Occitanie (source : page « Marchés » de la Ville, mercredi et samedi, 8 h à 13 h) : le point BAN est le centre de la voie (`1.47885, 43.544486`, score 0,96). Le point précis du marché n'est pas donné : la fiche resterait approximative.
+- Carré des producteurs (source Ville, jeudi 16 h à 20 h) : non géocodable de façon fiable (voir passe précédente).
+- Épicerie vrac et produits écologiques : une seule trace sur un annuaire, horaires de 2015, aucune source de 2026 ; le site de l'enseigne et le registre des entreprises n'ont rien donné d'exploitable pendant cette passe. Non publiée.
+- Biocoop : aucune fiche de magasin à Ramonville-Saint-Agne dans les sources consultées (les magasins les plus proches sont à Toulouse, Colomiers et Castanet-Tolosan) ; rien publié.
+
+**Pistes non publiées** (anonymes) :
+- Haute-Garonne (31), Ramonville-Saint-Agne : marché de plein vent (mercredi et samedi) ; **horaires levés** par la Ville ; **déblocage** : point précis du marché.
+- Haute-Garonne (31), Ramonville-Saint-Agne : Carré des producteurs (jeudi) ; **déblocage** : adresse géocodable.
+- Haute-Garonne (31), Ramonville-Saint-Agne : épicerie vrac et bio ; **déblocage** : horaires publiés par le commerce, produits relevés chez lui.
+
+**Pourquoi rien n'est publié.** Ramonville-Saint-Agne n'atteint pas cinq commerces vérifiables : deux marchés (géocodage imprécis) et une épicerie dont les horaires ne sont pas datés. Aucune fiche, aucune photo. Total inchangé : 1 310 fiches.
+
+**Point d'arrêt.** Passe suivante : ne pas viser le 31 à la passe immédiatement après (règle 41.c). Reprendre Ramonville à la passe d'après, si la Ville donne le point précis du marché ou si l'épicerie publie ses horaires ; sinon descendre à Fonsorbes (31470, 12 954 habitants, sans fiche), selon la règle 247.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
