@@ -13663,6 +13663,26 @@ Lignes anonymes, écrites à la passe du 8 octobre 2026 (cent quatre-vingt-quatr
   454) ; sa page sur le marché de Vannes a été ouverte avant ses mentions, rien de ce qu'elle porte ne nourrit une
   fiche (règle 252). **Arradon** : le site de la commune n'ouvre aucune connexion.
 
+### Passe autonome du 5 décembre 2026 (Nord (59) visé, Maubeuge sondée, registre lu sur la première page seulement) : aucune publication
+
+**Mode.** Backlog vide (0 demande « nouvelle », 1 « en_cours » hérité). Mode 2.
+
+**Classement, règle 41.** Outre-mer écarté (le validateur ne rend que la métropole). Haute-Garonne exclue (passe précédente, règle 41.c). Retenu : Nord (59), déficit 4,69 sur les 1 310 fiches comptées sur le code postal.
+
+**Commune, règle 41.d.** Wattrelos, Marcq-en-Barœul et Cambrai restent sondées sans source exploitable (passes précédentes). Descente à Maubeuge (28 767 habitants), sans fiche.
+- Registre Agence Bio : seule la première page (100 opérateurs sur 1 802 pour le Nord) a été relue cette passe ; elle ne contient aucun opérateur de Maubeuge destiné aux particuliers hors grande surface ou ESAT. La pagination reste à faire.
+- Recherche web, deux requêtes : l'adresse et le téléphone d'un magasin bio de la commune ressortent d'un annuaire de marques, mais aucun horaire n'est retrouvé ni sur le site du réseau ni chez un autre annuaire, ce qui reprend le constat déjà consigné (horaires contradictoires entre annuaires). Pour le marché couvert nouvellement ouvert en centre-ville, la Ville n'annonce pas d'horaires ni de liste de producteurs.
+
+**Pourquoi rien n'est publié.** Un horaire est obligatoire dans une fiche, et aucune source indépendante et datée ne le fournit pour les commerces trouvés. Maubeuge ne rend pas cinq commerces vérifiables.
+
+**Pistes non publiées** (anonymes) : Maubeuge, magasin bio, adresse et téléphone sans horaires vérifiés, à reprendre sur le site du réseau ; Maubeuge, marché couvert du centre, horaires non publiés par la Ville, à reprendre sur une page officielle datée.
+
+**Point d'arrêt.** Passe suivante : Maubeuge n'est à reprendre que sur une source d'horaires nouvelle. Pour le Nord, descendre à La Madeleine (21 790 habitants) après lecture complète du registre, pagination incluse.
+
+**Fiches écartées pour doute sur une personne** : aucune cette passe.
+
+Total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
 ### Passe autonome du 5 décembre 2026 (Haute-Garonne (31) visée, Muret et Saint-Gaudens sondées) : aucune publication
 
 **Mode.** Backlog : 0 demande « nouvelle », 1 « en_cours » (#13, inchangée, doute sur une personne). Mode 2.
