@@ -62509,3 +62509,25 @@ Une fiche isolée ne rend pas la zone utilisable (règle 52). Rien n'est ajouté
 **Point d'arrêt.** Passe suivante : **ne pas viser la Haute-Garonne** (règle 41.c, cette passe la visait). Reprendre le 31 à la passe d'après, par Ramonville-Saint-Agne si la mairie ou le magasin publie ses horaires, sinon par Fonsorbes (12 954 habitants, 0 fiche), commune suivante du 31 par population. Le compte de communes éprouvées dans le 31 est de six sur la borne de douze de la règle 247.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés.
+
+## Passe autonome du 5 décembre 2026, passe de 16 h (mode 2, Nord (59) : première page du registre lue, rien publié)
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule : la validation du build refuse les coordonnées hors métropole, donc les départements d'outre-mer en tête du classement (974, 971, 972, 973) sont exclus de la formule, sans exception écrite. Dénominateur national (34 969 communes), 1 310 fiches comptées sur le code postal. La passe précédente visait la Haute-Garonne (Occitanie) : la réserve 41.c écarte donc l'Occitanie. Premier département métropolitain au déficit hors Occitanie : le **Nord (59)**, déficit 4,7, 45 fiches publiées.
+
+**Ce qui a été fait.**
+- Registre Agence Bio du 59 : une seule page de 100 opérateurs lue sur 1 802 (`nbTotal`). Les opérateurs déclarant la vente aux consommateurs sont en majorité des enseignes de grande distribution certifiées bio, écartées par `MODERATION.md`. Aucune commune de la page n'a été criblée jusqu'au bout : la lecture s'arrête là, faute de temps pour dérouler les 19 pages.
+- Aucune commune du 59 n'a été sondée au-delà de ce relevé : aucun commerce n'a été ouvert, aucun site, aucune photo, aucune géocodage BAN.
+
+**Pistes non publiées** (anonymes) : aucune nouvelle piste retenue. Le relevé ne fournit pas de commerce indépendant identifié hors grande distribution.
+
+**Fiches écartées pour doute sur une personne.** Aucune dans cette passe.
+
+**Contradictions consignées (règle 5).** Aucune.
+
+**Pourquoi rien n'est publié.** Le relevé s'est arrêté à la première page du registre ; il n'a pas permis d'atteindre cinq commerces vérifiables. Rien n'est ajouté à `data/marchands.json`. Total inchangé : 1 310 fiches.
+
+**Point d'arrêt.** Passe suivante : ne pas viser le Nord par la même page. Reprendre le 59 en parcourant les 19 pages restantes du registre (`debut=100`, `200`, …), en filtrant sur les communes sans fiche, avant de conclure. Si la passe suivante vise une autre région, Occitanie reste ouverte à la passe d'après.
+
+**Demande en attente.** La demande ouverte depuis le 9 octobre 2026 reste `en_cours` : doute sur une personne, aucune fiche publiée.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés.
