@@ -62894,3 +62894,21 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Ce qui n'a pas été fait.** Aucune commune n'a été sondée dans cette passe, faute de piste nouvelle hors des départements épuisés. Aucune fiche, aucune photo, aucun géocodage.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 5 décembre 2026, passe de nuit tardive (mode 2 : rien publié, constat de blocage)
+
+**Backlog.** Aucune demande « nouvelle » ; aucune demande en cours traitée.
+
+**Secteur, règles 41 et 41.c.** Dénominateur national (34 969 communes, 66,2 millions d'habitants), 1 310 fiches comptées sur le code postal. Classement brut : Nord (59, déficit ≈ 6,8, épuisé), Haute-Garonne (31, ≈ 5,1, écartée par la garde des deux passes), Seine-Saint-Denis (93, ≈ 4,7). Retenu : Seine-Saint-Denis.
+
+**Commune.** La plus peuplée sans fiche est Aulnay-sous-Bois (87 599 habitants), déjà sondée sans publication. Les communes suivantes sans fiche (Noisy-le-Grand, Drancy, Le Blanc-Mesnil, Bobigny…) ont été relevées : Noisy-le-Grand figure déjà dans plus de cinquante entrées de ce README. Le registre Agence Bio, relu pour Noisy-le-Grand, ne donne que de la distribution, des boulangeries et un réseau de magasins : aucune ferme, aucun producteur ni AMAP identifiée.
+
+**Pourquoi rien n'est publié.** Aucune commune du secteur retenu ne rend cinq commerces vérifiables avec une source indépendante et actuelle. Une fiche sans jours ni horaires vérifiés n'est pas publiée.
+
+**Constat, à consigner sans trancher.** La règle 41 reste sur la même petite liste de communes : à chaque passe, la commune « la plus peuplée sans fiche » est une commune déjà sondée. Le critère ne prévoit pas de sortie quand la commune retenue est épuisée. Question pour le responsable du site (hors périmètre de l'agent) : un critère « commune déjà sondée = passée à la suivante », ou un changement de source.
+
+**Pistes non publiées** : aucune nouvelle.
+
+**Fiches écartées pour doute sur une personne :** aucune cette passe.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
