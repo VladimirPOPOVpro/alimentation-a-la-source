@@ -62593,3 +62593,26 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas viser le 31 à la passe immédiatement après (règle 41.c). Reprendre Ramonville à la passe d'après avec les deux marchés, et chercher trois commerces sourcés (site de l'enseigne Biocoop, épiceries vrac). Si la commune ne rend pas cinq points, descendre à Fonsorbes (31470, 12 954 habitants, sans fiche), selon la règle 247.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 5 décembre 2026, passe de 19 h (mode 2, Nord (59) : Wattrelos sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle » ; la demande n° 13 (producteur, Var) reste `en_cours`, doute sur une personne, rien publié, aucune réponse envoyée.
+
+**Secteur, règles 41, 41.c, 177 et 247.** Métropole seule, dénominateur national (34 969 communes), 1 310 fiches comptées sur le code postal. Le département de plus grand déficit hors outre-mer est le Nord (59, déficit ≈ 4,7, 45 fiches). La passe précédente visait la Haute-Garonne (Occitanie) : la réserve 41.c laisse les Hauts-de-France ouverts. Le Nord reprend donc la descente à la commune suivante.
+
+**Ce qui a été fait.**
+- Registre Agence Bio du 59 : les vingt pages (1 802 opérateurs) ont été relues, et non la seule première page comme la passe de 16 h. Communes sans fiche, par population, et opérateurs déclarant la vente aux particuliers hors grande distribution, à l'exclusion des enseignes.
+- **Wattrelos** (40 847 habitants), la plus peuplée du 59 sans fiche : trois opérateurs au registre, un seul indépendant. Le site de la Ville (`ville-wattrelos.fr`) ne donne accès à aucune page de marchés ou de commerces : sa rubrique « Toutes vos démarches » ne décrit pas les marchés. Le site `wattrelos.fr` est un annuaire commercial privé d'un éditeur, non une source municipale : il ne compte pas comme source officielle. Aucun commerce vérifiable à cinq points ; Wattrelos est écartée pour cette passe.
+- Pas de descente plus loin dans le 59 : aucun autre commerce sourcé n'a été ouvert, pas de site, pas de photo, pas de géocodage BAN.
+
+**Pistes non publiées** (anonymes) : aucune nouvelle piste retenue.
+
+**Fiches écartées pour doute sur une personne.** Aucune dans cette passe.
+
+**Contradictions consignées (règle 5).** Aucune.
+
+**Pourquoi rien n'est publié.** Une seule commune relue, sans source municipale exploitable, et aucune commune suivante n'a été instruite. Total inchangé : 1 310 fiches.
+
+**Point d'arrêt.** Passe suivante : Cambrai (31 134 habitants, vingt opérateurs au registre, un indépendant), puis Maubeuge (28 767 habitants, deux indépendants au registre), selon la règle 247. Le 59 reste ouvert, la passe d'après ne peut pas viser les Hauts-de-France (règle 41.c).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
