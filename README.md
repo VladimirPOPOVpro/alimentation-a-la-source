@@ -62691,3 +62691,24 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Ramonville reprise seulement si l'épicerie publie ses horaires ou si un point précis est donné pour le marché ; sinon, Fonsorbes (31470, 12 954 habitants, sans fiche), selon la règle 247. Le 31 n'est pas visé deux passes de suite (règle 41.c). Le blocage du 974 ne se lève que par une modification de `lib/validateMerchants.ts`, hors périmètre de l'agent : à confier au responsable du site.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 5 décembre 2026, passe planifiée (mode 2, Oise (60) : Nogent-sur-Oise sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». La demande en `en_cours` (producteur, Var) reste en attente, doute sur une personne, rien publié.
+
+**Secteur, règles 41, 41.c et 41.d.** Dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal). Le classement brut met en tête La Réunion (974) et les autres départements d'outre-mer, bloqués par le garde-fou de `lib/validateMerchants.ts` (hors métropole). Parmi les métropolitains : Nord (59) écarté par la réserve 41.c (passe précédente visait les Hauts-de-France, passes des 3 au 5 décembre dans le 59 et le 31), puis Haute-Garonne (31) visée par la passe précédente. Le premier admissible est donc l'Oise (60, déficit 3,77, 12 fiches). Sa commune la plus peuplée sans fiche est Nogent-sur-Oise (21 907 habitants) ; Beauvais, Compiègne et Creil ont déjà des fiches.
+
+**Ce qui a été vérifié.**
+- Registre Agence Bio, département 60 : 614 opérateurs lus sur sept pages. Une seule entrée porte Nogent-sur-Oise (et Rieux) : une entreprise individuelle désignée par un nom de personne. **Écartée pour doute sur une personne** : rien n'est repris, la piste ne se rouvre pas.
+- Aucune autre source (site de la Ville, office de tourisme, annuaire) n'a été interrogée dans cette passe : le registre seul ne rend aucun commerce, et Nogent-sur-Oise ne peut pas atteindre cinq points vérifiables à partir de lui.
+
+**Pistes non publiées** (anonymes, Oise) :
+- Oise (60), Nogent-sur-Oise : une entreprise individuelle du registre Agence Bio, désignée par un nom de personne. **Écartée pour doute sur une personne** ; ne se rouvre pas.
+
+**Fiches écartées pour doute sur une personne.** Une à Nogent-sur-Oise (commune de l'Oise), sans reprise.
+
+**Pourquoi rien n'est publié.** Nogent-sur-Oise ne rend aucun commerce vérifiable hors la seule entrée écartée ; une passe ne publie pas une fiche isolée (règle 52). Aucune fiche, aucune photo, aucun géocodage BAN. Total inchangé : 1 310 fiches.
+
+**Point d'arrêt.** La passe suivante ne vise pas le 60 (règle 41.c). La descente de l'Oise reprendra plus tard à Senlis (15 157 habitants, sans fiche), selon la règle 247, en cherchant la page marchés de la Ville et les marchés déclarés au registre. Le blocage du 974 ne se lève que par une modification de `lib/validateMerchants.ts`, hors périmètre de l'agent : à confier au responsable du site.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
