@@ -62712,3 +62712,31 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** La passe suivante ne vise pas le 60 (règle 41.c). La descente de l'Oise reprendra plus tard à Senlis (15 157 habitants, sans fiche), selon la règle 247, en cherchant la page marchés de la Ville et les marchés déclarés au registre. Le blocage du 974 ne se lève que par une modification de `lib/validateMerchants.ts`, hors périmètre de l'agent : à confier au responsable du site.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 5 décembre 2026, passe planifiée (mode 2, Haute-Garonne (31) : Fonsorbes sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle » ; la demande en `en_cours` (producteur, Var) reste en attente, doute sur une personne, rien publié, aucune réponse envoyée.
+
+**Secteur, règles 41, 41.c et 247.** Dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal). Hors outre-mer (bloqué par le garde-fou de `lib/validateMerchants.ts`), le Nord (59) reste en tête, mais la passe précédente visait l'Oise, en Hauts-de-France : la réserve 41.c écarte la région. La Haute-Garonne (31, déficit 4,1) est donc admissible, et son point d'arrêt, Fonsorbes (31470, 12 954 habitants, sans fiche), est repris comme prévu.
+
+**Ce qui a été vérifié.**
+- Recherche d'un marché de producteurs à Fonsorbes : aucun marché hebdomadaire de producteurs trouvé. Seul le « Marché Gourmand » (place du Trépadé, fin juillet 2026) apparaît, événement annuel de deux jours sans dates pour la rentrée : écarté.
+- Un site de recensement de marchés donne un jour de marché pour Fonsorbes, sans précision de jour ni de lieu dans l'extrait ; source participative, non confirmée par la Ville : non publié.
+- Magasin bio d'une enseigne en franchise, allée de Gascogne : horaires annuaire (lundi-samedi 9 h-19 h 30) ; aucune page du magasin ni source 2026 de l'enseigne consultée : non publié.
+- Supermarchés (Carrefour, Intermarché) : écartés, grande distribution.
+- Chocolatier bio, chemin de Cantegraille : artisan transformateur, pas un point de vente alimentaire en circuit court au sens du site : écarté.
+- Magasins de producteurs voisins (Portet-sur-Garonne, Tournefeuille, Cugnaux) : hors commune, hors passe.
+
+**Pistes non publiées** (anonymes, Haute-Garonne) :
+- Haute-Garonne (31), Fonsorbes : marché de producteurs hebdomadaire, s'il existe ; **déblocage** : jour, lieu et horaires confirmés par la Ville.
+- Haute-Garonne (31), Fonsorbes : magasin bio de l'allée de Gascogne ; **déblocage** : page du magasin ou de l'enseigne datée de 2026, confirmation d'activité au registre.
+
+**Fiches écartées pour doute sur une personne.** Aucune dans cette passe.
+
+**Contradictions consignées (règle 5).** Aucune.
+
+**Pourquoi rien n'est publié.** Fonsorbes n'atteint pas cinq commerces vérifiables : un marché non confirmé et un magasin bio sans source 2026 propre. Aucune fiche, aucune photo, aucun géocodage BAN. Total inchangé : 1 310 fiches.
+
+**Point d'arrêt.** La passe suivante ne vise pas le 31 (règle 41.c). Ordre du classement hors Hauts-de-France et hors 31 : Loire (42, déficit 3,8) ; Fonsorbes reprise seulement si la Ville donne le marché ou si le magasin publie une page 2026, selon la règle 247. Le blocage du 974 ne se lève que par une modification de `lib/validateMerchants.ts`, hors périmètre de l'agent : à confier au responsable du site.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
