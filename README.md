@@ -62531,3 +62531,37 @@ Une fiche isolée ne rend pas la zone utilisable (règle 52). Rien n'est ajouté
 **Demande en attente.** La demande ouverte depuis le 9 octobre 2026 reste `en_cours` : doute sur une personne, aucune fiche publiée.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés.
+
+## Passe autonome du 5 décembre 2026, passe planifiée (mode 2, Alpes-Maritimes (06) : Cagnes-sur-Mer reprise, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». Compteurs inchangés : en_cours 1, intégrées 6, refusées 6. Aucun email envoyé. La demande n° 13 (Villecroze, 83) reste en attente : rien n'est publié tant que le doute n'est pas levé.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule, dénominateur national (34 969 communes, 68,95 millions d'habitants), 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Réserve 41.c : la passe précédente (16 h) visait le Nord (Hauts-de-France), région exclue ; PACA n'est donc pas interdite. Départements écrits clos ou épuisés sautés. Premier département ouvert au classement : **Alpes-Maritimes (06)**, déficit ≈ 3,3, 19 fiches. Descente déjà engagée : Cagnes-sur-Mer (06800, 53 354 habitants, 0 fiche) est reprise, selon la règle 247.
+
+**Ce qui a été lu.**
+- Site officiel de la Ville de Cagnes-sur-Mer, rubrique « marchés hebdomadaires » (`ville.cagnes.fr`) : marché des producteurs, tous les jours du mardi au dimanche, de 8 h à 12 h 30, autour de la Halle marchande ; Halle marchande de 7 h à 13 h ; halle aux poissons de 8 h 30 à 13 h ; marchés du Cros-de-Cagnes (mardi et jeudi matin) et du centre-ville (mercredi matin). Aucune date de mise à jour publiée.
+- Office de tourisme Nice Côte d'Azur, fiche « marché des producteurs locaux » : mêmes horaires (8 h à 12 h 30) pour la rue du Marché et la rue Giacosa, sans précision sur le dimanche.
+- Comité régional de tourisme PACA, page des marchés de Cagnes : marché des producteurs du mardi au vendredi en matinée, rue Giacosa ; la page reprend des publications de 2019 et 2020 et se déclare indicative. Contradiction avec la Ville : **tranchée en faveur de la source municipale**, qui est la plus récente en principe (règle 5), mais elle n'est pas datée.
+- Registre Agence Bio du 06 : une quinzaine d'opérateurs à Cagnes-sur-Mer, pour la plupart des personnes physiques ou des fournisseurs de gros, écartés (voir plus bas).
+- Biocoop, avenue Auguste-Renoir : l'adresse diffère selon les sources (9-11 pour la plupart des annuaires, 7-9 pour une fiche de franchise) ; aucun horaire fiable (un annuaire donne lundi-samedi 8 h-20 h mais mêle plusieurs magasins). Aucune page officielle du magasin lue.
+- Une enseigne bio à nom patronymique, citée par un guide de la consommation : pas de site officiel ni d'activité confirmée au registre, écartée.
+
+**Ce qui a changé pour la piste « marché ».** Le déblocage demandé lors de la passe de 4 décembre (horaires confirmés par la Ville) est **atteint** : la Ville publie les horaires du marché des producteurs. Restent à réunir cinq commerces vérifiables, ce qui n'est pas le cas ; le marché seul ne fait pas une zone (règle 52).
+
+**Pistes non publiées** (anonymes, Alpes-Maritimes) :
+- Alpes-Maritimes (06), Cagnes-sur-Mer : marché des producteurs, tous les jours mardi-dimanche 8 h-12 h 30 (source Ville, confirmée par l'office de tourisme) ; **horaires levés**. Reste à publier avec la zone, une fois les autres points vérifiés.
+- Alpes-Maritimes (06), Cagnes-sur-Mer : Halle marchande, mardi-dimanche 7 h-13 h (source Ville). Même statut.
+- Alpes-Maritimes (06), Cagnes-sur-Mer : magasin bio de l'avenue Auguste-Renoir ; **déblocage** : adresse confirmée par le site de l'enseigne, horaires publiés par le magasin.
+- Alpes-Maritimes (06), Cagnes-sur-Mer : magasin bio de l'avenue de Nice ; **déblocage** : entité active au registre sous son enseigne, à cette adresse (règle 6).
+- Alpes-Maritimes (06), Cagnes-sur-Mer : deux épiceries labellisées (avenues des Oliviers et de Verdun) ; **déblocage** : site propre, registre actif, horaires publiés.
+- Alpes-Maritimes (06), Cagnes-sur-Mer : une enseigne bio à nom patronymique, sans activité confirmée. **Écartée pour doute sur une personne** : rien n'est repris, ni son nom, ni son adresse ; cette piste ne se rouvre pas.
+
+**Fiches écartées pour doute sur une personne.** Une à Cagnes-sur-Mer (enseigne à nom patronymique, voir ci-dessus), plus une quinzaine d'opérateurs du registre Agence Bio désignés par un nom de personne, sans reprise.
+
+**Contradictions consignées (règle 5).** Jours et plage du marché des producteurs : Ville et office de tourisme (mardi-dimanche, 8 h-12 h 30) contre CRT PACA (mardi-vendredi). Source municipale retenue, non datée, à confirmer. Adresse du Biocoop de Cagnes : 9-11 contre 7-9 avenue Auguste-Renoir ; horaires non tranchés, rien publié.
+
+**Pourquoi rien n'est publié.** Cagnes-sur-Mer n'atteint pas cinq commerces vérifiables : un marché (horaires levés mais seul), un magasin dont l'adresse et les horaires se contredisent, et des épiceries non confirmées. Aucune fiche, aucune photo, aucune géocodage BAN. Total inchangé : 1 310 fiches.
+
+**Point d'arrêt.** Passe suivante : ne pas viser PACA à la passe immédiatement après (règle 41.c). Reprise de Cagnes-sur-Mer à la passe d'après, en cherchant les horaires du Biocoop sur le site de l'enseigne et l'entrée active de l'épicerie de l'avenue des Oliviers au registre ; si Cagnes ne rend pas cinq points, descendre à Le Cannet (41 938 habitants, 0 fiche), puis Saint-Laurent-du-Var (règle 247).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
