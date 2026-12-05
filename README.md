@@ -13663,6 +13663,22 @@ Lignes anonymes, écrites à la passe du 8 octobre 2026 (cent quatre-vingt-quatr
   454) ; sa page sur le marché de Vannes a été ouverte avant ses mentions, rien de ce qu'elle porte ne nourrit une
   fiche (règle 252). **Arradon** : le site de la commune n'ouvre aucune connexion.
 
+### Passe autonome du 5 décembre 2026 (Savoie (73) reprise, La Motte-Servolex sondée) : aucune publication
+
+**Mode.** Backlog vide (0 demande « nouvelle », 1 « en_cours » hérité). Mode 2.
+
+**Classement, règle 41.** Outre-mer écarté (le validateur ne rend que la métropole). Occitanie exclue (passe précédente du même jour, règle 41.c). Retenu : Savoie (73), déficit 3,5 sur les 1 310 fiches comptées sur le code postal.
+
+**Commune, règle 41.d.** Chambéry (59 964 habitants) porte déjà quatre fiches, et Aix-les-Bains et Albertville ont été sondées à plusieurs passes sans publication. Descente à La Motte-Servolex (12 067 habitants), sans fiche.
+- Registre Agence Bio, Savoie (843 opérateurs relus) : deux opérateurs de vente aux particuliers ou de distribution à La Motte-Servolex. L'un porte le nom d'une personne physique : écarté, non repris. L'autre porte un prénom comme enseigne : doute sur une personne, non repris.
+- Aucun opérateur du registre à La Ravoire.
+
+**Pourquoi rien n'est publié.** La Motte-Servolex ne rend aucun commerce vérifiable sur deux sources indépendantes dans la commune même : les deux entrées du registre sont écartées pour doute sur une personne (règle de la section « Personnes, noms et données personnelles »), et aucune autre source n'a été relevée.
+
+**Constat de structure.** La formule de la règle 41 a désigné la Savoie à plusieurs passes d'octobre et de novembre, et l'on retombe chaque fois sur les mêmes communes sans fiche, qui ne rendent rien. Le secteur reste éligible ; la commune suivante par population sans fiche (La Ravoire) n'a aucune entrée au registre. Ce constat est consigné ici sans changer la formule : il relève du responsable du site.
+
+**Fiches écartées pour doute sur une personne** : deux (La Motte-Servolex, registre), non reprises.
+
 ### Passe autonome du 5 décembre 2026 (Nord visé, Wattrelos, Marcq-en-Barœul et Cambrai sondées) : aucune publication
 
 **Mode.** Backlog vide : mode 2. Aucune demande, aucun email.
