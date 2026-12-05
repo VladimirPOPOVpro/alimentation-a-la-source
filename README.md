@@ -62784,3 +62784,23 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : hors Provence-Alpes-Côte d'Azur (règle 41.c). Si le 04 revient, reprendre Manosque par la page marchés de la Ville, par l'office de tourisme et par une photo thématique pour La Terre Ferme ; sinon descendre à Digne-les-Bains (règle 248). Le blocage du 974 ne se lève que par une modification de `lib/validateMerchants.ts`, hors périmètre de l'agent : à confier au responsable du site.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 5 décembre 2026, passe planifiée (mode 2, Nord (59) : aucun sondage nouveau, rien publié)
+
+**Backlog.** Aucune demande « nouvelle » ; la demande en `en_cours` (producteur, Var) reste en attente, doute sur une personne, rien publié, aucune réponse envoyée.
+
+**Secteur, règles 41, 41.c et 247.** Dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal). Hors outre-mer (bloqué par le garde-fou de `lib/validateMerchants.ts`), le Nord (59, déficit 4,69) reste en tête. La réserve 41.c ne l'écarte pas : la passe précédente visait le 04, en Provence-Alpes-Côte d'Azur. Mais la descente du Nord est déjà éprouvée aujourd'hui (trois passes du 5 décembre, dont Cambrai et Wattrelos) et en novembre (Lambersart, Marcq-en-Barœul, Armentières, Maubeuge, Haubourdin) : la règle 247 borne cette descente.
+
+**Ce qui a été fait.** Aucun sondage nouveau dans cette passe : aucune commune relue, aucune source interrogée. Aucune fiche, aucune photo, aucun géocodage BAN.
+
+**Pistes non publiées.** Aucune nouvelle.
+
+**Fiches écartées pour doute sur une personne.** Aucune dans cette passe.
+
+**Contradictions consignées (règle 5).** Aucune.
+
+**Pourquoi rien n'est publié.** Aucune commune nouvelle n'a été éprouvée, donc aucune zone de cinq fiches n'est constituée. Une passe ne publie pas une zone partielle (règle 52).
+
+**Point d'arrêt.** Passe suivante : le Nord ne reprend qu'à la commune suivante de sa descente, sans refaire le criblage (règle 247). Si la descente est épuisée, descendre au département suivant du classement hors Hauts-de-France et hors Occitanie (règle 41.c, règle 248). Le blocage du 974 ne se lève que par une modification de `lib/validateMerchants.ts`, hors périmètre de l'agent : à confier au responsable du site.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
