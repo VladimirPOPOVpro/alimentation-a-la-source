@@ -62668,3 +62668,26 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : reprendre Cambrai en cherchant la page marchés du site de la Ville (villedecambrai.com) et les horaires du magasin bio de la place Aristide-Briand sur le site de l'enseigne ; si Cambrai ne rend toujours pas cinq points, descendre à Maubeuge (28 767 habitants, deux indépendants au registre), selon la règle 247. Le Nord reste ouvert, la passe d'après ne vise pas les Hauts-de-France si celle-ci les vise (règle 41.c).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 5 décembre 2026, passe planifiée (mode 2, Haute-Garonne (31) : Ramonville-Saint-Agne reprise une seconde fois, rien publié)
+
+**Backlog.** Aucune demande « nouvelle » ; la demande n° 13 (producteur, Var) reste `en_cours`, doute sur une personne, rien publié, aucune réponse envoyée.
+
+**Secteur, règles 41, 41.c et 247.** Dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal). Le classement brut met en tête La Réunion (974, déficit 16,9), puis les autres départements d'outre-mer ; la validation de `lib/validateMerchants.ts` refuse les coordonnées hors métropole, et le déficit du 974 reste bloqué par ce garde-fou (voir la section « Pistes non publiées à Saint-Denis de La Réunion »). Le Nord (59) est écarté par la réserve 41.c : la passe précédente visait les Hauts-de-France. Le premier département métropolitain admissible est donc la Haute-Garonne (31, déficit 4,0), et la commune du point d'arrêt, Ramonville-Saint-Agne (31520, sans fiche), est reprise comme prévu.
+
+**Ce qui a été vérifié.**
+- Site officiel de la Ville, page « Marchés » (mise à jour au 23 novembre 2026) : marché de plein vent, avenue d'Occitanie, mercredi et samedi de 8 h à 13 h, environ soixante-dix commerçants, producteurs et artisans, biologique ou conventionnel ; le stationnement y est interdit de 6 h à 14 h 30. Carré des producteurs, Port Sud, mail Georges Brassens, jeudi de 16 h à 20 h.
+- BAN : avenue d'Occitanie, `1.47885, 43.544486`, score 0,96, type voie (le point précis du marché n'est pas donné) ; « Port Sud » et « mail Georges Brassens » ne se géocodent pas (la requête ramène une autre commune, à Saint-Denis, à 700 km de là : rejetée). Le repère de la commune, `1.474783, 43.544393`, sert de dernier recours au titre de la règle 10 pour le Carré.
+- Épicerie vrac et bio : toujours aucune source de 2026 exploitable ; non publiée.
+- Biocoop : aucun magasin à Ramonville-Saint-Agne dans les sources consultées ; rien.
+
+**Pistes non publiées** (anonymes, Haute-Garonne) :
+- Haute-Garonne (31), Ramonville-Saint-Agne : marché de plein vent (mercredi et samedi, 8 h à 13 h) ; **horaires levés** par la Ville, jour et lieu confirmés ; **reste** : point précis, la BAN ne donne que le centre de la voie (règle 10).
+- Haute-Garonne (31), Ramonville-Saint-Agne : Carré des producteurs (jeudi 16 h à 20 h) ; **horaires levés**, lieu confirmé par la Ville ; **reste** : adresse non géocodable (règle 10, repère communal seulement).
+- Haute-Garonne (31), Ramonville-Saint-Agne : épicerie vrac et produits écologiques ; **déblocage** : horaires publiés par le commerce, activité confirmée au registre.
+
+**Pourquoi rien n'est publié.** Ramonville-Saint-Agne n'atteint toujours pas cinq commerces vérifiables : deux marchés municipaux, dont l'un sans point géocodé précis, et une épicerie sans source 2026. Une passe ne publie pas un groupe de deux fiches sous son quota de cinq (règle 11 et points précédents). Aucune fiche, aucune photo. Total inchangé : 1 310 fiches.
+
+**Point d'arrêt.** Passe suivante : Ramonville reprise seulement si l'épicerie publie ses horaires ou si un point précis est donné pour le marché ; sinon, Fonsorbes (31470, 12 954 habitants, sans fiche), selon la règle 247. Le 31 n'est pas visé deux passes de suite (règle 41.c). Le blocage du 974 ne se lève que par une modification de `lib/validateMerchants.ts`, hors périmètre de l'agent : à confier au responsable du site.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
