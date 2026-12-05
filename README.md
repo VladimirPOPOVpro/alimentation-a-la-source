@@ -62639,3 +62639,32 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas viser le 31 à la passe immédiatement après (règle 41.c). Reprendre Ramonville à la passe d'après, si la Ville donne le point précis du marché ou si l'épicerie publie ses horaires ; sinon descendre à Fonsorbes (31470, 12 954 habitants, sans fiche), selon la règle 247.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 5 décembre 2026, passe planifiée (mode 2, Nord (59) : Cambrai sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle » ; la demande n° 13 (producteur, Var) reste `en_cours`, doute sur une personne, rien publié, aucune réponse envoyée.
+
+**Secteur, règles 41, 41.c et 247.** La passe précédente visait la Haute-Garonne (Occitanie) : la réserve 41.c laisse les Hauts-de-France ouverts. Le Nord reprend donc la descente là où la passe de 19 h l'avait laissée, à Cambrai (31 134 habitants, sans fiche).
+
+**Ce qui a été fait.**
+- Registre Agence Bio du 59, relu sur les vingt pages : 33 opérateurs référencés à Cambrai et ses environs. Écartés : grande distribution et enseignes, entités sans vente au public, et entreprises individuelles désignées par un nom de personne (aucune reprise, aucun nom noté).
+- Sources de commerce relues : un magasin bio indépendant et un magasin de la même enseigne coopérative ont des horaires contradictoires selon les annuaires (9 h 30-12 h 30 et 14 h 30-19 h contre 9 h-20 h tous les jours) ; un autre magasin bio indépendant n'a qu'une adresse, sans horaire ; un magasin de produits du monde et une épicerie de quartier n'ont aucune source 2026 exploitable.
+- Marché de Cambrai : aucune source municipale ne donne jour ni lieu ; le seul indice est une fiche participative qui ne nomme pas le jour. Rien ne se publie sur cette base.
+- Mairie : horaires d'accueil lus dans des annuaires, sans lien avec le sujet ; rien de plus.
+
+**Pistes non publiées** (anonymes, Nord) :
+- Nord (59), Cambrai : magasin bio indépendant, rue de Bohain ; **déblocage** : horaires publiés par le commerce, activité confirmée au registre.
+- Nord (59), Cambrai : magasin de l'enseigne coopérative, centre commercial de la rue Gauthier ; **déblocage** : horaires officiels tranchés (contradiction ci-dessous).
+- Nord (59), Cambrai : magasin bio de la place Aristide-Briand (horaires annuaire, lundi-samedi 9 h 30-19 h) ; **déblocage** : fiche du commerce et confirmation d'activité au registre.
+- Nord (59), Cambrai : marché hebdomadaire ; **déblocage** : jour et lieu confirmés par la Ville.
+- Nord (59), Cambrai : une entreprise individuelle désignée par un nom de personne au registre Agence Bio. **Écartée pour doute sur une personne** : rien n'est repris, cette piste ne se rouvre pas.
+
+**Fiches écartées pour doute sur une personne.** Une à Cambrai, plus plusieurs entreprises individuelles du registre Agence Bio du 59, sans reprise.
+
+**Contradictions consignées (règle 5).** Horaires du magasin de l'enseigne coopérative à Cambrai : une source donne lundi-mercredi 9 h 30-12 h 30 puis 14 h 30-19 h, une autre 9 h-20 h tous les jours ; non tranchées, rien publié.
+
+**Pourquoi rien n'est publié.** Cambrai n'atteint pas cinq commerces vérifiables à la date du jour : deux magasins dont les horaires se contredisent, un magasin sans horaire, et aucune source municipale pour le marché. Aucune fiche, aucune photo, aucun géocodage BAN. Total inchangé : 1 310 fiches.
+
+**Point d'arrêt.** Passe suivante : reprendre Cambrai en cherchant la page marchés du site de la Ville (villedecambrai.com) et les horaires du magasin bio de la place Aristide-Briand sur le site de l'enseigne ; si Cambrai ne rend toujours pas cinq points, descendre à Maubeuge (28 767 habitants, deux indépendants au registre), selon la règle 247. Le Nord reste ouvert, la passe d'après ne vise pas les Hauts-de-France si celle-ci les vise (règle 41.c).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
