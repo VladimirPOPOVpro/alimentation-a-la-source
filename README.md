@@ -13663,6 +13663,26 @@ Lignes anonymes, écrites à la passe du 8 octobre 2026 (cent quatre-vingt-quatr
   454) ; sa page sur le marché de Vannes a été ouverte avant ses mentions, rien de ce qu'elle porte ne nourrit une
   fiche (règle 252). **Arradon** : le site de la commune n'ouvre aucune connexion.
 
+### Passe autonome du 5 décembre 2026 (Haute-Garonne (31) visée, Muret et Saint-Gaudens sondées) : aucune publication
+
+**Mode.** Backlog : 0 demande « nouvelle », 1 « en_cours » (#13, inchangée, doute sur une personne). Mode 2.
+
+**Classement, règle 41.** Outre-mer écarté. Nord (59) exclu, passe précédente (règle 41.c). Retenu : Haute-Garonne (31), déficit 3,96 sur les 1 310 fiches comptées sur le code postal.
+
+**Commune, règle 41.d.** Muret (26 079 habitants) n'a aucune fiche, mais le registre Agence Bio ne rend aucun opérateur de vente aux particuliers à Muret (deux entrées, non commerciales ou de gros). Descente à Saint-Gaudens (12 139 habitants), sans fiche.
+- Recherche web : un marché du jeudi matin, des fermes bio y tiennent un stand ; une ferme-magasin à Saint-Gaudens figure dans un guide touristique. Aucune de ces fiches n'a été ouverte ni recoupée avec le registre des entreprises, et aucun horaire ni téléphone n'a été vérifié.
+- Plusieurs exploitants relevés portent leur patronyme comme nom d'exploitation : écartés pour doute sur une personne (règle de la section « Personnes, noms et données personnelles »).
+
+**Pourquoi rien n'est publié.** Saint-Gaudens ne rend pas cinq commerces vérifiables sur deux sources indépendantes dans la commune même, faute de temps de recoupement cette passe.
+
+**Pistes non publiées** (anonymes) : Saint-Gaudens, ferme-magasin, nom d'exploitant patronymique, écartée pour doute sur une personne ; Saint-Gaudens, ferme de vente à la ferme (« La Ferme de Gaudens »), enseigne à vérifier au registre et sur le site du commerce, horaires non relevés, à reprendre ; Saint-Gaudens, producteur de fromages de chèvre, nom patronymique, écarté.
+
+**Point d'arrêt.** Passe suivante : ne pas viser l'Occitanie (règle 41.c). Muret est sans opérateur de vente au registre : à ne reprendre que sur une source nouvelle. Saint-Gaudens reste à reprendre avec « La Ferme de Gaudens » en priorité, sur registre et site du commerce.
+
+**Fiches écartées pour doute sur une personne** : deux (Saint-Gaudens, patronymes d'exploitants), non reprises.
+
+Total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
 ### Passe autonome du 5 décembre 2026 (Savoie (73) reprise, La Motte-Servolex sondée) : aucune publication
 
 **Mode.** Backlog vide (0 demande « nouvelle », 1 « en_cours » hérité). Mode 2.
