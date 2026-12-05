@@ -62912,3 +62912,21 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Fiches écartées pour doute sur une personne :** aucune cette passe.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 5 décembre 2026, passe de nuit (mode 2, Haute-Garonne (31) : rien publié, aucune commune sondée)
+
+**Backlog.** Aucune demande « nouvelle » ; aucune demande traitée.
+
+**Secteur, règles 41 et 41.c.** Dénominateur métropole (34 969 communes, 66,2 millions d habitants), 1 310 fiches comptées sur le code postal. Classement : Nord (59, ≈ 6,8, épuisé), Haute-Garonne (31, ≈ 5,1), Seine-Saint-Denis (93, ≈ 4,7, retenue la passe précédente). La garde des deux passes écarte donc le 93 ; le 31 est le premier département admissible.
+
+**Commune.** Dans le 31, les communes de plus de 10 000 habitants sans fiche sont toutes déjà sondées dans les notes précédentes (Muret, Plaisance-du-Touch, Balma, Castanet-Tolosan, Ramonville-Saint-Agne, Saint-Orens-de-Gameville, Fonsorbes, Saint-Gaudens). Le registre Agence Bio, première page du 31 (100 opérateurs), ne donne aucun producteur ou AMAP identifiable hors de ces communes sans revérification.
+
+**Pourquoi rien n est publié.** Aucune fiche n a été vérifiée avec une source indépendante cette passe. Une fiche sans source ne se publie pas.
+
+**Constat, à consigner sans trancher.** Le même département revient d une passe à l autre sans sortie prévue par la règle 41 (voir le constat de la passe de fin de nuit du 5 décembre). Les communes restantes du 31 (Castelginest, Saint-Jean, Villeneuve-Tolosane, Seysses, Auterive, Léguevin, Saint-Lys…) n ont pas été sondées cette passe.
+
+**Pistes non publiées :** aucune nouvelle.
+
+**Fiches écartées pour doute sur une personne :** aucune.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
