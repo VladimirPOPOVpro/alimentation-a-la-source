@@ -62824,3 +62824,31 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : le Nord ne reprend qu'à la commune suivante de sa descente, sans refaire le criblage (règle 247). Si la descente est épuisée, descendre au département suivant du classement hors Hauts-de-France et hors Occitanie (règle 41.c, règle 248). Le blocage du 974 ne se lève que par une modification de `lib/validateMerchants.ts`, hors périmètre de l'agent : à confier au responsable du site.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 5 décembre 2026, passe de fin de journée (mode 2, Loire (42) : Firminy sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». La demande n° 13 (producteur, Var) reste `en_cours`, doute sur une personne, rien publié, aucune réponse envoyée.
+
+**Secteur, règles 41, 41.c, 177 et 247.** Métropole seule, dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal). Réserve 41.c : la passe précédente visait la Haute-Garonne (Occitanie), région exclue. Le Nord (59) et l'Oise (60) restent en tête hors Occitanie, mais le Nord est déjà descendu sur de nombreuses communes sans zone (règle 247). Retenu : **Loire (42)**, point d'arrêt de la passe de nuit du 4 décembre. Commune selon la règle 41.d : **Firminy (42700)**, la plus peuplée sans aucune fiche, Roanne et Saint-Chamond étant déjà traitées.
+
+**Ce qui a été vérifié.**
+- Registre Agence Bio, département 42 (1 414 opérateurs, pagination complète) : la commune compte une quinzaine d'opérateurs, pour l'essentiel des grossistes, des laboratoires, des enseignes de grande distribution et des entreprises sans vente au public. Deux exploitants en entreprise individuelle déclarent une vente aux particuliers avec le nom patronymique dans la raison sociale : **écartés pour doute sur une personne, ne se rouvrent pas**.
+- Marché de Firminy : sources contradictoires sur la période (2 octobre au 31 décembre 2026 selon une annonce, 17 octobre au 31 décembre selon une autre), et aucun jour ni horaire confirmé par la Ville. Non publié.
+- Magasin bio (enseigne présente à Firminy) : horaires différents selon les fiches (ouverture le mardi, le samedi jusqu'à 18 h, fermeture le lundi ou le dimanche selon la source). Non tranché, rien publié.
+- Boulangerie coopérative bio : horaires publiés par des annuaires tiers, non recoupés par le commerce. Non publiée.
+- Magasin de producteurs : aucun trouvé à Firminy même ; ceux du réseau voisin (Saint-Priest-en-Jarez, Unieux, Veauche, Planfoy) relèvent d'autres communes et n'entrent pas dans cette zone.
+
+**Pistes non publiées** (anonymes, Loire) :
+- 42, Firminy : marché de la place du Marché ou place du Breuil ; **déblocage** : jours et horaires 2026 confirmés par la Ville ou l'office de tourisme.
+- 42, Firminy : magasin bio du centre-ville ; **déblocage** : horaires publiés par l'enseigne elle-même.
+- 42, Firminy : boulangerie coopérative bio ; **déblocage** : horaires publiés par le commerce, et une photo.
+
+**Fiches écartées pour doute sur une personne.** Deux (Firminy, registre Agence Bio), sans nom.
+
+**Contradictions consignées (règle 5).** Dates et horaires du marché et du magasin bio, décrits ci-dessus. Non tranchées faute de source officielle.
+
+**Pourquoi rien n'est publié.** Firminy n'atteint pas cinq fiches vérifiées : aucun producteur vendant directement n'est confirmé, et les horaires ne sont attestés que par des annuaires contradictoires. Une fiche isolée ne se publie pas (règle 52). Aucune photo, aucun géocodage BAN lancé.
+
+**Point d'arrêt.** Passe suivante : recalculer le classement (règle 41). Loire reste ouverte à Firminy seulement si la Ville ou l'office de tourisme publient un calendrier 2026 ; sinon descente à la commune suivante de la Loire (règle 247). Le blocage du 974 ne se lève que par une modification de `lib/validateMerchants.ts`, hors périmètre de l'agent : à confier au responsable du site.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
