@@ -62880,3 +62880,17 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : recalculer le classement (règle 41). Haute-Garonne reste ouverte à Plaisance-du-Touch seulement si la Ville ou l'office de tourisme publient le calendrier du marché ; sinon descente à Balma (règle 247). Le blocage des départements d'outre-mer ne se lève que par une modification de `lib/validateMerchants.ts`, hors périmètre de l'agent : à confier au responsable du site.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 5 décembre 2026, passe de fin de nuit (mode 2 : rien publié, constat de blocage)
+
+**Backlog.** Aucune demande « nouvelle ». La demande n° 13 (producteur, Var) reste `en_cours`, sans réponse envoyée.
+
+**Secteur, règles 41 et 41.c.** Métropole seule, dénominateur national (34 969 communes, 66,8 millions d'habitants), 1 310 fiches comptées sur le code postal. Classement recalculé : Nord (59, déficit ≈ 6,3), puis Haute-Garonne (31, ≈ 4,9, 24 fiches), Seine-Saint-Denis (93, ≈ 4,4), Oise (60), Loire (42), Hérault (34), Yvelines (78), Val-de-Marne (94), Ille-et-Vilaine (35), Calvados (14). Les neuf premiers sont déjà clos ou épuisés dans les notes précédentes ; la passe précédente visait la Haute-Garonne (réserve 41.c).
+
+**Constat.** Le classement ne sort pas de la même liste de départements depuis plusieurs jours : chaque passe retient un département déjà sondé, en descend les communes sans rien publier, et écrit une nouvelle note. Plus de cinquante passes depuis le 1er décembre n'ont publié aucune fiche. Ce n'est pas un problème de passe : c'est la règle 41 qui ne dispose d'aucun critère de sortie quand un département ne rend plus rien de vérifiable. Question à trancher par le responsable du site (hors périmètre de l'agent) : faut-il un critère d'abandon par département (par exemple après N passes sans fiche publiée), ou un changement de source (registre Agence Bio seul, sans annuaires) ?
+
+**Correction de méthode.** Le calcul de la passe précédente excluait les départements d'outre-mer 971 à 976 mais pas les codes 987 et 988 (Polynésie, Nouvelle-Calédonie) ; corrigé dans ce constat, sans effet sur la commune retenue.
+
+**Ce qui n'a pas été fait.** Aucune commune n'a été sondée dans cette passe, faute de piste nouvelle hors des départements épuisés. Aucune fiche, aucune photo, aucun géocodage.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
