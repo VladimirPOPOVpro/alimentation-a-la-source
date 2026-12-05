@@ -62565,3 +62565,31 @@ Une fiche isolée ne rend pas la zone utilisable (règle 52). Rien n'est ajouté
 **Point d'arrêt.** Passe suivante : ne pas viser PACA à la passe immédiatement après (règle 41.c). Reprise de Cagnes-sur-Mer à la passe d'après, en cherchant les horaires du Biocoop sur le site de l'enseigne et l'entrée active de l'épicerie de l'avenue des Oliviers au registre ; si Cagnes ne rend pas cinq points, descendre à Le Cannet (41 938 habitants, 0 fiche), puis Saint-Laurent-du-Var (règle 247).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 5 décembre 2026 (planifiée, mode 2, Haute-Garonne (31) : Ramonville-Saint-Agne sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». La demande n° 13 (producteur, Var) reste `en_cours`, inchangée : l'enseigne est composée d'un prénom, doute sur une personne ; rien n'est publié, aucune réponse n'est envoyée.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule, dénominateur national (34 969 communes), 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Tête du classement : Nord (59, déficit ≈ 6,8), clos par la règle 247. Le 06 est exclu par la réserve 41.c (passe précédente). Le 31 (Haute-Garonne) est donc retenu. Commune : **Ramonville-Saint-Agne (31520)**, sans fiche, éprouvée à la passe du 4 décembre et reprise ici avec une source nouvelle.
+
+**Source officielle nouvelle (Ville de Ramonville, page « Marchés »).** Deux marchés sont décrits par la commune elle-même, avec leurs horaires :
+- marché de plein vent, avenue d'Occitanie : mercredi et samedi, 8 h à 13 h ; environ soixante-dix commerçants, producteurs et artisans, en bio ou en conventionnel ;
+- Carré des producteurs, Port Sud, mail de la commune : jeudi, 16 h à 20 h ; produits locaux et circuits courts.
+
+Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par les pistes du 31.
+
+**Non retenu.** Un marché de producteurs signalé par un annuaire tiers, « mercredi 16 h à 20 h », place de l'Église, avec commande en ligne : ce créneau n'apparaît pas sur la page de la Ville, qui ne donne aucun mercredi de fin de journée. Contradiction consignée (règle 5), rien publié. Le Biocoop de la commune n'est nommé que par un annuaire tiers : la recherche au registre ne rend aucun résultat, et le site de l'enseigne n'a pas été relu. Rien publié.
+
+**Géocodage (BAN).** L'avenue d'Occitanie répond au centre de la voie (score 0,96) ; il faudrait le point précis du marché. Le mail du Carré ne figure pas dans la BAN : la requête tombe sur un autre mail (score 0,48). Pas de coordonnées à l'estime.
+
+**Pourquoi rien.** Deux marchés vérifiés par la Ville, mais cinq points sont exigés et aucun troisième commerce n'est sourcé ; le Carré n'est pas géocodable de façon fiable. Total inchangé : 1 310 fiches.
+
+**Pistes non publiées** (anonymes) :
+- Haute-Garonne (31), Ramonville-Saint-Agne : marché de l'avenue d'Occitanie (mercredi et samedi, 8 h à 13 h, source Ville) ; **horaires levés** ; reste le point précis (BAN) et les autres points.
+- Haute-Garonne (31), Ramonville-Saint-Agne : Carré des producteurs (jeudi, 16 h à 20 h, source Ville) ; **déblocage** : adresse géocodable.
+- Haute-Garonne (31), Ramonville-Saint-Agne : marché de producteurs « mercredi 16 h à 20 h » signalé par un annuaire ; **écarté (contradiction)** : absent de la page de la Ville.
+- Var (83), Villecroze : producteur, demande n° 13 en attente ; enseigne composée d'un prénom, **doute sur une personne** : rien publié, cette piste reste en attente.
+
+**Point d'arrêt.** Passe suivante : ne pas viser le 31 à la passe immédiatement après (règle 41.c). Reprendre Ramonville à la passe d'après avec les deux marchés, et chercher trois commerces sourcés (site de l'enseigne Biocoop, épiceries vrac). Si la commune ne rend pas cinq points, descendre à Fonsorbes (31470, 12 954 habitants, sans fiche), selon la règle 247.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
