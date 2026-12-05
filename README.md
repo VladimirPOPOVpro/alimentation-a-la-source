@@ -62950,3 +62950,17 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Fiches écartées pour doute sur une personne :** aucune.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 6 décembre 2026 (mode 2 : rien publié, Oise (60) sondée)
+
+**Backlog.** Aucune demande « nouvelle ». La demande n° 13 (producteur, Var) reste `en_cours` : doute sur une personne, rien publié, aucune réponse envoyée.
+
+**Secteur, règles 41 et 41.c.** Dénominateur métropole (34 746 communes avec population, 1 310 fiches comptées sur le code postal). Classement : Nord (59, ≈ 6,8, épuisé selon les notes précédentes), Haute-Garonne (31, ≈ 5,1, retenue la passe précédente : garde 41.c), Seine-Saint-Denis (93, ≈ 4,7), Oise (60, ≈ 4,4). Retenu : **Oise (60)**, premier département admissible.
+
+**Ce qui a été vérifié.** Registre Agence Bio, département 60, première page (100 opérateurs) : Beauvais, Senlis, Compiègne, Noyon, Creil et plusieurs communes rurales apparaissent. Beauvais est déjà sondée dans la note « Pistes non publiées à Beauvais » ; aucune nouvelle source indépendante vérifiée cette passe, et aucun site ou horaire confirmé. Plusieurs entrées portent un nom patronymique d'exploitant : écartées pour doute sur une personne, sans nom.
+
+**Pourquoi rien n'est publié.** Aucun commerce de l'Oise n'a été confirmé avec adresse, horaires et source indépendante actuelle ; une fiche isolée ne se publie pas.
+
+**Constat, à consigner sans trancher.** Cinquante-et-une passes sans fiche publiée depuis le 1er décembre. La règle 41 n'a toujours pas de critère de sortie par département ; question pour le responsable du site, hors périmètre de l'agent.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
