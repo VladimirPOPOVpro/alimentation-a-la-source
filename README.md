@@ -62480,3 +62480,32 @@ Une fiche isolée ne rend pas la zone utilisable (règle 52). Rien n'est ajouté
 **Point d'arrêt.** Passe suivante : ne pas viser la Haute-Garonne (réserve 41.c, cette passe la visait). Reprendre le 31 à la passe d'après, par la rubrique marchés de la mairie de Balma et l'annuaire Agence Bio ; si Balma ne rend toujours pas cinq points, passer à la commune suivante du 31 par population (Tournefeuille, puis Colomiers). Pour la Gironde, la descente reste en attente (règle 41.c).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés.
+
+## Passe autonome du 5 décembre 2026, passe planifiée (mode 2, Haute-Garonne (31) : Ramonville-Saint-Agne et Saint-Orens-de-Gameville sondées, rien publié)
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule, dénominateur national (34 969 communes), 1 310 fiches comptées sur le code postal. La passe précédente, plus tôt dans la journée, visait le Nord (59) : la réserve 41.c exclut donc les Hauts-de-France. Le premier département au déficit hors Nord est la **Haute-Garonne (31)**. Ce département a été éprouvé les 3 et 4 décembre : la règle 247 reprend la descente à la commune suivante sans refaire le criblage. Communes déjà éprouvées dans le 31 : Muret, Plaisance-du-Touch, Balma, Castanet-Tolosan. Communes du 31 les plus peuplées **sans fiche** : Ramonville-Saint-Agne (15 158 habitants) puis Saint-Orens-de-Gameville (14 646). Cugnaux, Colomiers, Tournefeuille et Blagnac ont déjà des fiches : hors règle.
+
+**Ce qui a été fait.**
+- Registre Agence Bio du 31, lu en entier (2 860 opérateurs). Ramonville : une entité de vente aux particuliers avec un registre des entreprises actif ; plusieurs opérateurs désignés par un nom de personne, écartés pour doute sur une personne, non rouverts ; le reste ne vend pas au public. Saint-Orens : deux opérateurs déclarent la vente aux particuliers, non repris faute de source hors registre.
+- Ramonville : une épicerie vrac et produits écologiques, active au registre des entreprises (extrait de janvier 2026). Ses horaires ne se lisent que sur un annuaire daté de 2015 ; aucune source de 2026 ne les confirme. Produits seulement relevés sur un annuaire, non vérifiés auprès du commerce.
+- Ramonville : marché biologique annoncé par un annuaire de marchés participatif (mercredi et samedi, 8 h à 13 h), mais un autre listing donne un marché du mercredi de 16 h à 20 h, à une adresse peu claire. Contradiction non tranchée. Le site de la mairie répond par un refus d'accès (403) et aucune page municipale ne donne le marché.
+- Saint-Orens : un marché de plein vent place de la Fraternité, dont les jours ne sont pas confirmés ; l'annonce trouvée est une animation de la Semaine du goût (samedi 17 octobre 2026, 8 h à 12 h 30), pas un marché régulier. Aucune épicerie ou ferme de la commune n'apparaît dans les répertoires consultés.
+- Ouverture de site, géocodage BAN, photos : aucun, faute de fiche qui tienne.
+
+**Pistes non publiées** (anonymes) :
+- Haute-Garonne (31), Ramonville-Saint-Agne : épicerie vrac et produits écologiques, registre actif ; **déblocage** : horaires publiés par le magasin ou sa page officielle, produits relevés chez le commerce.
+- Haute-Garonne (31), Ramonville-Saint-Agne : marché biologique du mercredi et du samedi (annuaire participatif) ; **déblocage** : jours, horaires et emplacement confirmés par la mairie ; le second listing (mercredi 16 h à 20 h) doit être tranché en même temps.
+- Haute-Garonne (31), Ramonville-Saint-Agne : magasin de vente directe ou de bio signalé sur les annuaires, sans correspondance au registre ; règle 6, non publié.
+- Haute-Garonne (31), Saint-Orens-de-Gameville : marché de plein vent place de la Fraternité, jours non confirmés ; **déblocage** : jours confirmés par la ville.
+- Haute-Garonne (31), Saint-Orens-de-Gameville : deux opérateurs du registre Agence Bio déclarant la vente aux particuliers, non identifiés hors registre ; **déblocage** : une source hors registre qui les nomme comme commerces, et qui ne désigne aucune personne physique.
+- Haute-Garonne (31) : une piste écartée pour doute sur une personne, à Ramonville-Saint-Agne (registre Agence Bio). Ne se rouvre pas.
+
+**Fiches écartées pour doute sur une personne.** Une, à Ramonville-Saint-Agne (registre Agence Bio, entreprise individuelle désignée par un nom de personne) ; plusieurs autres opérateurs du même registre sont dans le même cas, sans reprise.
+
+**Contradictions consignées (règle 5).** Marché biologique de Ramonville-Saint-Agne : mercredi et samedi, 8 h à 13 h selon un annuaire, mercredi 16 h à 20 h selon un autre listing ; aucune source officielle ne tranche.
+
+**Pourquoi rien n'est publié.** Ni Ramonville-Saint-Agne ni Saint-Orens-de-Gameville n'atteignent cinq commerces vérifiables : une épicerie au registre actif avec des horaires non datés, un marché contradictoire, aucun commerce vérifié à Saint-Orens. Rien n'est ajouté à `data/marchands.json` ; aucune photo n'est déposée. Total inchangé : 1 310 fiches.
+
+**Point d'arrêt.** Passe suivante : **ne pas viser la Haute-Garonne** (règle 41.c, cette passe la visait). Reprendre le 31 à la passe d'après, par Ramonville-Saint-Agne si la mairie ou le magasin publie ses horaires, sinon par Fonsorbes (12 954 habitants, 0 fiche), commune suivante du 31 par population. Le compte de communes éprouvées dans le 31 est de six sur la borne de douze de la règle 247.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés.
