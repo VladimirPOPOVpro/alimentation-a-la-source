@@ -63303,3 +63303,23 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Constat, sans trancher.** Sept passes aujourd'hui, aucune publication : chaque commune sondée rend une ou deux fiches solides et ne rend pas cinq. Le critère de groupement (règles 96 et 127) est donc le goulot, pas la recherche.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 6 décembre 2026 (mode 2 : Nord (59) visé, Wattrelos sondée au registre bio : rien publié)
+
+**Backlog.** Vide : aucune demande à traiter, aucune fermeture, aucun email à envoyer.
+
+**Secteur.** Calcul de la règle 41 : Nord en tête des départements métropolitains (déficit ≈ 4,7). La passe précédente visait l'Occitanie, la règle 41.c écarte donc la Haute-Garonne ; le Nord est permis.
+
+**Commune.** Wattrelos (40 847 habitants), la plus peuplée du département sans aucune fiche publiée.
+
+**Pistes non publiées.**
+- Wattrelos, registre bio : trois opérateurs. Un supermarché (exclu, règle des généralistes) ; un établissement médico-social rattaché à Linselles, non à Wattrelos (exclu, ce n'est pas un commerce) ; un opérateur à nom de personne, écarté pour doute sur une personne. Aucune piste de vente directe exploitable.
+- Marcq-en-Barœul et Cambrai, registre bio : aucune source de vente directe vérifiable retenue cette passe ; les opérateurs biologiques relevés sont des distributeurs, des chaînes ou des structures collectives.
+
+**Points d'arrêt.** Le groupe de cinq ne se forme pas à Wattrelos ni dans ses voisines immédiates au seul registre bio. Il faudrait une source municipale (marché, liste de commerces) pour les communes du bassin lillois, ce que la passe n'a pas pu établir sans cibler une source de plus.
+
+**Fiches écartées pour doute sur une personne.** Une (Wattrelos, registre bio) ; le nom n'est pas consigné.
+
+**Constat.** Comme aux passes précédentes d'aujourd'hui : la recherche rend une ou deux pistes par commune, pas cinq. Le goulot reste le critère de groupement (règles 96 et 127).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
