@@ -63206,3 +63206,17 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Pistes non publiées.** Aucune nouvelle ligne : la piste Roanne reste celle de la passe du 8 octobre (contradictions de jours de marché, à reprendre sur la page officielle de la Ville ou de l'agglomération).
 
 **Points d'arrêt.** Loire, Roanne reprise à la source officielle de la Ville, en lisant le registre sur l'ensemble des pages et non sur la première.
+
+## Passe autonome du 6 décembre 2026, passe de midi (mode 2 : Nord (59) visé, Maubeuge sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle » ; aucune demande en cours modifiée.
+
+**Classement, règle 41.** Réunion (974) reste en tête du déficit, écartée par la règle 93 (outre-mer). Nord (59, déficit 4,7) est éligible : la passe précédente visait la Loire. Cambrai ayant été sondée le 5 décembre, la commune la plus peuplée du 59 sans fiche suivante est Maubeuge (28 767 habitants), selon la règle 247.
+
+**Ce qui a été lu.** Registre de l'Agence Bio pour le 59, lu sur les dix-huit pages (1 802 opérateurs). Onze opérateurs sont déclarés à Maubeuge ou à Hautmont ; quatre déclarent vendre aux particuliers. Aucun n'a été vérifié à une source indépendante. Les opérateurs dont le nom est celui d'une personne physique ne sont pas repris ici (règle personnes).
+
+**Pourquoi rien n'est publié.** Moins de cinq points de vente possibles à Maubeuge, et aucune fiche vérifiée : la zone ne se forme pas à cinq fiches (règles 96 et 127). Aucune photo déposée.
+
+**Pistes non publiées à Maubeuge.** Une ligne anonyme : exploitations en entreprise individuelle déclarées au registre bio, motif : nom de personne, écartées. Pas de reprise dans une passe suivante sans nouvelle source hors registre.
+
+**Point d'arrêt.** Le Nord ne peut pas être visé à la passe suivante (règle 41.c). La commune suivante par population serait Lambersart (27 090 habitants) ; elle n'a pas encore été sondée.
