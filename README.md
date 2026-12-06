@@ -63045,3 +63045,28 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Constat, à consigner sans trancher.** Le registre Agence Bio ne fournit pas de liste exploitable pour la vente directe en Haute-Garonne. Les annuaires de circuits courts disponibles datent de 2015. Pour sortir de cette impasse, il faudrait une source actuelle par commune (site de la mairie à jour, annuaire régional récent).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 6 décembre 2026, passe planifiée (mode 2 : Calvados (14) sondé, rien publié)
+
+**Backlog.** Aucune demande « nouvelle » (0). La demande en cours (producteur, Var) reste `en_cours` : doute sur une personne, rien publié, aucune réponse envoyée.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule, dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal, 2A et 2B séparés). Réserve 41.c : la passe précédente (Haute-Garonne) visait l'Occitanie, région exclue. Classement brut : Nord (59) et Oise (60) restent closes, Loire (42), Seine-Saint-Denis (93) et Savoie (73) ont déjà été sondées sans publication. Premier département ouvert : **Calvados (14, Normandie)**, déficit ≈ 3,5, commune la plus peuplée sans fiche : Hérouville-Saint-Clair.
+
+**Ce qui a été vérifié.**
+- Registre Agence Bio, département 14, première page (100 opérateurs) : à Hérouville-Saint-Clair, un seul opérateur, en restauration commerciale, sans vente aux particuliers. À Lisieux, aucun opérateur en vente directe. Rien à retenir.
+- Marché hebdomadaire d'Hérouville-Saint-Clair : des sources de presse (non datées) et un annuaire participatif donnent des jours et horaires contradictoires. Aucun producteur nommé. Insuffisant.
+- Office de tourisme Lisieux Normandie, page « Marchés locaux » (dernière mise à jour juin 2024) : marché du samedi matin, sans horaires précis ni liste de producteurs. Insuffisant.
+
+**Pourquoi rien n'est publié.** Aucune commune n'atteint cinq commerces vérifiables avec une source actuelle et indépendante. Une fiche de marché sans horaires confirmés ou sans producteurs identifiés rend une carte creuse.
+
+**Contradiction consignée.** Hérouville-Saint-Clair : jours de marché divergents selon les sources (mercredi et samedi d'un côté, un seul jour de l'autre). Non tranchée, rien publié.
+
+**Pistes non publiées** (Calvados, Hérouville-Saint-Clair et Lisieux) :
+- marché hebdomadaire d'Hérouville-Saint-Clair : horaires à confirmer auprès de la Ville. **Déblocage** : horaires et liste des exposants publiés par la Ville, puis au moins quatre autres points vérifiés sur la commune ou une commune limitrophe.
+- marché du samedi de Lisieux : horaires et producteurs à confirmer sur une source récente. **Déblocage** : idem.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Constat, à consigner sans trancher.** La règle 41 n'a toujours pas de critère de sortie par département, et le registre Agence Bio ne donne pas de liste exploitable de vente directe pour les grandes communes de Normandie. Point d'arrêt pour la passe suivante : recalculer le classement, en excluant la Normandie ; Calvados reste ouvert si une source municipale récente donne les marchés d'Hérouville-Saint-Clair ou de Lisieux.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
