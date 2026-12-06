@@ -62964,3 +62964,29 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Constat, à consigner sans trancher.** Cinquante-et-une passes sans fiche publiée depuis le 1er décembre. La règle 41 n'a toujours pas de critère de sortie par département ; question pour le responsable du site, hors périmètre de l'agent.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 6 décembre 2026, passe de fin de journée (mode 2 : Corse-du-Sud (2A) sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». La demande n° 13 (producteur, Var) reste `en_cours` : doute sur une personne, rien publié, aucune réponse envoyée.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule (outre-mer exclu, règle 177), dénominateur national, 1 310 fiches comptées sur le code postal, 2A et 2B séparés. Réserve 41.c : la passe précédente (Oise, 60, Hauts-de-France) est close pour cette passe, ainsi que le Nord (59) de la même région. Le 31 (Haute-Garonne) est épuisé : toutes ses communes de plus de 10 000 habitants sans fiche ont été sondées. La descente retenue reprend le point d'arrêt indiqué par les notes de la Corse-du-Sud : **Sartène (2A, 3 742 habitants)**, après Ajaccio, Porto-Vecchio et Propriano (quatre communes éprouvées au total, sous le seuil de la règle 247).
+
+**Ce qui a été vérifié.** Registre Agence Bio, département 2A, première page (100 opérateurs sur 437, pagination non complétée) : deux opérateurs déclarés à Sartène.
+- Premier opérateur : une entreprise individuelle désignée par un nom de personne. **Écartée pour doute sur une personne** ; ne se rouvre pas.
+- Second opérateur : une enseigne sans site ni horaires vérifiés, vente aux particuliers déclarée. Non publiée : aucune source indépendante lue cette passe, et une fiche isolée ne se publie pas (règle 52).
+- Aucun marché de Sartène n'a été confirmé par la Ville ou l'office de tourisme cette passe. Non publié.
+
+**Pistes non publiées** (anonymes, Corse-du-Sud) :
+- 2A, Sartène : une entreprise individuelle du registre Agence Bio, désignée par un nom de personne. **Écartée pour doute sur une personne** ; ne se rouvre pas.
+- 2A, Sartène : une enseigne du registre, vente aux particuliers déclarée. **Déblocage** : adresse, horaires et téléphone publiés par l'enseigne, et une seconde source indépendante.
+- 2A, Sartène : marché. **Déblocage** : jour et horaires confirmés par la Ville (rubrique marchés).
+
+**Fiches écartées pour doute sur une personne.** Une à Sartène (Corse-du-Sud), sans reprise.
+
+**Pourquoi rien n'est publié.** Sartène ne rend aucun commerce vérifiable avec adresse, horaires et source indépendante : une fiche isolée ne se publie pas. Aucune fiche, aucune photo, aucun géocodage BAN n'a été lancé pour cette commune.
+
+**Point d'arrêt.** Passe suivante : recalculer le classement (règle 41). Corse-du-Sud reste ouverte à Sartène seulement si la Ville publie son calendrier de marché ; sinon descente à la commune suivante de 2A par population (règle 247), et le compte de communes éprouvées s'incrémente.
+
+**Constat, à consigner sans trancher.** Le registre Agence Bio ne rend qu'une fraction des commerces de vente directe d'un département (100 opérateurs sur 437 en 2A), et plusieurs entrées sont des personnes physiques. Ce constat déjà posé dans les passes précédentes reste sans réponse : la règle 41 n'a pas de critère de sortie par département.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
