@@ -63190,3 +63190,19 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Constat, à consigner sans trancher.** La règle 41 n'a toujours pas de critère de sortie par département ; Schiltigheim est une commune de 35 000 habitants dont les marchés n'ont pas d'horaires confirmés par une source municipale lisible. Point d'arrêt pour la passe suivante : lire la page marchés du site de la Ville de Schiltigheim et la carte circuits courts de l'Eurométropole (données ouvertes), avant de conclure.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 6 décembre 2026, passe de fin de journée (mode 2 : Loire (42) visée, Roanne sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle » ; une demande en cours (`en_cours`) reste inchangée.
+
+**Classement, règle 41.** Population et fiches recalculées sur `data/marchands.json`. Réunion (974) reste en tête du déficit, écartée par la règle 93. Nord (59), Haute-Garonne (31) et Gironde (33) sont exclus par la garde « deux passes de suite » et par les passes précédentes. Loire (42) est éligible : Bas-Rhin (67) était la région de la passe précédente.
+
+**Commune.** Roanne (35 409 habitants) est la plus peuplée de la Loire sans fiche publiée ; Saint-Étienne et Saint-Chamond en ont déjà.
+
+**Ce qui a été lu.** Premier pan du registre de l'Agence Bio pour le 42 (cent opérateurs sur un total plus élevé) : deux opérateurs à Roanne, dont un seul vend aux particuliers. Pas assez pour former une zone de cinq fiches vérifiées.
+
+**Pourquoi rien n'est publié.** La zone ne se forme pas à cinq fiches entières (règles 96 et 127) et aucune fiche n'a été vérifiée à ce stade. Aucune fiche n'est publiée, aucune photo n'est déposée.
+
+**Pistes non publiées.** Aucune nouvelle ligne : la piste Roanne reste celle de la passe du 8 octobre (contradictions de jours de marché, à reprendre sur la page officielle de la Ville ou de l'agglomération).
+
+**Points d'arrêt.** Loire, Roanne reprise à la source officielle de la Ville, en lisant le registre sur l'ensemble des pages et non sur la première.
