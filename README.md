@@ -63344,3 +63344,28 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Fiches écartées pour doute sur une personne.** Aucune cette passe.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 6 décembre 2026 (mode 2 : Nord (59) visé, Marcq-en-Barœul et Cambrai sondées, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucune en cours modifiée, aucun email à envoyer.
+
+**Secteur, règles 41 et 41.c.** Métropole seule, dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal, 2A et 2B séparés). Déficit le plus élevé hors outre-mer : Nord (59, ≈ 4,7). La passe précédente visait la Haute-Garonne (Occitanie) : la réserve 41.c n'exclut que cette région, donc le Nord est permis.
+
+**Commune.** La descente du Nord reprend à la commune suivante la plus peuplée sans fiche : Marcq-en-Barœul (≈ 38 000 habitants), puis Cambrai (≈ 32 000 habitants), à défaut de cinq commerces vérifiables dans la première.
+
+**Ce qui a été lu.**
+- Marcq-en-Barœul : le guide régional de producteurs et l'annuaire des marchés signalent deux producteurs et trois marchés enregistrés, sans jour ni horaire confirmé par la commune. Aucun site ni téléphone vérifié pour ces établissements.
+- Cambrai : un magasin de la ferme (maraîcher, avenue de Fénelon, relevé par un guide de circuit court) et un magasin bio du centre-ville. Le magasin bio n'est pas un circuit court de producteurs au sens du site. Le magasin de la ferme porte un nom patronymique : écarté pour doute sur une personne, sans nom.
+- Agglomération de Cambrai : un marché de services « à la rencontre des producteurs locaux » est en cours d'attribution, sans liste de producteurs publiée.
+
+**Pistes non publiées** (anonymes) :
+- Marcq-en-Barœul, deux producteurs relevés par un guide, horaires et sites non vérifiés : à reprendre si la commune publie son calendrier de marchés.
+- Cambrai, magasin de la ferme (maraîcher), nom patronymique : doute sur une personne, écarté. Ne se rouvre pas sans source hors du nom.
+
+**Pourquoi rien n'est publié.** Aucune de ces deux communes ne rend cinq fiches vérifiables. Une passe ne publie pas une zone partielle (règle 52).
+
+**Point d'arrêt.** Passe suivante : le Nord reste la première région du classement hors outre-mer. Ne pas reprendre Marcq-en-Barœul ni Cambrai sans une source municipale nouvelle (calendrier des marchés ou liste des commerces de la Ville). Si la descente du Nord est épuisée, descendre au département suivant du classement hors Occitanie (règle 41.c, règle 248).
+
+**Fiches écartées pour doute sur une personne.** Une (Cambrai) ; le nom n'est pas consigné.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
