@@ -63369,3 +63369,19 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Fiches écartées pour doute sur une personne.** Une (Cambrai) ; le nom n'est pas consigné.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 6 décembre 2026, passe de nuit tardive (mode 2 : Haute-Garonne (31) sondée au registre Agence Bio, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». La demande #13 reste « en_cours » (producteur, commune du Var, soumise le 9 octobre) : pas de source relevée cette passe, rien d'autre à faire tant qu'un contact ne la complète pas. Aucun email à envoyer.
+
+**Secteur, règles 41 et 41.c.** Métropole seule, dénominateur national (34 969 communes, 1 310 fiches). La passe précédente visait le Nord (59), donc les Hauts-de-France sont exclus pour cette passe. Le premier département éligible du classement hors outre-mer est la Haute-Garonne (31, déficit ≈ 4,0, 24 fiches publiées). Les départements d'outre-mer du haut du classement ne peuvent pas être publiés sans modifier `lib/validateMerchants.ts`, ce qui est hors périmètre.
+
+**Commune.** Colomiers (31770, la deuxième commune du 31) rend déjà quatre fiches vérifiées : pas de cinquième point à chercher dans cette commune. Le registre Agence Bio a été relu pour le 31 sur sa première page (100 opérateurs sur 400) : Blagnac n'a que des opérateurs sans vente aux particuliers, et un opérateur de Cornebarrieu et de Toulouse déclare la vente aux particuliers mais n'a pas été ouvert cette passe, faute de temps. Les pages suivantes du registre (`debut=100` et au-delà) n'ont pas été lues : c'est le prochain pas.
+
+**Ce qui manque pour publier.** Aucune fiche n'a été vérifiée avec une source indépendante au niveau de la commune choisie. Une passe ne publie pas une zone partielle (règle 52).
+
+**Point d'arrêt.** Passe suivante : relire les pages 2 à 4 du registre Agence Bio pour le 31 (`debut=100`, `200`, `300`), puis ouvrir l'opérateur de Cornebarrieu (vente aux particuliers déclarée) contre le site de la Ville de Cornebarrieu. Ne pas reprendre Colomiers, déjà à quatre fiches, sans la règle 52 : cinquième point limitrophe de la même intercommunalité.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
