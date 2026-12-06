@@ -63488,3 +63488,29 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Fiches écartées pour doute sur une personne.** Trois (Agde, registre, noms patronymiques d'exploitants), non reprises.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 7 décembre 2026 (mode 2 : Nord (59) visé, Wattrelos relue, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». La demande en cours n° 13 (producteur du Var) est sondée : l'enseigne reprend un prénom, le registre des entreprises ne rend aucun résultat, et l'office de tourisme du Verdon la cite. Doute sur une personne (entreprise individuelle possible) : rien n'est publié, la demande reste `en_cours`, aucun message envoyé.
+
+**Secteur, règle 41.** Métropole seule, dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal). Réserve 41.c : la passe précédente visait l'Hérault (Occitanie), région exclue, donc Hérault, Haute-Garonne et Gard sortent. Premier département ouvert : le Nord (59), déficit 6,8, en tête. Ce département a déjà été visité aux passes de la veille ; la règle ne l'interdit pas.
+
+**Commune, règle 41.d.** Wattrelos (40 847 habitants) est la plus peuplée du Nord sans fiche. Elle a été sondée à plusieurs passes ; cette passe reprend les sources ouvertes :
+- Site officiel de la Ville : les marchés sont connus (jours et lieux), sans liste de producteurs exposants.
+- Agrégateur de producteurs : aucun producteur situé dans la commune ; les entrées les plus proches sont à Toufflers (4,6 km), Wambrechies (11,7 km) et Lille. Elles sont hors commune et non retenues (règle 96).
+- Registre Agence Bio, Nord, pagination complète (1 802 opérateurs lus) : quatre entrées à Wattrelos, dont un distributeur hors circuit, un établissement de services, une association, et une herboristerie en entreprise individuelle dont le nom est celui d'une personne physique.
+- Carnet des producteurs 2024 de la Métropole : l'adresse téléchargée renvoie une page HTML et non le PDF ; à reprendre par le navigateur.
+
+**Pourquoi rien n'est publié.** Wattrelos ne rend pas cinq commerces vérifiables dans la commune. Une passe ne publie pas une zone partielle (règle 52).
+
+**Pistes non publiées** (anonymes) :
+- Nord, Wattrelos, marchés de la Ville : listes de producteurs non vérifiées. **Déblocage** : liste publiée par la Ville ou par les exposants eux-mêmes.
+- Nord, Wattrelos, entrée au registre en entreprise individuelle (herboristerie) : écartée pour doute sur une personne, non rouvrable.
+- Var, Villecroze, producteur en vente directe (huile, œufs, volaille), demande n° 13 : enseigne au prénom, registre sans résultat. **Déblocage** : entité active au registre sous cette enseigne, ou une source qui ne porte pas de prénom.
+- Nord, Toufflers, ferme maraîchère bio en vente directe (repérée hors Wattrelos) : non instruite, à reprendre au passage de sa commune.
+
+**Fiches écartées pour doute sur une personne.** Deux : une herboristerie de Wattrelos (entreprise individuelle) et la piste de la demande n° 13 (enseigne au prénom). Ni nommées ni reprises.
+
+**Point d'arrêt.** Passe suivante : Wattrelos reste la commune de référence du Nord. Reprendre le carnet de la Métropole par le navigateur, puis les listes d'exposants des marchés de la Ville. Si toujours rien, descendre à Marcq-en-Barœul (40 184 habitants), déjà sondée sans fiche.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
