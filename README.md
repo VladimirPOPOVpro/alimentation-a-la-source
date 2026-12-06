@@ -63027,3 +63027,21 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Constat, à consigner sans trancher.** Cette passe ne prolonge pas la série des passes sans publication : elle n'a pas atteint la phase de vérification. La règle 41 n'a toujours pas de critère de sortie par département.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 6 décembre 2026, passe planifiée de 04 h 40 (mode 2 : rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». La demande n° 13 (producteur, Var) reste `en_cours` : doute sur une personne, rien publié, aucune réponse envoyée.
+
+**Secteur.** Calcul de la règle 41 sur 34 969 communes, 1 310 fiches comptées sur le code postal. Hors métropole exclue (règle de validation des coordonnées). Les départements en tête du classement (Nord 59, Haute-Garonne 31, Oise 60, Loire 42) ont déjà été sondés sans publication lors des passes précédentes. Haute-Garonne retenue comme cible, commune la plus peuplée sans fiche : Balma (17 772 habitants).
+
+**Ce qui a été vérifié.**
+- Marché de Balma : une seule source, un guide des commerçants de la mairie daté de 2021 (marché de plein vent mercredi et samedi matin). Horaires non reconfirmés sur un site actuel : insuffisant pour une fiche.
+- AMAP à Balma : annuaires de 2015 et sites tiers, sans statut actuel vérifié. Insuffisant.
+- Magasins de producteurs : aucun point de vente identifié à Balma même dans les sources lues.
+- Registre Agence Bio, département 31, première page (100 opérateurs) : la majorité sont des personnes physiques ou des grossistes, non publiables.
+
+**Pourquoi rien n'est publié.** Aucune commune n'a atteint cinq commerces vérifiables avec une source actuelle et indépendante. Une fiche isolée ou à source unique ne se publie pas.
+
+**Constat, à consigner sans trancher.** Le registre Agence Bio ne fournit pas de liste exploitable pour la vente directe en Haute-Garonne. Les annuaires de circuits courts disponibles datent de 2015. Pour sortir de cette impasse, il faudrait une source actuelle par commune (site de la mairie à jour, annuaire régional récent).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
