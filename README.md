@@ -63249,3 +63249,21 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Points d'arrêt.** Haute-Garonne, L'Union : reprendre par ces trois pistes et compléter le groupe par la métropole (Saint-Jean, Villeneuve-Tolosane). Les communes déjà sondées du 31 ne se rouvrent pas sans déblocage.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 6 décembre 2026, passe planifiée de 14 h 45 (mode 2 : Nord (59) sondé de nouveau, rien publié)
+
+**Backlog.** Aucune demande « nouvelle » (0). La demande en `en_cours` reste inchangée.
+
+**Secteur, règles 41 et 41.c.** Métropole seule (outre-mer écarté, règle 93), dénominateur national (34 969 communes, 66,2 millions d'habitants), 1 310 fiches comptées sur le code postal. Premier département métropolitain du classement : **Nord (59, déficit ≈ 4,7)**. La passe précédente visait la Haute-Garonne (Occitanie), seule région close pour cette passe.
+
+**Commune, règle 41.d et 247.** La descente du Nord a déjà éprouvé plusieurs communes : Lambersart, Marcq-en-Barœul, Armentières, Maubeuge, Haubourdin (novembre), puis Cambrai et Wattrelos (5 décembre) et Maubeuge (passe de midi). Les communes plus peuplées sans fiche qui restent sont donc déjà éprouvées ; elles ne se rouvrent pas sans déblocage nommé.
+
+**Ce qui a été lu.** Rien de neuf : les pistes du Nord qui restent ouvertes (marchés lillois, Roubaix) sont celles de la passe de la mi-journée, dont la photographie reste à trouver (règle 231). Aucune nouvelle source vérifiée.
+
+**Pourquoi rien n'est publié.** Aucune zone de cinq fiches vérifiables ne se forme dans le département retenu ni dans les candidats voisins du classement (Oise, Seine-Saint-Denis, Loire, Savoie, Calvados), tous déjà visités aujourd'hui ou éprouvés dans les notes précédentes. Aucune fiche, aucune photo, aucun géocodage BAN.
+
+**Pistes non publiées.** Aucune nouvelle ligne : les pistes du Nord restent celles de la passe de mi-journée.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
