@@ -63457,3 +63457,34 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Villenave-d'Ornon reste la commune de référence de la Gironde ; le déblocage de la ferme ci-dessus est à éprouver. Si la descente ne rend toujours pas cinq points, consigner la fin de la descente en 41.c et passer au département suivant du classement hors Nouvelle-Aquitaine.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 6 décembre 2026, passe automatisée suivante (mode 2 : Hérault (34) visé, Agde relue, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucun email à envoyer.
+
+**Secteur, règle 41.** Métropole seule, outre-mer exclu (règle 93), dénominateur national (34 969 communes, 1 307 fiches comptées sur le code postal ; les 3 fiches d'outre-mer ne sont pas dans le calcul). Réserve 41.c : la passe précédente visait la Gironde (Nouvelle-Aquitaine), région exclue. Le déficit recalculé place en tête le Nord (Hauts-de-France, visé à la passe de nuit du jour, exclu), la Haute-Garonne (Occitanie, fiches déjà sondées), puis la Seine-Saint-Denis, l'Oise, les Yvelines et l'Hérault (déficit 4,3). L'Hérault est retenu. Choix de jugement, consigné : la passe n'applique pas de critère de sortie pour un département déjà sondé, faute d'une règle écrite à ce sujet.
+
+**Commune, règle 41.d.** Agde (29 939 habitants) est la plus peuplée de l'Hérault sans fiche ; elle a déjà été instruite aux passes d'octobre et de précédentes, sans publication.
+
+**Ce qui a été lu cette passe.**
+- Registre Agence Bio, Hérault, pagination complète (3 310 opérateurs lus, 34 pages), filtré sur Agde. Quatre entrées de vente aux particuliers : trois sont des entreprises individuelles dont le nom porte celui d'une personne physique (écartées pour doute sur une personne, non reprises) ; une est un domaine viticole sans adresse ni horaires confirmés. Les autres entrées sont des grossistes, de la grande distribution généraliste ou des sociétés sans vente au public.
+- Registre des entreprises : une seule entité active au nom de l'enseigne d'un domaine à Agde ; son site officiel n'a pu être ouvert cette passe (refus de navigation), donc aucun horaire ni téléphone confirmé.
+- Recherche web : les marchés d'Agde (la Promenade le jeudi, place des Mûriers au Grau d'Agde, Cap d'Agde) sont des marchés de plein vent déjà en pistes ; leurs horaires sont relevés par l'office de tourisme, mais leurs listes de producteurs ne sont pas vérifiées et aucune photo n'est utilisable.
+- Un domaine viticole à adresse contradictoire (registre à Agde, site officiel à Saint-Pargoire) : contradiction de fait, rien n'est publié (règle 5).
+- Une cave-ferme à Agde, relevée par l'office de tourisme : pas d'horaires publiés, non instruite plus avant.
+- Une enseigne bio à Agde (réseau coopératif, Route de Sète) : le lien de fiche magasin du réseau renvoie une erreur 404, aucun horaire vérifié cette passe.
+
+**Pourquoi rien n'est publié.** Agde ne rend pas cinq fiches vérifiables sur deux sources indépendantes avec horaires : une fiche de marché sans liste de producteurs, un domaine dont le site n'a pu être lu, une contradiction d'adresse, un magasin dont l'horaire n'est pas confirmé. Une fiche isolée ne forme pas le groupe ; rien n'est complété à la main (règle 52).
+
+**Pistes non publiées** (anonymes, Hérault) :
+- Agde, marchés de plein vent (la Promenade, Grau d'Agde, Cap d'Agde) : horaires relevés par l'office de tourisme ; listes de producteurs non vérifiées, à reprendre sur une page officielle de la Ville.
+- Agde, domaine viticole, adresse contradictoire : à reprendre une fois l'adresse tranchée par le registre et le site.
+- Agde, enseigne bio du réseau coopératif : horaires à reprendre sur la fiche du magasin, à ouvrir directement.
+- Agde, cave-ferme : horaires à trouver, à reprendre.
+- Agde, trois entreprises individuelles à nom patronymique : écartées pour doute sur une personne, non rouvrables.
+
+**Point d'arrêt.** Passe suivante : la règle 41.c exclut désormais l'Hérault (Occitanie) pour une passe. Pour la descente, la commune de référence reste Agde ; la prochaine descente sur l'Hérault reprendra Lunel ou Castelnau-le-Lez (déjà signalées comme suivantes en passes précédentes). Le départ à la prochaine passe est le Nord ou la Haute-Garonne seulement si la règle 41.c les rouvre ; à défaut, le secteur suivant du classement hors Hérault et hors Nouvelle-Aquitaine, Hauts-de-France exclus.
+
+**Fiches écartées pour doute sur une personne.** Trois (Agde, registre, noms patronymiques d'exploitants), non reprises.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
