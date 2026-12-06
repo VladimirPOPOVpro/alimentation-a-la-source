@@ -63162,3 +63162,31 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Constat.** Le classement par déficit ramène sans cesse vers des communes sans annuaire de producteurs fiable. Point d'arrêt pour la passe suivante : lire le site de la Ville d'Aulnay-sous-Bois (marchés) avant de conclure ; si rien n'y figure, descendre à la commune suivante du 93 par population sans fiche (Drancy, Noisy-le-Grand ou Le Blanc-Mesnil) et appliquer la même vérification.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 6 décembre 2026, passe de nuit (mode 2 : Bas-Rhin (67) : Schiltigheim sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle » (0). La demande n° 13 (producteur, Var) reste `en_cours` : doute sur une personne, rien publié, aucune réponse envoyée.
+
+**Secteur, règles 41, 41.c et 93.** Métropole seule (outre-mer exclu, règle 93), dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal). Réserve 41.c : la passe précédente (Seine-Saint-Denis, Île-de-France) exclut la région 11 ; Nord, Haute-Garonne, Oise, Loire, Calvados, Gironde, Ille-et-Vilaine et Savoie sont déjà sondés ou épuisés. Premier département admissible : **Bas-Rhin (67, Grand Est)**, déficit ≈ 4,0. Commune retenue, règle 41.d : la plus peuplée du 67 sans fiche nommée, **Schiltigheim** (34 708 habitants). Strasbourg et Haguenau ont déjà des fiches.
+
+**Ce qui a été vérifié.**
+- Registre Agence Bio, département 67, première page (100 opérateurs) : à Schiltigheim, une seule entrée, un grossiste, sans vente aux particuliers. Rien à retenir.
+- Marchés (recherche web, sources secondaires) : les Halles du Scilt (15b rue Principale) apparaissent sur le site de l'Eurométropole, mais les horaires divergent d'une source à l'autre (vendredi 9h-13h et 16h30-19h, samedi 9h-18h, ou mardi, jeudi et vendredi 9h-19h). Le Marché du Centre (route de Bischwiller, jeudi 8h-12h) n'est signalé que par un roundup daté d'octobre 2026, non confirmé par la Ville. Un annuaire participatif dit qu'il n'y a aucun marché à Schiltigheim.
+- Magasins : Bicoop Coquelicot (97 route de Bischwiller) est signalé comme magasin bio par un annuaire, sans horaires ni site lus. Serpent Vert (9 rue Adelshoffen) est signalé par un annuaire, sans horaires ni registre lu.
+- AMAP : aucune à Schiltigheim dans les listes de l'Eurométropole.
+
+**Pourquoi rien n'est publié.** Aucune commune n'atteint cinq commerces vérifiables : les marchés ont des horaires contradictoires sans confirmation de la Ville, les deux magasins bio n'ont pas été vérifiés au registre des entreprises ni sur leur propre site, et une fiche isolée ne se publie pas (règle 52). Aucune photo n'a été recherchée, aucun géocodage BAN lancé.
+
+**Contradiction consignée (règle 5).** Halles du Scilt : jours et horaires divergents entre le site de l'Eurométropole, une application de marché et un roundup d'octobre 2026. Non tranchée, rien publié.
+
+**Pistes non publiées** (Bas-Rhin, Schiltigheim) :
+- Halles du Scilt : **déblocage** : horaires confirmés par la Ville ou par le marché, puis au moins quatre autres points vérifiés sur la commune ou une commune limitrophe (règle 52).
+- Marché du Centre (jeudi matin, route de Bischwiller) : **déblocage** : confirmation de la Ville.
+- Bicoop Coquelicot : **déblocage** : fiche officielle du réseau Biocoop avec horaires, et entrée active au registre.
+- Serpent Vert : **déblocage** : site ou page du magasin avec horaires, et entrée active au registre.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Constat, à consigner sans trancher.** La règle 41 n'a toujours pas de critère de sortie par département ; Schiltigheim est une commune de 35 000 habitants dont les marchés n'ont pas d'horaires confirmés par une source municipale lisible. Point d'arrêt pour la passe suivante : lire la page marchés du site de la Ville de Schiltigheim et la carte circuits courts de l'Eurométropole (données ouvertes), avant de conclure.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
