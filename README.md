@@ -63070,3 +63070,23 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Constat, à consigner sans trancher.** La règle 41 n'a toujours pas de critère de sortie par département, et le registre Agence Bio ne donne pas de liste exploitable de vente directe pour les grandes communes de Normandie. Point d'arrêt pour la passe suivante : recalculer le classement, en excluant la Normandie ; Calvados reste ouvert si une source municipale récente donne les marchés d'Hérouville-Saint-Clair ou de Lisieux.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 6 décembre 2026, passe planifiée (mode 2 : Nord (59) sondé, rien publié)
+
+**Backlog.** Aucune demande « nouvelle » (0). La demande n°13 (producteur, Var) reste `en_cours` : l'enseigne pourrait être un nom de personne et le contact fourni est privé. Rien publié, aucune réponse envoyée.
+
+**Secteur, règle 41.** Population des 34 969 communes, fiches comptées sur le code postal. Classement brut : les départements d'outre-mer (974, 971, 972, 973, 976, 987, 988) sortent en tête, mais `lib/validateMerchants.ts` refuse toute coordonnée hors métropole : hors périmètre de la passe, à reprendre avec le responsable du site. Premier département métropolitain : **Nord (59)**, déficit ≈ 4,7, 45 fiches publiées.
+
+**Ce qui a été vérifié.** Rattrapage de la règle 11 : le Nord a une dette de pistes à Lille (marchés du Vieux-Lille, de la rue et de la place Sébastopol, horodatés sur le site de la Ville) et à Roubaix. Elle n'est pas soldée, pour la raison suivante.
+
+**Pourquoi rien n'est publié.** Les marchés lillois dont les horaires sont établis (site de la Ville) n'ont pas de photographie utilisable : la Ville de Lille interdit la reproduction de ses images, et la photographie thématique de la passe précédente, prise sur une autre commune et recadrée sous le visage d'un commerçant, ne respecte ni la règle 1 ni la règle sur les portraits. Aucune photo libre de la même commune n'a été retenue. Sans image, la fiche ne part pas.
+
+**Pistes non publiées** (Nord) :
+- marchés lillois (Vieux-Lille, mardi et vendredi de la Ville) : horaires établis, photo à trouver. **Déblocage** : une photo du lieu sans droits à réserver, ou une photo de la Ville publiée sous licence libre.
+- Roubaix, Trichon : domicilié hors de Lille, contrôle de vente directe à faire (règle 40). **Déblocage** : registre et site du collectif.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Constat, à consigner sans trancher.** Le Nord reste le premier département métropolitain du classement, mais sa dette est une dette de droits sur les images, pas de sources. Le classement ne prévoit pas de sortie pour un département sans photo utilisable.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
