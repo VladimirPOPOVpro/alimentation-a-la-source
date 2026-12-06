@@ -63015,3 +63015,15 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Constat, à consigner sans trancher.** Les passes du 6 décembre ont épuisé le classement sans publication ; la règle 41 ne donne toujours pas de critère de sortie par département, et la règle 52 ne dit pas ce qu'on fait d'une commune qui rend deux points solides sur trois. Point d'arrêt pour la passe suivante : compléter Villenave-d'Ornon par une commune limitrophe de la même intercommunalité (Bègles, Talence, Floirac sont déjà pourvues en fiches ; Villenave est à compléter sur la base de la règle 52), ou descendre si le ratio ne remonte pas.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 6 décembre 2026, passe planifiée (mode 2 : rien publié, aucune commune retenue)
+
+**Backlog.** Aucune demande « nouvelle » (0). La demande n° 13 (producteur, Var) reste `en_cours` : doute sur une personne, rien publié, aucune réponse envoyée.
+
+**Secteur.** Comptage des fiches par département, sur le code postal du champ `adresse` : 1 310 fiches au total ; le 83 en pèse 233, le 93 en pèse 29, le 60 en pèse 12. Aucune commune retenue : la passe s'est arrêtée au comptage, sans lecture de registre ni de site de commune.
+
+**Pourquoi rien n'est publié.** Aucune commune n'a été sondée jusqu'au bout cette passe ; une fiche isolée ne se publie pas.
+
+**Constat, à consigner sans trancher.** Cette passe ne prolonge pas la série des passes sans publication : elle n'a pas atteint la phase de vérification. La règle 41 n'a toujours pas de critère de sortie par département.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
