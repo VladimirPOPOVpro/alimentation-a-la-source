@@ -63115,3 +63115,26 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Constat, à consigner sans trancher.** Le classement recalculé ne sort pas de départements déjà « clos ou épuisés » dans les notes précédentes : chaque passe se heurte au même manque de sources actuelles par commune (exposants, photos). Il faudrait un critère écrit pour les départements épuisés, et une source de liste d'exposants par commune (annuaire régional récent, site de la Ville qui les publie).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 6 décembre 2026, passe de l'après-midi (mode 2 : Gironde (33) visée, Villenave-d'Ornon sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». La demande n° 13 (producteur, Var) reste `en_cours` : l'enseigne est réduite à un prénom et le contact est privé. Non traitée, aucun message envoyé.
+
+**Secteur, règles 41 et 41.c.** Métropole seule, dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal). Réserve 41.c : la passe précédente (Ille-et-Vilaine, Bretagne) est une région exclue. Les départements en tête du classement (Nord, Haute-Garonne, Seine-Saint-Denis, Oise, Loire, Savoie, Calvados) sont déjà sondés ou épuisés selon les notes. Premier département ouvert : **Gironde (33, Nouvelle-Aquitaine)**, déficit ≈ 3,5 ; commune retenue, la plus peuplée sans fiche selon les notes précédentes : **Villenave-d'Ornon (33140)**.
+
+**Ce qui a été vérifié.**
+- Registre Agence Bio, département 33 (3 761 opérateurs) : deux entrées à Villenave-d'Ornon, toutes deux en vente aux professionnels ou en restauration, aucune en vente au public.
+- Un magasin Biocoop, rue Jean-Pagès : adresse et téléphone repris par des annuaires tiers ; un seul horaire trouvé (samedi, 9 h-13 h 30 et 15 h-19 h, fermé le dimanche), horaires de semaine introuvables ; site de l'enseigne non lu.
+- Un magasin bio indépendant, route de Léognan : source unique (annuaire), horaires non confirmés par le commerce, pas de site.
+- Marché : un seul jour signalé par un annuaire participatif, sans jour ni heure confirmés ; le site de la Ville n'a pas été relu dans cette passe.
+
+**Pourquoi rien n'est publié.** Une fiche Biocoop isolée, aux horaires partiels, ne rend pas la zone utilisable (règle 52). Le marché n'a ni jour ni heure confirmés par une source officielle, et aucun producteur en vente directe n'est identifié. Cinq fiches groupées n'ont donc pas pu être constituées. Aucune photo n'a été trouvée ni téléchargée, aucun géocodage BAN n'a été lancé.
+
+**Pistes non publiées** (Gironde, Villenave-d'Ornon) :
+- Biocoop, rue Jean-Pagès : **déblocage** : horaires de semaine et téléphone publiés par le magasin ou par l'enseigne, photo permise.
+- Magasin bio, route de Léognan : **déblocage** : fiche ou site de l'enseigne, horaires publiés par le commerce.
+- Marché communal : **déblocage** : jour et heure publiés par la Ville.
+
+**Constat, à consigner sans trancher.** Le classement recalculé ne sort pas des départements déjà sondés, et la descente par population tombe encore sur des communes sans source d'exposants ni d'horaires officiels. Il faudrait une source de producteurs par commune, et un critère écrit pour les départements épuisés.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
