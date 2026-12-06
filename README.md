@@ -63433,3 +63433,27 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Landerneau reste la commune de référence du Finistère (règle 247). Si la descente ne rend toujours pas cinq points, consigner la fin de la descente dans la règle 41.c et passer au département suivant du classement hors Hauts-de-France.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 6 décembre 2026, passe de fin de nuit (mode 2 : Gironde (33) visée, Villenave-d'Ornon sondée, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucune fermeture, aucun email à envoyer.
+
+**Secteur, règles 41, 41.c et 410.** Métropole seule, outre-mer exclu (règle 93), dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal, 2A et 2B séparés). Réserve 41.c : la passe précédente visait le Finistère (Bretagne), région exclue. Les départements en tête du classement recalculé (Nord, Haute-Garonne, Oise, Loire, Savoie, Calvados, Hérault, Seine-Saint-Denis, Vienne, Haute-Marne, Corse, Alpes-de-Haute-Provence, Ariège, Bas-Rhin, Seine-et-Marne, etc.) sont tous listés comme clos ou épuisés. Gironde (33, Nouvelle-Aquitaine) est retenue parce que sa descente est déjà ouverte (règle 247) et qu'aucune région exclue ne la couvre. Choix de jugement, consigné : le déficit de la Gironde est inférieur à celui des départements listés comme épuisés ; le critère de sortie d'un département épuisé n'est toujours pas écrit (voir passes précédentes).
+
+**Commune.** Villenave-d'Ornon (33140), la plus peuplée de la Gironde sans fiche selon les notes, déjà pointée par la passe précédente.
+
+**Ce qui a été lu.** Deux recherches web. Les annuaires de marchés ne donnent ni jour ni horaire de marché de producteurs confirmé pour la commune ; le registre des marchés ne renseigne que les marchés aux livres et vide-greniers. Les recherches de vente directe ne rendent à Villenave-d'Ornon qu'un domaine viticole, une ferme d'élevage dont la vente sur place n'est pas établie, et un magasin bio généraliste. Les producteurs en vente directe cités (magasins de producteurs, fermes) sont tous dans les communes voisines : Gradignan, Talence, Le Haillan, Cenon, Camblanes-et-Meynac.
+
+**Pistes non publiées** (Gironde, anonymes) :
+- Villenave-d'Ornon, domaine viticole en vente directe : pas une source de produits alimentaires de circuit court au sens de la règle des produits ; non retenu.
+- Villenave-d'Ornon, ferme d'élevage avec vente sur place non établie : **déblocage** : vente à la ferme confirmée par le site du producteur ou par une source indépendante.
+- Villenave-d'Ornon, magasin bio : généraliste à rayons multiples, écarté (règle des commerces généralistes).
+- Gradignan, Talence, Le Haillan, Cenon, Camblanes-et-Meynac : magasins de producteurs repérés sur une carte de consommation, **non instruits** cette passe, à reprendre au prochain passage sur leur commune (règle 41.d).
+
+**Ce qui manque pour publier.** Aucune commune instruite ne rend cinq points vérifiables de vente directe : une passe ne publie pas une zone partielle (règle 52).
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Point d'arrêt.** Passe suivante : Villenave-d'Ornon reste la commune de référence de la Gironde ; le déblocage de la ferme ci-dessus est à éprouver. Si la descente ne rend toujours pas cinq points, consigner la fin de la descente en 41.c et passer au département suivant du classement hors Nouvelle-Aquitaine.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
