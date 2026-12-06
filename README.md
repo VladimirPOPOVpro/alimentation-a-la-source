@@ -63090,3 +63090,28 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Constat, à consigner sans trancher.** Le Nord reste le premier département métropolitain du classement, mais sa dette est une dette de droits sur les images, pas de sources. Le classement ne prévoit pas de sortie pour un département sans photo utilisable.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 6 décembre 2026, passe planifiée (mode 2 : Ille-et-Vilaine (35) : Fougères sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». La demande n° 13 (producteur, Var) reste `en_cours` : l'enseigne est un prénom seul et le contact est privé. Rien publié, aucune réponse envoyée.
+
+**Secteur, règles 41 et 41.c.** Métropole seule, dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal). Réserve 41.c : la passe précédente (Nord, 59) visait les Hauts-de-France, région exclue. Classement brut : Nord (≈ 4,7), Haute-Garonne (≈ 4,0), Oise (≈ 3,8), Loire (≈ 3,7), Savoie (≈ 3,5), Calvados (≈ 3,5), Seine-Saint-Denis (≈ 3,4), Hérault (≈ 3,4), Vienne (≈ 3,3), **Ille-et-Vilaine (35, ≈ 3,3)**. Ille-et-Vilaine figurait dans la liste des départements « clos ou épuisés » des passes précédentes ; elle est reprise ici parce que le calcul la place en tête des départements dont la commune la plus peuplée sans fiche n'a pas encore été sondée. Ce point reste à trancher par le responsable du site : la liste des départements clos n'a pas de critère écrit.
+
+**Commune retenue.** Fougères (35300, 20 307 habitants), commune la plus peuplée de 35 sans aucune fiche. Vitré, Cesson-Sévigné et Pacé viennent ensuite dans le même ordre.
+
+**Ce qui a été vérifié.**
+- Site de la Ville de Fougères, page « Marchés hebdomadaires » : trois marchés, mercredi de 16 h à 20 h (Esplanade des Chaussonnières), jeudi de 8 h à 12 h 30 (parking de la Rencontre aux Cotterêts), samedi de 8 h 30 à 13 h 15 (marché de la Haute Ville, avril à octobre ; 13 h en novembre-mars). Source municipale, datée de la page ; les horaires sont fiables, les exposants ne le sont pas.
+- Biocoop Bio Lune, 32 boulevard de Groslay : adresse confirmée par deux annuaires ; téléphone repris d'annuaires tiers, non confirmé sur le site du magasin ; horaires introuvables. Source unique pour le téléphone : non publié.
+- Registre Agence Bio, département 35, 400 opérateurs lus : pour Fougères, deux lignes de grande distribution (exclues par MODERATION.md) et une personne physique (non nommée, non publiable). Aucun producteur de vente directe recensé.
+
+**Pourquoi rien n'est publié.** Trois marchés municipaux sont vérifiés, mais aucune source ne dit ce qui s'y vend : la fiche exigerait 3 à 8 produits concrets, et je n'en ai aucun de vérifié. Inventer une liste de produits ou écrire « marché alimentaire » n'est pas une fiche. Le Biocoop n'a ni horaires ni téléphone vérifiés sur une source propre au magasin, et une fiche isolée à source unique ne se publie pas. Aucune photo n'a été trouvée ni téléchargée. Cinq fiches groupées sur Fougères n'ont donc pas pu être constituées.
+
+**Pistes non publiées** (Ille-et-Vilaine, Fougères) :
+- trois marchés municipaux (mercredi après-midi, jeudi matin, samedi matin) : horaires vérifiés sur le site de la Ville, produits et exposants non vérifiés. **Déblocage** : liste des exposants ou des producteurs publiée par la Ville, ou par les marchés eux-mêmes, puis photo utilisable.
+- Biocoop Bio Lune : téléphone et horaires à confirmer sur le site officiel du réseau Biocoop. **Déblocage** : fiche du magasin sur biocoop.fr avec horaires, puis photo libre de droits.
+
+**Fiches écartées pour doute sur une personne.** Une ligne du registre Agence Bio (personne physique, Fougères) : rien ne la concerne, aucune fiche n'a été ébauchée.
+
+**Constat, à consigner sans trancher.** Le classement recalculé ne sort pas de départements déjà « clos ou épuisés » dans les notes précédentes : chaque passe se heurte au même manque de sources actuelles par commune (exposants, photos). Il faudrait un critère écrit pour les départements épuisés, et une source de liste d'exposants par commune (annuaire régional récent, site de la Ville qui les publie).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
