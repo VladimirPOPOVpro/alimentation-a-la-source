@@ -63385,3 +63385,30 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Fiches écartées pour doute sur une personne.** Aucune cette passe.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 6 décembre 2026, passe de nuit (mode 2 : Nord (59) visé, Lambersart sondée, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucune en cours modifiée, aucun email à envoyer.
+
+**Secteur, règles 41 et 41.c.** Calcul sur 34 969 communes et 1 310 fiches, métropole seule (outre-mer écarté, règle 93). Déficit le plus élevé : Nord (59, ≈ 4,7), puis Haute-Garonne (31, ≈ 4,0). La passe précédente visait le 31 : la règle 41.c interdit de le reprendre, le Nord est donc permis.
+
+**Commune, règle 41.d.** Wattrelos, Marcq-en-Barœul et Cambrai ont déjà été sondées sans publication (passes précédentes) : on descend à la commune suivante la plus peuplée sans aucune fiche, Lambersart (27 090 habitants).
+
+**Ce qui a été lu.**
+- Registre Agence Bio, département 59, première page (100 opérateurs) : à Lambersart, un opérateur de préparation qui déclare la vente aux particuliers, et un autre (préparation, vente aux particuliers, restauration collective). Aucun n'est un point de vente de producteur identifié.
+- Recherche web (commune, marchés, circuit court) : les annuaires tiers ne donnent ni jour ni horaire de marché pour Lambersart ; les pages de la Ville consultées ne désignent pas de marché de producteurs.
+- Deux pistes associatives signalées par la Ville : un Jardin de Cocagne (paniers de légumes bio, distribution à des adhérents, pas un point de vente ouvert au public) et une AMAP « A Ma Pomme » annoncée par une lettre municipale de 2021, à confirmer.
+- Un traiteur bio-végétal avenue de Dunkerque, listé au nom de son enseigne : catégorie non vérifiée (traiteur, pas magasin bio), site et horaires non lus.
+
+**Pourquoi rien n'est publié.** Aucune commune ne rend cinq commerces de vente directe vérifiables à Lambersart : le Jardin de Cocagne n'est pas ouvert au public, l'AMAP repose sur une source de 2021, et le traiteur ne rentre pas dans les catégories du site. Une passe ne publie pas une zone partielle (règle 52). Aucune photo déposée, aucun fichier de données modifié.
+
+**Pistes non publiées** (Lambersart, Nord) :
+- AMAP « A Ma Pomme », antenne de Lambersart : **déblocage** : confirmation par l'AMAP ou par la Ville que la distribution est toujours active, avec son lieu et son jour.
+- Jardin de Cocagne de la Haute-Borne : **déblocage** : une source qui établisse une vente ouverte au public (et non seulement aux adhérents) ; à défaut, il ne rentre pas dans le site.
+- Traiteur avenue de Dunkerque : **écarté** pour sa catégorie (traiteur, non magasin bio ou producteur) ; ne se rouvre que si le commerce vend des produits de producteurs au comptoir.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe (un opérateur du registre porte un nom patronymique ; il n'a pas été retenu et n'est pas consigné).
+
+**Point d'arrêt.** Passe suivante : ne pas viser le Nord tant que la commune suivante n'a pas été sondée autrement que par le registre bio et les annuaires tiers. Le département suivant du classement (hors 31, région déjà visitée) est à retenir au prochain calcul de la règle 41. Constat : le goulot reste le critère de groupement (règles 96 et 127) : la recherche rend une ou deux pistes par commune, pas cinq.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
