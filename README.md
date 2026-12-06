@@ -63323,3 +63323,24 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Constat.** Comme aux passes précédentes d'aujourd'hui : la recherche rend une ou deux pistes par commune, pas cinq. Le goulot reste le critère de groupement (règles 96 et 127).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 6 décembre 2026, passe de fin de soirée (mode 2 : Haute-Garonne (31) visée, Saint-Gaudens sondée, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucune en cours modifiée, aucun email à envoyer.
+
+**Secteur, règle 41.c.** La passe précédente visait le Nord (59) : le Nord est exclu. La Réunion (974) reste en tête du déficit, écartée par la règle 93 (outre-mer). Haute-Garonne (31, déficit ≈ 4,0, 24 fiches) est donc le premier département éligible.
+
+**Commune.** Saint-Gaudens (12 139 habitants), la commune la plus peuplée du 31 après Muret, Plaisance-du-Touch, Balma, Castanet-Tolosan, Ramonville-Saint-Agne, Saint-Orens-de-Gameville, Fonsorbes et L'Union, toutes déjà sondées sans publication, et sans aucune fiche.
+
+**Ce qui a été lu.** Registre Agence Bio, département 31 (300 opérateurs, trois pages) : une seule entrée à Saint-Gaudens, un abattoir, qui ne vend pas au public. Recherche web : aucun jour de marché hebdomadaire confirmé par la commune ; les annuaires tiers ne donnent qu'une foire de Noël (11 et 12 décembre 2026) et un producteur situé hors ville. Le site de la mairie n'a pas été ouvert au-delà de la recherche.
+
+**Pourquoi rien n'est publié.** Aucun commerce vérifiable de vente directe à Saint-Gaudens : pas de cinq fiches, pas même une fiche solide. Rien n'est ajouté à `data/marchands.json` ; aucune photo n'est déposée.
+
+**Pistes non publiées** (anonymes) :
+- Haute-Garonne (31), Saint-Gaudens : marché de producteurs annoncé seulement lors de la foire de Noël ; **déblocage** : jour et lieu du marché hebdomadaire confirmés par la mairie ou l'office de tourisme.
+
+**Point d'arrêt.** Passe suivante : ne pas revenir sur le 31 (règle 41.c), le Nord reste exclu tant que le 31 n'a pas été éprouvé. Commune suivante par population, hors Haute-Garonne : à choisir selon la formule au prochain calcul. La question de fond, déjà consignée dans les passes précédentes (règles 96 et 127), reste le critère de groupement : la recherche rend une ou deux pistes par commune, pas cinq.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
