@@ -63267,3 +63267,39 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Fiches écartées pour doute sur une personne.** Aucune cette passe.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 6 décembre 2026, passe de 15 h 45 (mode 2 : Haute-Garonne (31), L'Union reprise, rien publié)
+
+**Backlog.** Aucune demande « nouvelle » (0). La demande en `en_cours` reste inchangée : doute sur une personne, rien publié, aucune réponse envoyée.
+
+**Secteur, règles 41 et 41.c.** Métropole seule (outre-mer écarté, règle 93). Nord (59) exclu : la passe de 14 h 45 l'a visité. Classement repris de la note de 14 h 45, non recalculé dans cette passe : Haute-Garonne (31, Occitanie, déficit ≈ 4,1) est le premier département admissible. Vingt-quatre fiches sont déjà dans le 31, dont plusieurs dans la métropole toulousaine.
+
+**Commune, règle 41.d.** Reprise de L'Union (12 638 habitants), sondée à la passe de soirée, selon son point d'arrêt.
+
+**Ce qui a été lu.**
+- Site officiel de la Ville (ville-lunion.fr, page marché de plein vent) : marché de plein vent le dimanche de 8h à 13h, rue du Vignemale, environ cent exposants, offre mixte (à décrire comme telle) ; marché bio le mercredi de 15h30 à 18h30, centre commercial des Acacias.
+- Géocodage BAN : 4 chemin de la Violette, score 0,96 ; « Centre commercial des Acacias » ne remonte que l'avenue des Acacias, score 0,53 (faible, à reprendre à une adresse précise).
+- Registre des entreprises : La Ferme des Violettes est en activité (code 47.11B, coordonnées concordantes avec la BAN).
+- Site de La Ferme des Violettes : le domaine lafermedesviolettes.fr est un domaine garé (hébergeur), il n'appartient plus au commerce. Il n'est pas inscrit.
+- Que Choisir et Au-Magasin décrivent La Ferme des Violettes comme magasin de producteurs ; un autre guide la classe comme boulangerie, avec des horaires non vérifiés. Sources contradictoires sur la nature du commerce : rien publié.
+- Toulouse (métropole) : Ferme Attitude et Le Recantou ne sont connus que par la carte Que Choisir (horaires et produits non lus, adresses multiples pour Ferme Attitude). Non vérifiés sur leur propre source.
+- Registre de l'Agence Bio pour le 31, première centaine d'opérateurs seulement : une entrée à L'Union (préparation, aucune vente aux particuliers) ; rien à retenir.
+
+**Pourquoi rien n'est publié.** Deux fiches solides à L'Union (marché bio et marché dominical, sources municipales) ; une troisième bloquée (La Ferme des Violettes : site absent, nature du commerce contradictoire, horaires non vérifiés) ; deux candidates de Toulouse non vérifiées. Cinq fiches groupées ne se forment pas (règles 52, 96 et 127). Aucune photo déposée, aucun fichier de données modifié.
+
+**Contradiction consignée (règle 5).** La Ferme des Violettes : boutique de producteurs (Que Choisir, Au-Magasin) contre boulangerie (MyBoulange) ; horaires publiés par un seul annuaire. Non tranchée, rien publié.
+
+**Pistes non publiées** (Haute-Garonne, L'Union et Toulouse Métropole) :
+- Marché bio du mercredi, centre commercial des Acacias : **déblocage** : adresse précise géocodée à la BAN (score 0,53 aujourd'hui) et photo honnête.
+- Marché de plein vent du dimanche, rue du Vignemale : **déblocage** : géocodage BAN de la rue, offre mixte décrite comme telle.
+- La Ferme des Violettes, 4 chemin de la Violette : **déblocage** : confirmation écrite par le commerce (nature, horaires, téléphone) ou page publiée par lui.
+- Ferme Attitude (Toulouse) : **déblocage** : page propre du réseau, horaires, et choix d'une seule adresse.
+- Le Recantou (Toulouse) : **déblocage** : site ou page du commerce avec horaires, entrée active au registre.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Points d'arrêt.** Haute-Garonne, L'Union : compléter le groupe de cinq par la métropole toulousaine (Ferme Attitude, Le Recantou ou une autre source vérifiée), puis reprendre les trois pistes de L'Union. La passe suivante ne vise pas l'Occitanie (règle 41.c).
+
+**Constat, sans trancher.** Sept passes aujourd'hui, aucune publication : chaque commune sondée rend une ou deux fiches solides et ne rend pas cinq. Le critère de groupement (règles 96 et 127) est donc le goulot, pas la recherche.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
