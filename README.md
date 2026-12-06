@@ -63220,3 +63220,32 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Pistes non publiées à Maubeuge.** Une ligne anonyme : exploitations en entreprise individuelle déclarées au registre bio, motif : nom de personne, écartées. Pas de reprise dans une passe suivante sans nouvelle source hors registre.
 
 **Point d'arrêt.** Le Nord ne peut pas être visé à la passe suivante (règle 41.c). La commune suivante par population serait Lambersart (27 090 habitants) ; elle n'a pas encore été sondée.
+
+## Passe autonome du 6 décembre 2026, passe de soirée (mode 2 : Haute-Garonne (31) visée, L'Union sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle » ; aucune demande en cours modifiée.
+
+**Secteur, règles 41 et 41.c.** Dénominateur métropole (34 969 communes, 66,2 millions d'habitants), 1 310 fiches comptées sur le code postal. Classement : Réunion (974) écartée par la règle 93 ; Nord (59) pris par la passe de midi ; Haute-Garonne (31, déficit ≈ 4,1) est le premier département admissible.
+
+**Commune, règle 41.d.** Les communes de plus de 10 000 habitants du 31 déjà sondées sont Muret, Plaisance-du-Touch, Balma, Castanet-Tolosan, Ramonville-Saint-Agne, Saint-Orens-de-Gameville, Fonsorbes et Saint-Gaudens. La plus peuplée sans fiche ni sondage est **L'Union** (12 638 habitants), dans Toulouse Métropole.
+
+**Ce qui a été lu.**
+- Site officiel de la Ville (ville-lunion.fr, page « marché de plein vent ») : un marché bio tous les mercredis de 15h30 à 18h30 au centre commercial des Acacias ; un marché de plein vent tous les dimanches de 8h à 13h, rues du Vignemale et du Pic du Midi, place San Biagio di Callalta, avec une centaine d'exposants et une offre qui n'est pas seulement alimentaire.
+- Que Choisir (carte des circuits courts) : La Ferme des Violettes, 4 chemin de la Violette, magasin de producteurs, horaires publiés, téléphone publié.
+- Registre des entreprises : La Ferme des Violettes est en activité (code 47.11B, commerce de détail alimentaire), adresse concordante.
+- Registre de l'Agence Bio pour le 31 (première centaine d'opérateurs) : aucun producteur de L'Union vendant aux particuliers, hormis un opérateur de préparation qui n'est pas un point de vente.
+- Géocodage BAN : Centre commercial des Acacias, score 0,53 (faible, à reprendre) ; 4 chemin de la Violette, score 0,96.
+
+**Pourquoi rien n'est publié.** Trois fiches solides à L'Union (marché bio, magasin de producteurs, marché de plein vent) : deux entières dans la commune, ce qui satisfait la règle 96, mais le groupe de cinq n'est pas complet. Il faut deux fiches vérifiées de plus dans Toulouse Métropole, et aucune n'a pu être vérifiée cette passe. Une zone de moins de cinq fiches ne se publie pas (règles 52 et 127). Aucune photo déposée.
+
+**Pistes non publiées, L'Union (31240), à reprendre au prochain passage sur le 31 :**
+- marché bio du mercredi (15h30-18h30, centre commercial des Acacias) : source officielle, à géocoder à une adresse plus précise ;
+- magasin de producteurs « La Ferme des Violettes » : source Que Choisir et registre concordants, téléphone à confirmer ; site du commerce non trouvé ;
+- marché de plein vent du dimanche (8h-13h) : offre mixte, à décrire honnêtement comme telle.
+- Piste métropole à vérifier : marché de Saint-Jean, place François Mitterrand, samedi 8h-13h, selon un agenda de Toulouse Métropole (événement daté de décembre 2026, à confirmer sur une source pérenne).
+
+**Fiches écartées pour doute sur une personne :** aucune.
+
+**Points d'arrêt.** Haute-Garonne, L'Union : reprendre par ces trois pistes et compléter le groupe par la métropole (Saint-Jean, Villeneuve-Tolosane). Les communes déjà sondées du 31 ne se rouvrent pas sans déblocage.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
