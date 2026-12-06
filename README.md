@@ -62990,3 +62990,28 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Constat, à consigner sans trancher.** Le registre Agence Bio ne rend qu'une fraction des commerces de vente directe d'un département (100 opérateurs sur 437 en 2A), et plusieurs entrées sont des personnes physiques. Ce constat déjà posé dans les passes précédentes reste sans réponse : la règle 41 n'a pas de critère de sortie par département.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 6 décembre 2026, passe de nuit (mode 2, Gironde (33) : Villenave-d'Ornon sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». La demande n° 13 (producteur, Var) reste `en_cours` : doute sur une personne, rien publié, aucune réponse envoyée.
+
+**Secteur, règles 41, 41.c, 52, 247 et 260.** Métropole seule, dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal). Classement brut recalculé : Nord (59), Haute-Garonne (31), Seine-Saint-Denis (93), Oise (60), Yvelines (78), Hérault (34), Loire (42) et les suivants sont clos ou épuisés dans les passes précédentes. Réserve 41.c : la passe précédente (fin de journée) visait la Corse-du-Sud, région exclue. Premier département ouvert : **Gironde (33, Nouvelle-Aquitaine)**, déficit ≈ 3,5, descente déjà engagée (Villenave-d'Ornon, commune la plus peuplée de la Gironde sans fiche).
+
+**Ce qui a été vérifié.**
+- Site officiel de la Ville de Villenave-d'Ornon, rubrique « Jours de marché » : trois marchés municipaux ou associatifs décrits avec jours et horaires — marché de Chambéry (tous les mercredis, 8h à 13h, route de Léognan, une dizaine de commerçants dont des producteurs locaux) ; marché nocturne du Bourg (tous les jeudis d'avril à mi-septembre, 17h à 22h, place Marc Dulout, saisonnier, mêle producteurs et artisans) ; marché des producteurs de la Ferme de Baugé (2e samedi du mois), dont la boutique est ouverte les mercredis et samedis (10h à 12h30 et 15h à 18h30). Le marché de Noël est ponctuel et n'est pas retenu.
+- Adresse de la Ferme de Baugé : **une seule source indépendante**, un extrait de moteur de recherche (11 rue Raoul Stonestreet). Pas de deuxième source lue sur le site de la ferme. Non publiée : une adresse à une seule source ne se publie pas.
+- Registre Agence Bio, département 33, première page (100 opérateurs) : deux opérateurs à Villenave-d'Ornon, tous deux sans vente aux particuliers. Rien à retenir.
+
+**Pourquoi rien n'est publié.** Villenave-d'Ornon rend deux points solides (marché de Chambéry et marché nocturne du Bourg, tous deux sur le site de la Ville) et un troisième dont l'adresse reste à une seule source. La règle 52 impose de compléter jusqu'à quatre points sur une commune limitrophe de même intercommunalité, et de ne descendre à la commune suivante qu'en dessous de quatre. Les deux points solides ne sont pas publiés seuls : une fiche de marché sans les commerces qui le composent rend une carte creuse. Une fiche isolée ne se publie pas. Décision : rien n'est publié cette passe.
+
+**Pistes non publiées** (Gironde, Villenave-d'Ornon) :
+- marché de Chambéry (mercredi 8h-13h, route de Léognan) : source municipale vérifiée. **Déblocage** : publier avec les deux autres points de la zone.
+- marché nocturne du Bourg (jeudi 17h-22h, avril à mi-septembre) : source municipale vérifiée, saisonnier. **Déblocage** : idem.
+- Ferme de Baugé (marché du 2e samedi, boutique mercredi et samedi) : source municipale vérifiée pour les horaires ; adresse à une seule source. **Déblocage** : adresse confirmée par le site de la ferme ou par la Ville.
+- Agence Bio, Villenave-d'Ornon : deux opérateurs, sans vente aux particuliers. Écartés, sans nom.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Constat, à consigner sans trancher.** Les passes du 6 décembre ont épuisé le classement sans publication ; la règle 41 ne donne toujours pas de critère de sortie par département, et la règle 52 ne dit pas ce qu'on fait d'une commune qui rend deux points solides sur trois. Point d'arrêt pour la passe suivante : compléter Villenave-d'Ornon par une commune limitrophe de la même intercommunalité (Bègles, Talence, Floirac sont déjà pourvues en fiches ; Villenave est à compléter sur la base de la règle 52), ou descendre si le ratio ne remonte pas.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
