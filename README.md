@@ -63412,3 +63412,24 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas viser le Nord tant que la commune suivante n'a pas été sondée autrement que par le registre bio et les annuaires tiers. Le département suivant du classement (hors 31, région déjà visitée) est à retenir au prochain calcul de la règle 41. Constat : le goulot reste le critère de groupement (règles 96 et 127) : la recherche rend une ou deux pistes par commune, pas cinq.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 6 décembre 2026, passe de jour (mode 2 : Finistère (29) relu, Concarneau sondée au registre, rien publié)
+
+**Backlog.** Vide : aucune demande « nouvelle », aucune en cours modifiée, aucun email à envoyer.
+
+**Secteur, règles 41 et 41.c.** Métropole seule, dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal, 2A et 2B séparés). Réserve 41.c : la passe précédente visait le Nord (59, Hauts-de-France), région exclue cette passe, ainsi que l'Oise (60). Premier département ouvert du classement : Gironde et Finistère restent ouverts ; le Finistère (29) est retenu parce que sa descente est déjà engagée (règle 247).
+
+**Commune.** Landerneau (29800) reste le point d'arrêt indiqué par les passes précédentes. Cette passe relit aussi Concarneau (29, déjà sondée), au registre Agence Bio du Finistère (2 100 opérateurs, vingt pages lues) : plusieurs opérateurs domiciliés à Concarneau déclarent la vente aux particuliers, dont un producteur de légumes, d'aromates et de fruits en vente directe. Aucun n'a de site ni d'enseigne vérifiés cette passe, et la plupart sont des boulangeries, des confiseurs, des torréfacteurs ou des grossistes.
+
+**Ce qui manque pour publier.** Aucune commune du Finistère ne rend cinq points vérifiables cette passe. Une passe ne publie pas une zone partielle (règle 52).
+
+**Pistes non publiées** (Finistère, anonymes) :
+- Concarneau, producteur de légumes, d'aromates et de fruits en vente directe (registre Agence Bio) : **déblocage** : site ou point de vente publié par le producteur, avec une source indépendante.
+- Concarneau, halles et Biocoop : voir passes précédentes ; **déblocage** inchangé (horaires confirmés par la Ville ou l'enseigne).
+- Landerneau : **déblocage** inchangé (voir passes précédentes).
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Point d'arrêt.** Passe suivante : Landerneau reste la commune de référence du Finistère (règle 247). Si la descente ne rend toujours pas cinq points, consigner la fin de la descente dans la règle 41.c et passer au département suivant du classement hors Hauts-de-France.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
