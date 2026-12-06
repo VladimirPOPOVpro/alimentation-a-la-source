@@ -63138,3 +63138,27 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Constat, à consigner sans trancher.** Le classement recalculé ne sort pas des départements déjà sondés, et la descente par population tombe encore sur des communes sans source d'exposants ni d'horaires officiels. Il faudrait une source de producteurs par commune, et un critère écrit pour les départements épuisés.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 6 décembre 2026, passe de soirée (mode 2 : Seine-Saint-Denis (93) visée, Aulnay-sous-Bois sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle ». La demande n° 13 reste `en_cours` (enseigne réduite à un prénom, contact privé) : non traitée, aucun message envoyé.
+
+**Secteur, règles 41, 41.c et 41.d.** Métropole seule, dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal). Réserve 41.c : la passe précédente (Gironde, Nouvelle-Aquitaine) exclut la région 75. Le classement hors Nouvelle-Aquitaine place la Seine-Saint-Denis (93) en tête des départements non sondés aujourd'hui, à déficit ≈ 3,4. Commune retenue, règle 41.d : la plus peuplée du 93 sans aucune fiche au code postal, **Aulnay-sous-Bois** (87 599 habitants, 93600).
+
+**Ce qui a été lu.**
+- Registre Agence Bio, département 93 (451 opérateurs, cinq pages de cent). À Aulnay : une dizaine d'opérateurs, pour l'essentiel des grossistes, distributeurs, logisticiens et hypermarchés certifiés bio, écartés par MODERATION.md. Deux entrées au nom de personnes physiques, écartées pour doute sur une personne : elles ne se rouvrent pas. Aucun producteur en vente directe identifié dans la commune.
+- Recherche web : un marché de la Gare (boulevard Gallieni) présenté comme accueillant une dizaine de producteurs venus de Seine-et-Marne ; aucun jour ni horaire trouvé dans les sources lues. Une enseigne de magasin bio, La Vie Claire, avenue Dumont : adresse et téléphone par un annuaire, horaires non fiables (les horaires trouvés concernent un autre magasin). Naturalia, route de Bondy : adresse seule, horaires non lus.
+- Le site officiel de la Ville n'a pas été relu dans cette passe.
+
+**Pourquoi rien n'est publié.** Aucune fiche ne réunit une source indépendante et des horaires vérifiés ; aucun producteur n'est identifié à Aulnay ; cinq fiches groupées n'ont donc pas pu être constituées (règle 52). Aucune photo n'a été recherchée, aucun géocodage BAN lancé.
+
+**Pistes non publiées** (Seine-Saint-Denis, Aulnay-sous-Bois) :
+- Marché de la Gare : **déblocage** : jour, horaires et liste des producteurs publiés par la Ville ou par le marché.
+- La Vie Claire, avenue Dumont : **déblocage** : horaires et site publiés par l'enseigne.
+- Naturalia, route de Bondy : **déblocage** : fiche de l'enseigne et horaires publiés par le magasin.
+
+**Fiches écartées pour doute sur une personne.** Deux (Aulnay-sous-Bois, entrées du registre au nom de personnes physiques) : ne se rouvrent pas.
+
+**Constat.** Le classement par déficit ramène sans cesse vers des communes sans annuaire de producteurs fiable. Point d'arrêt pour la passe suivante : lire le site de la Ville d'Aulnay-sous-Bois (marchés) avant de conclure ; si rien n'y figure, descendre à la commune suivante du 93 par population sans fiche (Drancy, Noisy-le-Grand ou Le Blanc-Mesnil) et appliquer la même vérification.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
