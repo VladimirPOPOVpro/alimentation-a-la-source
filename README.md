@@ -63610,3 +63610,25 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Aulnay-sous-Bois reste la commune de référence du 93. Relire le site officiel de la Ville pour les marchés, puis descendre à Noisy-le-Grand (72 978 habitants) ou Drancy (72 390 habitants), sans fiche à ce jour. Si la réserve de région le permet, le Nord reste le plus fort déficit métropolitain.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 7 décembre 2026, passe planifiée de fin de matinée (mode 2 : Nord (59) reprise, Wasquehal sondée, rien publié)
+
+**Backlog.** 0 demande « nouvelle ». La demande en cours n° 13 (Var) reste `en_cours`, doute sur une personne : rien publié, aucun email.
+
+**Secteur, règles 41 et 41.c.** Métropole seule (outre-mer exclu : le build refuse les coordonnées hors métropole). Dénominateur national, 34 969 communes, 1 310 fiches. Déficit le plus fort : Nord (59). La passe précédente visait la Seine-Saint-Denis (93), donc la réserve de région ne bloque pas le Nord.
+
+**Commune, règle 41.d.** Wattrelos, Marcq-en-Barœul, Cambrai, Lambersart et Armentières sont déjà consignées sans fiche (passes précédentes). Cette passe retient Wasquehal (20 726 habitants), commune suivante sans fiche dans le Nord.
+
+**Ce qui a été lu.** Registre Agence Bio, Nord, pagination complète (1 802 opérateurs). Sept entrées à Wasquehal : une grande surface, des distributeurs ou sociétés sans point de vente, un établissement de services. Aucun producteur ni point de vente en circuit court identifiable à Wasquehal. Les communes voisines Villeneuve-d'Ascq et Tourcoing ont déjà une fiche ou ne rendent pas cinq commerces.
+
+**Pourquoi rien n'est publié.** Wasquehal ne rend pas cinq commerces vérifiables. Une passe ne publie pas une zone partielle (règle 52).
+
+**Pistes non publiées** (anonymes) :
+- Nord, Wasquehal : aucune piste vérifiée. À reprendre sur le site officiel de la Ville (marchés) et l'annuaire Bienvenue à la Ferme.
+- Nord, Villeneuve-d'Ascq : une ferme en vente directe et un jardin partagé apparaissent au registre Agence Bio ; à vérifier sur leur propre site avant toute fiche, si la commune est rouverte.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe ; une entrée du registre en entreprise individuelle à Wasquehal, non reprise.
+
+**Point d'arrêt.** Le Nord est épuisé au-delà de Wattrelos et Wasquehal à ce niveau de vérification. Passe suivante : ne pas revenir au Nord avant une source nouvelle (liste d'exposants d'un marché, annuaire Bienvenue à la Ferme du département).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
