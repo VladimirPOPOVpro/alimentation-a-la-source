@@ -63888,3 +63888,22 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Roanne sondée et comptée à trois fiches au plus ; la borne de la règle 247 est atteinte sur Roanne, donc la descente de la Loire passe à la commune suivante par population sans fiche : Montbrison (16 123 habitants), puis Rive-de-Gier (15 242), en lisant le registre et les sites officiels de ces communes. Si la Loire n'y rend pas cinq fiches vérifiées, passer au rang suivant du classement (60 est exclu par la réserve, donc 14 Calvados ou 73 Savoie, à égalité à 3,5).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 7 décembre 2026, passe de fin de nuit (mode 2 : Savoie (73) sondée, Aix-les-Bains relue au registre, rien publié)
+**Classement, règles 41 et 247.** Métropole seule. La passe précédente visait la Loire (42) : elle est exclue pour cette passe (même région deux passes de suite). Le Nord (59, déficit 4,69) reste en tête de la formule, mais le département est fermé par la règle 247 : plusieurs passes du jour y ont éprouvé plus de douze communes sans succès. La Haute-Garonne (31), l'Oise (60) et la Seine-Saint-Denis (93) ont été sondées aujourd'hui sans succès. Retenu : la Savoie (73, déficit 3,52), premier département de la série encore non sondé.
+
+**Commune, règle 41.d.** Aix-les-Bains, la plus peuplée de la Savoie sans fiche (Chambéry en compte cinq).
+
+**Ce qui a été lu.** Registre Agence Bio pour le 73, toutes les pages (844 opérateurs). Pour Aix-les-Bains, le registre ne donne que des grandes surfaces, écartées par `MODERATION.md`. Aucun magasin bio indépendant, producteur ou marché n'en ressort. Les sites officiels de la commune et de l'office de tourisme n'ont pas été consultés faute de temps dans cette passe.
+
+**Pourquoi rien n'est publié.** Aucune commune de la Savoie ne rend à ce stade cinq commerces vérifiables.
+
+**Demande en attente.** Une demande de type ajout (producteur, commune du Var) reste au statut `en_cours`. Son nom d'enseigne et son contact pourraient désigner une personne privée : rien n'est publié, aucun message n'est envoyé.
+
+**Pistes non publiées** (anonymes) : Aix-les-Bains, grandes surfaces au registre, écartées ; Chambéry, une boutique de terroir au registre, sans source web ; une ferme en vente directe à Gresy-sur-Aix, nom patronymique d'un exploitant, écartée pour doute sur une personne.
+
+**Fiches écartées pour doute sur une personne.** Une (Gresy-sur-Aix, registre Agence Bio), sans nom.
+
+**Point d'arrêt.** Passe suivante : Savoie reprise à Aix-les-Bains, en lisant le site de la commune et l'office de tourisme ; si la commune ne rend pas cinq fiches vérifiées, passer au Calvados (14, déficit 3,48), premier département ouvert après la Savoie.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
