@@ -63954,3 +63954,26 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Oise : quatre communes éprouvées au total (Creil, Crépy-en-Valois, Senlis, Nogent-sur-Oise), dans la borne de douze de la règle 247. Passe suivante : Oise reprise uniquement avec une source nouvelle (site de la mairie de Senlis pour le marché, annuaire Inter AMAP). Si la zone ne se forme pas, descendre à Noyon (12 971 habitants) ; sinon la règle 247 change de département.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 7 décembre 2026, passe de nuit (mode 2 : Nord (59) visé, Le Quesnoy sondée, rien publié)
+
+**Secteur, règles 41 et 41.c.** Métropole seule, outre-mer exclu. Dernière passe : Oise (60), donc la réserve de région ne bloque pas le Nord. Déficit ≈ 4,7 sur 1 310 fiches comptées sur le code postal ; population `geo.api.gouv.fr`, 34 969 communes.
+
+**Commune, règle 41.d.** Les communes du 59 les plus peuplées sans fiche ont déjà été sondées (Wattrelos, Marcq-en-Barœul, Cambrai, Lambersart, Armentières, Maubeuge, La Madeleine, Croix, Mons-en-Barœul, Denain, Halluin, Wasquehal, Coudekerque-Branche). Retenue cette passe : Le Quesnoy (≈ 4 900 habitants), sans fiche et jamais sondée.
+
+**Ce qui a été lu.** Registre de l'Agence Bio, Nord, 1 802 opérateurs parcourus sur leurs dix-huit pages. Au Quesnoy, une dizaine d'opérateurs ; la plupart sont des grandes surfaces, un lycée agricole, des exploitations en entreprise individuelle (nom de personne, écartés) ou des grossistes.
+
+**Vérifié au registre et au géocodage.**
+- Un pressoir bio, entité active au registre, adresse rendue par la BAN avec un score de 0,96. Une seule source indépendante, ses propres pages ; pas encore assez pour une fiche.
+- Une pépinière de fruitiers à vente directe : entité active au registre sous le nom d'un exploitant, siège au Quesnoy, adresse rendue par la BAN. Site à ouvrir avant toute inscription.
+- Un verger à vente directe : entité active au registre, mais siège déclaré à la commune voisine (Saulzoir) alors que la BAN place l'adresse au Quesnoy. Contradiction entre sources, consignée ici, rien publié (règle 5 et règle 10).
+
+**Pourquoi rien n'est publié.** Le Quesnoy ne rend que trois points possibles, dont une contradiction de commune ; aucun n'est publiable seul, et le groupement de cinq fiches n'est pas atteint. Aucune photo déposée. Aucune donnée personnelle reprise : les exploitants en entreprise individuelle restent anonymes.
+
+**Pistes non publiées** (anonymes) : Nord (59), Le Quesnoy, pressoir bio, une fiche possible en attente de quatre autres commerces ; Nord (59), Le Quesnoy, verger à vente directe, commune contradictoire au registre ; Nord (59), Le Quesnoy, pépinière à vente directe, site à ouvrir ; Nord (59), Le Quesnoy, deux exploitations en entreprise individuelle (nom de personne), écartées.
+
+**Fiches écartées pour doute sur une personne.** Deux, au Quesnoy (exploitations en entreprise individuelle, nom de personne au registre ; une seconde écartée pour l'homonymie avec une personne publique).
+
+**Point d'arrêt.** Passe suivante : ne pas revenir au 59 sans source nouvelle hors registre pour Le Quesnoy ; descendre à une commune sans fiche du Nord ou changer de département selon la réserve de la règle 41.c. Ouvrir le site de la pépinière et demander la page de la mairie du Quesnoy sur les marchés.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
