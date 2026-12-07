@@ -64000,3 +64000,26 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas revenir au 59 sans source nouvelle hors registre pour Le Quesnoy ; descendre à une commune sans fiche du Nord ou changer de département selon la réserve de la règle 41.c. Ouvrir le site de la pépinière et demander la page de la mairie du Quesnoy sur les marchés.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 8 décembre 2026, passe de nuit (mode 2 : Oise (60) reprise, Noyon sondée au registre, rien publié)
+
+**Classement, règles 41, 41.c et 247.** Métropole seule, outre-mer exclu (règle 93). Dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal). La passe précédente visait la Haute-Garonne (Occitanie) : la région est exclue pour cette passe. Le Nord (59, déficit 4,69) reste en tête de la formule mais le département est fermé par la règle 247. Retenu : Oise (60, Hauts-de-France, déficit 3,77), premier département ouvert du classement.
+
+**Commune, règle 41.d.** Creil, Crépy-en-Valois, Senlis et Nogent-sur-Oise ont déjà été sondées ; Beauvais, Compiègne, Clermont, Chantilly et Pont-Sainte-Maxence portent déjà des fiches ou ont été écartées. Retenue : Noyon (12 971 habitants), prochaine commune de la descente désignée par la passe précédente.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, Oise, première page (100 opérateurs) filtrée sur Noyon : deux entrées, aucune déclarant la vente aux particuliers (vente aux professionnels seulement).
+- Registre Agence Bio, Oise, première page, filtrée sur Compiègne et Margny-lès-Compiègne : deux entrées déclarant la vente aux particuliers, dont l'une est une boutique bio de la zone ; aucune source web lue à cette passe, donc non instruite. Une seule source de registre ne suffit pas pour une fiche (règle 2).
+
+**Pourquoi rien n'est publié.** Noyon ne rend aucun commerce ouvert aux particuliers au registre. Le groupement de cinq fiches n'est atteint dans aucune commune de l'Oise éprouvée (cinq communes désormais : Creil, Crépy-en-Valois, Senlis, Nogent-sur-Oise, Noyon). Une fiche isolée n'est pas versée (règle 52).
+
+**Pistes non publiées** (anonymes, Oise) :
+- Margny-lès-Compiègne, boutique bio déclarant la vente aux particuliers au registre : à instruire (site de l'enseigne, horaires, produits) ; **déblocage** : une source web indépendante.
+- Compiègne, boutique de thés déclarant la vente aux particuliers au registre : hors sujet probable (vente de produits secs, pas de circuit court établi) ; non instruite.
+- Senlis, marché hebdomadaire : jour toujours contradictoire (règle 5) ; **déblocage** : mairie ou office de tourisme.
+
+**Fiches écartées pour doute sur une personne.** Aucune dans cette passe.
+
+**Point d'arrêt.** Oise : cinq communes éprouvées, dans la borne de douze de la règle 247 ; la zone ne se forme pas. Passe suivante : changer de région (règle 41.c, la passe précédente était l'Occitanie). Candidat selon le classement : Calvados (14, déficit 3,48), désigné par la note de la passe Savoie. Le Calvados n'a encore aucune fiche publiée, et Caen a déjà été sondée (voir « Pistes non publiées à Caen »), donc la commune sera recalculée par la règle 41.d.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
