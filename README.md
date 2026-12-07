@@ -63927,3 +63927,30 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Mantes-la-Jolie reprise en lisant le site officiel de la commune (rubrique marchés) et la fiche du magasin bio sur le site de l'enseigne ; si la commune ne rend pas cinq fiches vérifiées, descendre à Poissy (40 983 habitants) ou Conflans-Sainte-Honorine (36 958), puis changer de région à la passe suivante, la règle 41.c s'appliquant.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 7 décembre 2026, passe de fin de nuit (mode 2 : Oise (60) reprise, Senlis et Nogent-sur-Oise sondées, rien publié)
+
+**Classement, règles 41, 41.c et 247.** Métropole seule, dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal). La passe précédente visait les Yvelines (Île-de-France) : la région est exclue pour cette passe. Nord (59) et Haute-Garonne (31) sont épuisés par la règle 247. Retenu : Oise (60, Hauts-de-France), déficit ≈ 3,8, premier département ouvert du classement.
+
+**Commune, règle 41.d.** Creil et Crépy-en-Valois ont déjà été sondées sans publication (passe de l'Oise). Communes suivantes par population sans fiche : Nogent-sur-Oise (21 907 habitants), puis Senlis (15 157 habitants). Senlis a été lue en premier, Nogent ensuite ; les deux ont été sondées dans la même passe.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, Oise, première page (100 opérateurs) filtrée sur les communes ciblées : à Senlis, un seul opérateur déclare la vente aux particuliers ; les autres entrées sont des grossistes ou des transformateurs sans vente au public ; à Nogent-sur-Oise, aucune entrée.
+- Recherche web sur Senlis : l'office de tourisme Chantilly-Senlis indique un marché le mercredi et le samedi matin, place Omer Vallon ; l'annuaire Jours-de-marché.fr ne donne qu'un seul jour, sans le préciser. Contradiction consignée (règle 5) : le marché n'est pas publié tant que le jour n'est pas confirmé. La liste de producteurs du Parc naturel Oise – Pays de France date de 2019 et renvoie à une carte interactive pour les horaires.
+- Recherche web sur Nogent-sur-Oise : aucune AMAP ni aucun magasin de producteurs dans la commune ; l'annuaire participatif mentionne deux marchés sans jour ni part de producteurs locaux.
+
+**Pourquoi rien n'est publié.** Aucune des deux communes ne rend cinq commerces vérifiables : un seul point de vente en registre à Senlis, dont le nom n'est pas établi par les sources lues, des marchés aux jours contradictoires, et aucun point de vente identifié à Nogent. Une fiche isolée n'est pas versée (règle du groupement, règle 52).
+
+**Pistes non publiées** (anonymes, Oise) :
+- Senlis, marché hebdomadaire : jour à confirmer (mercredi et samedi selon l'office, un seul jour selon l'annuaire). **Déblocage** : confirmation par la mairie ou l'office.
+- Senlis, vente à la ferme (liste du Parc, 2019) : fiches non instruites, horaires absents. **Déblocage** : fiches vérifiées auprès des producteurs.
+- Senlis, opérateur Agence Bio déclarant la vente aux particuliers : non instruit, à reprendre sur le registre complet de l'entreprise avant toute fiche.
+- Nogent-sur-Oise, deux marchés enregistrés sans jour : **déblocage** : site de la mairie ou affiche de la commune.
+- Ferme de Folemprise (Rousseloy, à environ 5,4 km de Nogent) : hors commune, non instruite.
+- Graine d'Amap (AMAP du bassin creillois, Creil) : source de 2021, à reprendre sur l'annuaire Inter AMAP de l'Oise.
+
+**Fiches écartées pour doute sur une personne.** Aucune dans cette passe.
+
+**Point d'arrêt.** Oise : quatre communes éprouvées au total (Creil, Crépy-en-Valois, Senlis, Nogent-sur-Oise), dans la borne de douze de la règle 247. Passe suivante : Oise reprise uniquement avec une source nouvelle (site de la mairie de Senlis pour le marché, annuaire Inter AMAP). Si la zone ne se forme pas, descendre à Noyon (12 971 habitants) ; sinon la règle 247 change de département.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
