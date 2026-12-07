@@ -63866,3 +63866,25 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : lire les pages 2 à 18 du registre Agence Bio pour le 59 et filtrer sur les communes sans fiche ; si aucune commune ne rend cinq commerces, descendre à Coudekerque-Branche ou Wasquehal, puis changer de département (Seine-Saint-Denis 93 ou Oise 60) au lieu de revenir à Denain ou Halluin sans source officielle.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 7 décembre 2026, passe de nuit (mode 2 : Loire (42) reprise à Roanne, rien publié)
+**Classement, règles 41, 41.c et 247.** Métropole seule, dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal). La dernière passe visait le Nord (59), Hauts-de-France : la réserve de région écarte donc les Hauts-de-France, dont l'Oise (60, déficit 3,8). Le 31 a déjà atteint sa borne de douze communes éprouvées (règle 247). Au rang suivant, la Loire (42, déficit 3,7) est admissible. La Seine-Saint-Denis (93, déficit 3,4), indiquée comme passe suivante par la note du 31, ne vient qu'après la Loire dans la formule : on suit la formule, pas la note. La Loire reprend à Roanne, point d'arrêt de la passe du 6 décembre.
+
+**Commune, règle 41.d.** Roanne (35 409 habitants), la plus peuplée de la Loire sans fiche. Saint-Étienne (5 fiches) et Saint-Chamond (1) en ont déjà.
+
+**Ce qui a été lu.** Registre Agence Bio pour le 42, toutes les pages (1 414 opérateurs, 34 à Roanne), ce qui règle le point d'arrêt de la passe du 6 décembre. Sur ces 34 entrées : une majorité de grossistes, de logisticiens, de grandes surfaces et d'entrées sans vente au public. Sources web :
+- **Marché de la place du Marché** (mardi et vendredi) : Loire Tourisme donne 8 h à 12 h 30, Jours-de-Marché donne 8 h à 13 h. Contradiction d'horaires, à consigner ; la source officielle de la Ville (roanne.fr) ne répond pas depuis cet environnement.
+- **Marché des producteurs fermiers** : Loire Tourisme, « © ville de Roanne », ne donne que les 12-13 et 19-20 décembre 2026, avec la mention « horaires non sécurisés ». C'est un événement de fin d'année, pas un commerce permanent : écarté.
+- **Bio Cultura** : le registre donne deux adresses (rue de Bapaume et place d'Elbeuf). Une brochure de 2022 donne la place d'Elbeuf, avec des horaires anciens. Aucune source actuelle du commerce.
+- **Justacoté** (répertoire bio) : fermé à la lecture automatique (protection anti-robot), non lu.
+- **Recherche web** : aucune source indépendante trouvée pour la Petite Maison du Bio (rue des Minimes) ni pour la ferme en vente directe du registre.
+
+**Pourquoi rien n'est publié.** Roanne ne rend qu'un marché vérifiable à deux horaires contradictoires, et aucune autre fiche avec deux sources. Une fiche isolée n'est pas versée, conformément à la règle du groupement (cinq fiches sur une même commune).
+
+**Pistes non publiées à Roanne** (anonymes) : marché de la place du Marché, sourcé, horaires contradictoires, à publier avec les autres fiches de la commune si elles arrivent ; magasin bio du centre-ville (la Petite Maison du Bio), registre seul, pas de source web ; Bio Cultura, deux adresses au registre, source actuelle à trouver ; une ferme en vente directe, registre seul ; une entreprise de miel dont l'enseigne porte un prénom, écartée pour doute sur une personne.
+
+**Fiches écartées pour doute sur une personne.** Une (Roanne, registre Agence Bio), sans nom.
+
+**Point d'arrêt.** Passe suivante : Roanne sondée et comptée à trois fiches au plus ; la borne de la règle 247 est atteinte sur Roanne, donc la descente de la Loire passe à la commune suivante par population sans fiche : Montbrison (16 123 habitants), puis Rive-de-Gier (15 242), en lisant le registre et les sites officiels de ces communes. Si la Loire n'y rend pas cinq fiches vérifiées, passer au rang suivant du classement (60 est exclu par la réserve, donc 14 Calvados ou 73 Savoie, à égalité à 3,5).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
