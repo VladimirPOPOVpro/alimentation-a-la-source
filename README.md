@@ -63654,3 +63654,26 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas reprendre le registre Agence Bio du 93 (épuisé à ce niveau de vérification). Sources nouvelles à essayer : site officiel de la Ville de Noisy-le-Grand (marchés), puis annuaire Bienvenue à la Ferme. Si le 93 reste sans cinq fiches, la descente suit à Drancy, sans fiche à ce jour.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 7 décembre 2026, passe automatisée (mode 2 : Corse-du-Sud (2A) : Ajaccio relue, rien publié)
+
+**Backlog.** 0 demande « nouvelle », 1 en cours (n° 13, Var) inchangée : doute sur une personne, rien publié, aucun email envoyé.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule, dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal). Les outre-mer (974 et autres) sortent du calcul : le build refuse les coordonnées hors métropole. Déficit métropolitain le plus fort : Nord (59), mais visé il y a deux passes et déjà épuisé au niveau de vérification exigé. La passe précédente visait Seine-Saint-Denis (93), donc la réserve de région écarte l'Île-de-France. Retenu : Corse-du-Sud (2A), sans aucune fiche publiée.
+
+**Commune, règle 41.d.** Ajaccio (76 320 habitants), plus grande commune du 2A, déjà sondée en octobre, novembre et décembre. Relue cette passe :
+- Registre Agence Bio, Corse-du-Sud, 100 opérateurs lus : pas d'exploitation ni de commerce de vente directe identifiable à Ajaccio dans la page lue.
+- Office de tourisme d'Ajaccio : la fiche du magasin de producteurs du quartier Saint-Joseph est accessible et cite le commerce comme magasin de producteurs, ouvert depuis 2022, circuit court. C'est une seconde source indépendante (la première était l'annuaire Que Choisir). Les horaires du répertoire et le téléphone restent à confirmer auprès du commerce : le fait, lui, est acquis, les horaires ne le sont pas.
+- Marché des producteurs de la place Campinchi : la Ville l'annonce (mercredi et samedi, 7 h – 13 h) ; un autre annuaire donne un autre jour et un autre lieu pour le marché des producteurs de Pays (place Foch). Contradiction non tranchée : aucune fiche de marché publiée.
+
+**Pourquoi rien n'est publié.** Une seule fiche de commerce vérifiée à Ajaccio ne fait pas une zone : Ajaccio ne rend pas cinq commerces vérifiables. Une passe ne publie pas une zone partielle (règle 52). Le fait acquis est consigné ci-dessous pour la prochaine passe sur la commune.
+
+**Pistes non publiées** (anonymes) :
+- Corse-du-Sud, Ajaccio, magasin de producteurs du quartier Saint-Joseph : entreprise (enseigne), deux sources indépendantes concordantes sur le lieu et le type de commerce ; horaires et téléphone à confirmer auprès du commerce. **Déblocage** : horaires confirmés par le commerce ou par la Ville, et deux autres fiches vérifiées dans la commune.
+- Corse-du-Sud, Ajaccio, marchés de producteurs (place Campinchi, place Foch) : jours et lieux contradictoires entre la Ville et les annuaires. **Déblocage** : page « marchés » de la Ville qui tranche le jour et le lieu.
+
+**Fiches écartées pour doute sur une personne.** Deux entrées du registre Agence Bio à Ajaccio, en entreprise individuelle, dont le nom est celui d'une personne physique : ni nommées, ni reprises.
+
+**Point d'arrêt.** Passe suivante : ne pas revenir au registre Agence Bio d'Ajaccio. Chercher deux autres commerces de vente directe sur la commune (site de la Ville, office de tourisme, Bienvenue à la Ferme) ; si Ajaccio reste sous cinq, descente à Propriano (sondée), puis Sartène par la même méthode.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
