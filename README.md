@@ -63721,3 +63721,29 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas revenir à Wattrelos sur les mêmes sources. Descente de la règle 41.d à une commune du Nord non encore sondée (Marcq-en-Barœul et Cambrai sont déjà consignées) ; sinon, la passe note le même constat.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+### Passe autonome du 7 décembre 2026 (Haute-Garonne (31) visée, Plaisance-du-Touch sondée) : aucune publication
+
+**Backlog.** Aucune demande « nouvelle » ; une demande déjà en cours, inchangée. Mode 2 : enrichissement de la couverture.
+
+**Classement, règle 41.** Outre-mer écarté (le validateur ne rend que la métropole). Région Hauts-de-France exclue (passe précédente : Nord). Retenu : Haute-Garonne (31), déficit 3,96 sur les 1 310 fiches comptées sur le code postal.
+
+**Commune, règle 41.d.** Commune la plus peuplée du 31 sans fiche : Muret (26 079 habitants), sondée une nouvelle fois sans source ni registre utilisables. Descente à Plaisance-du-Touch (21 079 habitants), comme prévu au point d'arrêt précédent.
+
+- Registre Agence Bio (500 opérateurs lus sur le 31) : à Plaisance-du-Touch, un magasin bio du réseau Biocoop, un domaine en vente directe, et plusieurs entrées non commerciales ou de gros, dont une boulangerie certifiée en 2021 et arrêtée depuis.
+- Magasin bio Biocoop, avenue des Pyrénées : site du magasin, horaires publiés (lundi 9h - 19h30 sur le site du magasin), téléphone public, registre Agence Bio (distribution, certification engagée en 2026). Sourcé et vérifiable.
+- Domaine en vente directe, chemin des Bastards : site du domaine, marché paysan le vendredi de 15h à 19h, adresse et accès publiés. Sourcé et vérifiable. Le nom du responsable figure sur le site : il n'est pas repris. Le téléphone publié sur le site est un numéro de portable, non repris ici.
+- Marché de plein vent, place Bombail : page officielle de la Ville, jeudi et samedi de 8h à 12h45. Liste des exposants et produits non publiée : sans liste d'exposants ni de produits relevés, rien n'est publié.
+- Magasin bio d'enseigne de centre commercial (centre Bernardet) : adresse publique, horaires non publiés par une source officielle ; rien n'est publié.
+- Ferme de vente directe, sur une route de Bordeneuve : une entrée INSEE active, pas d'enseigne ni de site relié ; rien n'est publié.
+- Point de retrait d'un réseau de paniers en circuit court : aucune source ne confirme un point à Plaisance-du-Touch ; rien n'est publié.
+
+**Pourquoi rien n'est publié.** Plaisance-du-Touch rend deux fiches vérifiables (le magasin bio et le domaine), pas cinq. La règle du groupement (cinq fiches sur une même commune) n'est donc pas remplie, et aucune fiche isolée n'est versée.
+
+**Pistes non publiées** (anonymes) : Plaisance-du-Touch, magasin bio réseau, sourcé, à publier dès que trois autres fiches de la commune le seront ; Plaisance-du-Touch, domaine en vente directe, sourcé, même condition ; Plaisance-du-Touch, marché de plein vent, exposants non relevés ; Plaisance-du-Touch, magasin de centre commercial, horaires non confirmés ; Plaisance-du-Touch, ferme en vente directe, aucune enseigne ni site ; Plaisance-du-Touch, point de retrait en circuit court, non confirmé.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Point d'arrêt.** Passe suivante : Plaisance-du-Touch à reprendre avec les trois fiches manquantes (une ferme en vente directe avec enseigne et site, un marché avec exposants relevés, un point de retrait confirmé par la source du réseau). Sinon, descendre à Balma (17 772 habitants), puis Castanet-Tolosan. Ne pas revenir à Muret sans source nouvelle.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
