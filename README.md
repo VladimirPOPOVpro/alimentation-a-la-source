@@ -63849,3 +63849,20 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : établir le nombre de communes éprouvées du 31 au regard de la règle 247 (relecture des passes du 6 et du 7 décembre). Si la borne est atteinte, passer à la Seine-Saint-Denis (93), en commençant par la commune la plus peuplée sans fiche, sans revenir à Muret ni à Plaisance-du-Touch sans source nouvelle. Sinon, reprendre le 31 à Balma, en priorité par la page officielle de la mairie.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 7 décembre 2026, passe automatisée (mode 2 : Nord (59) visé, rien publié)
+**Classement, règles 41 et 41.c.** Métropole seule. Dernière passe : Haute-Garonne (31), Occitanie ; la réserve de région écarte donc le 31 et retient le Nord (59), déficit ≈ 4,7 sur 1 310 fiches comptées sur le code postal. Population : `geo.api.gouv.fr`, 34 969 communes.
+
+**Commune, règle 41.d.** Communes les plus peuplées du 59 sans fiche : Wattrelos, Marcq-en-Barœul, Cambrai, Lambersart, Armentières, Mons-en-Barœul, Coudekerque-Branche, Wasquehal, Halluin, Denain. Toutes sont déjà sondées lors des passes précédentes. Retenue cette passe : Armentières (26 998 habitants), qui n'avait pas encore été sondée.
+
+**Registre Agence Bio.** Première page seulement (100 opérateurs sur 1 802 dans le 59) : à Armentières, une seule entrée, un grand brossier de boissons, écartée (industriel, hors sujet). Sur la même page, Marcq-en-Barœul, Lambersart, Wasquehal, Halluin, Coudekerque-Branche, Ronchin, Saint-Amand-les-Eaux et Sin-le-Noble n'ont que des entrées de vente non commerciales ou de gros, et Wattrelos, Cambrai, Mons-en-Barœul, Denain et Grande-Synthe n'en ont aucune. Le registre n'a donc pas été lu en entier : la suite (pages 2 à 18) reste à parcourir.
+
+**Pourquoi rien n'est publié.** Aucune commune du 59 ne rend cinq commerces vérifiables à cette passe. Une seule fiche n'est pas versée, conformément à la règle du groupement.
+
+**Pistes non publiées** (anonymes) : Armentières, aucune fiche vérifiable à ce stade, grande surface et industriel écartés ; Nord, pages 2 à 18 du registre Agence Bio non lues.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Point d'arrêt.** Passe suivante : lire les pages 2 à 18 du registre Agence Bio pour le 59 et filtrer sur les communes sans fiche ; si aucune commune ne rend cinq commerces, descendre à Coudekerque-Branche ou Wasquehal, puis changer de département (Seine-Saint-Denis 93 ou Oise 60) au lieu de revenir à Denain ou Halluin sans source officielle.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
