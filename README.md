@@ -13705,6 +13705,29 @@ Total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
 
 Total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
 
+### Passe autonome du 7 décembre 2026, fin de nuit (Haute-Garonne (31) visée, Muret sondée sur ses marchés) : aucune publication
+
+**Mode.** Backlog vide (0 demande « nouvelle », 1 « en_cours » inchangée). Mode 2.
+
+**Classement, règle 41.** Outre-mer écarté (règle 93). Hauts-de-France exclus (passe précédente : Nord). Retenu : Haute-Garonne (31), déficit environ 4,0 sur les 1 310 fiches comptées sur le code postal.
+
+**Commune, règle 41.d.** Muret (26 079 habitants) reste la plus peuplée du 31 sans fiche.
+- Registre Agence Bio, Muret : deux opérateurs seulement, aucun ne vend aux particuliers.
+- Office de tourisme de l'agglomération du Muretain, page « Les marchés » : marché de Muret le mardi de 7 h à 13 h 30, avenue de l'Europe, et le samedi de 7 h à 13 h, centre-ville. Ce sont des marchés de plein vent généralistes ; aucun producteur identifié étal par étal, donc aucun produit vérifiable à inscrire.
+- Un résultat de recherche attribué à la Ville donne le mardi de 8 h à 12 h 45 : horaires contradictoires avec l'office (règle 5), à consigner. La page « marchés de plein vent » du site de la Ville répond en 404 ; la page d'accueil répond.
+- Marché de producteurs en soirée (jeudi, de 17 h à 20 h, en été) : saisonnier, aucune source officielle datée ne confirme le jour à l'année : écarté pour l'instant.
+- Une ferme bio en vente directe, route de l'Aérodrome : absente du registre à cette adresse, rien n'est publié (règle 6).
+
+**Pourquoi rien n'est publié.** Les deux marchés de Muret sont rattachés à l'alimentaire par l'office et ne sont que deux : la passe vise cinq fiches vérifiées, pas deux marchés généralistes, et leurs horaires divergent. Muret ne rend pas cinq commerces vérifiables.
+
+**Pistes non publiées** (anonymes) : Muret, deux marchés de plein vent hebdomadaires (mardi, samedi), jour et lieu confirmés par l'office, horaires contradictoires avec une source de la Ville, à publier si la page officielle se rétablit ; Muret, ferme bio en vente directe non retrouvée au registre à l'adresse indiquée ; Muret, marché de producteurs en soirée, saisonnier et non daté.
+
+**Point d'arrêt.** Passe suivante : l'Occitanie est exclue (règle 41.c). Muret à reprendre sur la page marchés de la Ville dès qu'elle répond, et sur le registre pour la ferme. Sinon descendre par population, à Plaisance-du-Touch (21 079 habitants) ou à Balma (17 772), sans fiche.
+
+**Fiches écartées pour doute sur une personne** : aucune cette passe (la piste écartée la passe précédente n'est pas recomptée).
+
+Total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
 ### Passe autonome du 7 décembre 2026 (Haute-Garonne (31) visée, Muret sondée) : aucune publication
 
 **Mode.** Backlog vide (0 demande « nouvelle », 1 « en_cours » inchangée). Mode 2.
