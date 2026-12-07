@@ -63747,3 +63747,23 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Plaisance-du-Touch à reprendre avec les trois fiches manquantes (une ferme en vente directe avec enseigne et site, un marché avec exposants relevés, un point de retrait confirmé par la source du réseau). Sinon, descendre à Balma (17 772 habitants), puis Castanet-Tolosan. Ne pas revenir à Muret sans source nouvelle.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 7 décembre 2026, passe planifiée de fin de journée (mode 2 : Oise (60) visée, Creil et Crépy-en-Valois sondées, rien publié)
+
+**Backlog.** 0 demande « nouvelle ». Aucune demande en cours publiée ; la demande en_cours n° 13 reste sans publication (doute sur une personne). Aucun email envoyé.
+
+**Classement, règles 41 et 41.c.** Métropole seule (outre-mer écarté : le build refuse les coordonnées hors métropole). Région Hauts-de-France exclue : la passe précédente visait le Nord, et la règle 247 écarte le Nord tant que ses communes de plus de 20 000 habitants restent éprouvées sans fiche entière. Dernière passe : Haute-Garonne (31) ; la réserve de la règle 41.c ne retient donc pas le 31. Retenu : Oise (60), déficit ≈ 4,4 sur 1 310 fiches, population `geo.api.gouv.fr`, point d'arrêt de la passe du 6 décembre.
+
+**Commune, règle 41.d.** Creil (60100), commune la plus peuplée de l'Oise sans fiche, en reprise à partir du point d'arrêt ; Crépy-en-Valois en second.
+
+**Ce qui a été lu.** Creil, Biocoop : adresse publiée par l'annuaire alternativi.fr (ZA de Vaux) ; horaires non trouvés dans une source officielle ; le registre INSEE porte une entrée fermée depuis le 31/10/2020 à la même adresse, en contradiction avec les autres sources. Crépy-en-Valois : marchés recensés (mercredi et samedi en centre-ville, dimanche sur le parking d'un supermarché) par un annuaire de commerces et Jours-de-marché.fr, sans date de mise à jour ; le magazine municipal CrepyMag ne détaille pas les marchés hebdomadaires dans les extraits lus ; producteurs listés par Jours-de-marché.fr à plusieurs dizaines de kilomètres.
+
+**Pourquoi rien n'est publié.** Une seule fiche de la commune a une adresse sourcée et un statut contradictoire ; le marché de Crépy n'a ni horaire officiel ni liste d'exposants. Aucune des deux communes ne rend cinq commerces vérifiables. Pour une fiche, le doute de fait est sur l'activité (règle 3 du registre), pas sur une personne : rien n'est publié, rien ne se reporte en « pistes » nominatives.
+
+**Pistes non publiées** (anonymes) : Creil, Biocoop, statut INSEE fermé depuis 2020 contredit par les autres sources, à reprendre après vérification du statut ; Crépy-en-Valois, marchés hebdomadaires, horaires officiels à obtenir de la commune ; Crépy-en-Valois, producteurs listés à distance, écartés.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Point d'arrêt.** Passe suivante : Creil à reprendre uniquement si le statut du Biocoop est confirmé (registre à jour ou site officiel du magasin) ; Crépy-en-Valois à reprendre si la commune publie ses horaires de marché ; sinon descendre à la commune suivante de l'Oise par population, déjà indiquée dans le registre des passes précédentes.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
