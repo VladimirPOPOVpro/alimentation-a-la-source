@@ -63907,3 +63907,23 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Savoie reprise à Aix-les-Bains, en lisant le site de la commune et l'office de tourisme ; si la commune ne rend pas cinq fiches vérifiées, passer au Calvados (14, déficit 3,48), premier département ouvert après la Savoie.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 7 décembre 2026, passe de fin de session (mode 2 : Yvelines (78) visées, Mantes-la-Jolie sondée, rien publié)
+**Classement, règles 41, 41.c et 247.** Métropole seule, dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal). Réserve 41.c : la passe précédente visait la Savoie (Auvergne-Rhône-Alpes), région exclue. Le Nord (59) et la Haute-Garonne (31) sont épuisés par la règle 247 ; la Seine-Saint-Denis (93) et l'Oise (60) ont été sondées sans succès ; la Loire (42) et la Savoie (73) relèvent de la région exclue. Retenu : les Yvelines (78, déficit ≈ 4,4), premier département ouvert du classement.
+
+**Commune, règle 41.d.** Mantes-la-Jolie (43 526 habitants), la plus peuplée des Yvelines sans fiche.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, Yvelines, première page (100 opérateurs sur plusieurs pages) filtrée sur Mantes-la-Jolie et Mantes-la-Ville : des entrées de boulangerie et de grossistes sans vente au public ; une entreprise individuelle dont le nom porte celui d'une personne physique, écartée pour doute sur une personne ; une enseigne de magasin bio (Biocoop) que le registre ne rattache à aucune vente aux particuliers.
+- Recherche web sur le magasin bio : une seule source (annuaire en ligne) pour les horaires, sans confirmation sur le site de l'enseigne ni sur la fiche du magasin. Non publiable en l'état.
+- Recherche web sur les marchés : les guides donnent des jours et horaires contradictoires pour les deux marchés de la ville ; le site officiel de la commune n'est pas accessible depuis cet environnement. Aucun marché n'est publiable sans contradiction levée.
+
+**Pourquoi rien n'est publié.** Mantes-la-Jolie ne rend pas cinq commerces vérifiables à cette passe : un seul magasin bio à une source, des marchés contradictoires, aucun producteur identifié avec deux sources indépendantes. Une fiche isolée n'est pas versée, conformément à la règle du groupement.
+
+**Pistes non publiées** (anonymes, Yvelines) : magasin bio à une source d'horaires, à compléter par le site de l'enseigne ou la fiche du magasin ; deux marchés de la ville à horaires contradictoires, à trancher par le site officiel de la commune ; un petit marché de producteurs fermiers sans horaires publiés ; une entreprise individuelle écartée pour doute sur une personne (registre Agence Bio).
+
+**Fiches écartées pour doute sur une personne.** Une (Mantes-la-Jolie, registre Agence Bio), sans nom.
+
+**Point d'arrêt.** Passe suivante : Mantes-la-Jolie reprise en lisant le site officiel de la commune (rubrique marchés) et la fiche du magasin bio sur le site de l'enseigne ; si la commune ne rend pas cinq fiches vérifiées, descendre à Poissy (40 983 habitants) ou Conflans-Sainte-Honorine (36 958), puis changer de région à la passe suivante, la règle 41.c s'appliquant.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
