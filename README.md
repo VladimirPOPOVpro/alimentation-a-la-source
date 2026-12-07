@@ -63536,3 +63536,17 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Wattrelos reste la commune de référence du Nord. Reprendre le carnet de la Métropole par le navigateur, puis les listes d'exposants des marchés de la Ville. Si toujours rien, descendre à Marcq-en-Barœul (40 184 habitants), déjà sondée sans fiche.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 7 décembre 2026, passe automatisée (mode 2 : Haute-Garonne (31) visée, rien publié)
+
+**Secteur, règle 41.** Métropole seule, dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal). Le plus grand déficit métropolitain est le Nord (59), visé par la passe précédente : réserve de région respectée, il est écarté. Le suivant est la Haute-Garonne (31, Occitanie), déficit 5,1 pour 24 fiches.
+
+**Commune, règle 41.d.** Les communes de plus de 10 000 habitants du 31 déjà sondées sans fiche complète sont toutes passées : Muret, Plaisance-du-Touch, Balma, Castanet-Tolosan, Ramonville-Saint-Agne, Saint-Orens-de-Gameville, Fonsorbes, Saint-Gaudens, L'Union. Seysses a été éprouvée à zéro (passe du 10 octobre). Auterive ne compte qu'une fiche entière, seule. Aucune commune du 31 ne rend cinq commerces vérifiables.
+
+**Pourquoi rien n'est publié.** Une passe ne publie pas une zone partielle (règle 52). Le 31 est épuisé au niveau de vérification exigé par MODERATION.md ; cette passe n'a pas rouvert les sondages déjà consignés.
+
+**Pistes non publiées** (anonymes) : rien de neuf par rapport aux notes précédentes. La demande n° 13 reste en `en_cours` (Var, Villecroze) : enseigne au prénom, doute sur une personne, non publiée.
+
+**Backlog.** 0 demande « nouvelle ». Aucune réponse par email.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
