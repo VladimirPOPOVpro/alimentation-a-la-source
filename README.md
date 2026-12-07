@@ -63699,3 +63699,25 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas revenir au registre Agence Bio ni à la recherche web d'Aulnay-sous-Bois. Descente de la règle 41.d à Noisy-le-Grand, puis Drancy, selon les notes existantes ; hors 93 et hors Corse, les départements du classement restent en vigueur.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 7 décembre 2026, passe automatisée (mode 2 : Nord (59) visé, Wattrelos reprise sur une source nouvelle, rien publié)
+
+**Backlog.** 0 demande « nouvelle ». La demande n° 13 (Var) reste `en_cours` : doute sur une personne, rien publié, aucun email envoyé.
+
+**Classement, règles 41 et 41.c.** Métropole seule (outre-mer exclu : le build refuse les coordonnées hors métropole). 1 310 fiches, 34 969 communes. Département de plus fort déficit : Nord (59), 4,69. La passe précédente visait la Seine-Saint-Denis (IDF), donc la réserve « deux passes de suite » n'écarte que l'Île-de-France ; le Nord est retenu.
+
+**Commune, règle 41.d.** Wattrelos (40 847 habitants) reste la plus peuplée du Nord sans fiche. Source nouvelle lue : l'annuaire Jours-de-marché.fr des producteurs, pour 59150 Wattrelos. Aucun producteur n'y est localisé dans Wattrelos même ; les plus proches sont à plus de 4 km, dans d'autres communes.
+
+**Ce qui a été lu.** Annuaire Jours-de-marché.fr (producteurs de 59150) : lu. Registre Agence Bio, Nord, cinq premières pages (500 opérateurs) : aucun point de vente à Wattrelos. Recherche web : trois marchés recensés à Wattrelos (Beaulieu le mercredi après-midi, centre le jeudi matin, Mousserie le vendredi matin), sans producteurs ni date de mise à jour. Bienvenue à la Ferme refuse l'accès (403) depuis cet environnement.
+
+**Pourquoi rien n'est publié.** Wattrelos ne rend aucun commerce vérifiable ; les marchés n'ont ni exposants ni produits relevés. Une zone de cinq fiches ne se forme pas, et la règle 41.d descend à Marcq-en-Barœul, Cambrai, Lambersart et Armentières, déjà consignées sans fiche aux passes précédentes.
+
+**Pistes non publiées** (anonymes) : Wattrelos, marchés (trois) sans exposants ni produits vérifiés ; Wattrelos, producteurs de l'annuaire Jours-de-marché.fr, tous hors commune (le plus proche à 4,6 km) : écartés.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Constat.** Le Nord est le premier département de la règle 41 depuis plusieurs passes, et il reste sans fiche publiable à Wattrelos, Marcq-en-Barœul, Cambrai, Lambersart et Armentières malgré une source nouvelle. Chaque passe qui le vise refait le même constat. Le responsable du site peut décider d'une autre source de couverture ou d'une autre règle de sélection ; sans cela, les passes suivantes répéteront ce constat.
+
+**Point d'arrêt.** Passe suivante : ne pas revenir à Wattrelos sur les mêmes sources. Descente de la règle 41.d à une commune du Nord non encore sondée (Marcq-en-Barœul et Cambrai sont déjà consignées) ; sinon, la passe note le même constat.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
