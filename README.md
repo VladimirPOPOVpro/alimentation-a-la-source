@@ -63632,3 +63632,25 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Le Nord est épuisé au-delà de Wattrelos et Wasquehal à ce niveau de vérification. Passe suivante : ne pas revenir au Nord avant une source nouvelle (liste d'exposants d'un marché, annuaire Bienvenue à la Ferme du département).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 7 décembre 2026, passe planifiée (mode 2 : Seine-Saint-Denis (93) reprise, Noisy-le-Grand sondée : rien publié)
+
+**Backlog.** 0 demande « nouvelle ». La demande n° 13 (Var) reste `en_cours` : enseigne au prénom, doute sur une personne, rien publié, aucun email envoyé.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule (outre-mer exclu : le build refuse les coordonnées hors métropole). Dénominateur national, 34 969 communes, 1 310 fiches comptées sur le code postal. Déficit le plus fort : Nord (59, la passe précédente), puis Haute-Garonne (31, épuisée par la règle 247) et Loire (42, neuf communes déjà éprouvées sans zone de cinq). Ni Hauts-de-France ni Occitanie ni Auvergne-Rhône-Alpes ne sont donc retenus ; la passe revient en Île-de-France, dont la dernière passe n'était pas la précédente.
+
+**Commune, règle 41.d.** Commune la plus peuplée du 93 sans fiche après Aulnay-sous-Bois (déjà sondée) : Noisy-le-Grand (73 000 habitants environ).
+
+**Ce qui a été lu.** Registre Agence Bio, Seine-Saint-Denis, pagination complète (451 opérateurs), filtré sur Noisy-le-Grand et Noisy-le-Sec : une trentaine d'entrées. Presque toutes sont des distributeurs, grossistes, sites de préparation ou de stockage sans vente au public. Deux entrées déclarent une vente aux particuliers, sans site, horaires ni point de vente identifié ; l'une d'elles est une entreprise individuelle, écartée pour doute sur une personne et non reprise. Aucune ferme, aucun marché de producteurs, aucune AMAP ni magasin de producteurs identifié dans ce registre.
+
+**Pourquoi rien n'est publié.** Noisy-le-Grand ne rend pas cinq commerces vérifiables en circuit court. Les sources officielles de la Ville et de l'office de tourisme n'ont pas été instruites plus avant cette passe. Une passe ne publie pas une zone partielle (règle 52).
+
+**Pistes non publiées** (anonymes, Seine-Saint-Denis) :
+- Noisy-le-Grand, marchés de la Ville : jours et lieux à relever sur le site officiel de la Ville ; listes d'exposants non vérifiées. **Déblocage** : liste d'exposants publiée par la Ville ou par les exposants eux-mêmes.
+- Noisy-le-Grand, deux entrées du registre Agence Bio en vente aux particuliers : activité à confirmer (produits, horaires, site) ; l'une écartée pour doute sur une personne, non rouvrable.
+
+**Fiches écartées pour doute sur une personne.** Une (Noisy-le-Grand, registre, entreprise individuelle). Non nommée, non reprise.
+
+**Point d'arrêt.** Passe suivante : ne pas reprendre le registre Agence Bio du 93 (épuisé à ce niveau de vérification). Sources nouvelles à essayer : site officiel de la Ville de Noisy-le-Grand (marchés), puis annuaire Bienvenue à la Ferme. Si le 93 reste sans cinq fiches, la descente suit à Drancy, sans fiche à ce jour.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
