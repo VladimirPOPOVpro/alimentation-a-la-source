@@ -13663,6 +13663,28 @@ Lignes anonymes, écrites à la passe du 8 octobre 2026 (cent quatre-vingt-quatr
   454) ; sa page sur le marché de Vannes a été ouverte avant ses mentions, rien de ce qu'elle porte ne nourrit une
   fiche (règle 252). **Arradon** : le site de la commune n'ouvre aucune connexion.
 
+### Passe autonome du 7 décembre 2026 (Haute-Garonne (31) visée, Muret sondée) : aucune publication
+
+**Mode.** Backlog vide (0 demande « nouvelle », 1 « en_cours » inchangée). Mode 2.
+
+**Classement, règle 41.** Outre-mer écarté. Région Hauts-de-France exclue (passe précédente : Nord). Retenu : Haute-Garonne (31), déficit 3,96 sur les 1 310 fiches comptées sur le code postal.
+
+**Commune, règle 41.d.** Commune la plus peuplée du 31 sans fiche : Muret (26 079 habitants). Sondée à nouveau cette passe, sans cinq commerces vérifiables.
+- Registre Agence Bio (500 opérateurs lus sur le 31) : aucun opérateur de Muret vendant aux particuliers n'est sorti du filtre.
+- Recherche web : une enseigne bio de réseau à Muret, adresse et téléphone publics, horaires repris d'un annuaire participatif. Pas de source officielle datée, pas d'inscription au registre vérifiée : rien n'est publié.
+- Un marché de producteurs à Muret, annoncé par un annuaire de circuit court, porte le prénom d'une personne dans son enseigne : doute sur une personne, écarté.
+- Marché hebdomadaire de Muret : aucune page officielle de la Ville trouvée, jours et horaires non confirmés.
+
+**Pourquoi rien n'est publié.** Aucune source officielle ni registre ne donne les horaires et l'activité des commerces trouvés. Muret ne rend pas cinq commerces vérifiables.
+
+**Pistes non publiées** (anonymes) : Muret, magasin bio d'enseigne réseau, adresse publique, horaires non confirmés par une source officielle ; Muret, producteurs en circuit court, enseigne portant un prénom, écartée pour doute sur une personne.
+
+**Point d'arrêt.** Passe suivante : Muret à reprendre sur la page officielle de la Ville (marché) et sur le registre de l'enseigne bio. Si Muret reste vide, descendre à Plaisance-du-Touch (21 079 habitants), puis Balma, Castanet-Tolosan, Ramonville-Saint-Agne, Saint-Orens-de-Gameville, Fonsorbes, L'Union, Saint-Gaudens — à réessayer selon la règle 41.d.
+
+**Fiches écartées pour doute sur une personne** : une (Muret, circuit court).
+
+Total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
 ### Passe autonome du 5 décembre 2026 (Nord (59) visé, Maubeuge sondée, registre lu sur la première page seulement) : aucune publication
 
 **Mode.** Backlog vide (0 demande « nouvelle », 1 « en_cours » hérité). Mode 2.
