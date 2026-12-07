@@ -63787,3 +63787,23 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Plaisance-du-Touch à reprendre avec les fiches manquantes (ferme en vente directe avec enseigne et site, marché avec exposants relevés, point de retrait confirmé). Sinon Balma, en priorité par la mairie (page officielle des commerces et marchés). Ne pas revenir à Muret sans source nouvelle.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 7 décembre 2026, passe de fin de soirée (mode 2 : Nord (59) visé, Denain et Halluin sondées, rien publié)
+
+**Backlog.** 0 demande « nouvelle ». La demande en_cours n° 13 reste sans publication (doute sur une personne, inchangé). Aucun email envoyé.
+
+**Classement, règles 41 et 41.c.** Métropole seule. Dernière passe : Haute-Garonne (31), Occitanie ; la réserve de région ne retient donc pas le Nord. Retenu : Nord (59), déficit ≈ 4,7 sur 1 310 fiches comptées sur le code postal.
+
+**Commune, règle 41.d.** Communes du 59 de plus de 20 000 habitants sans fiche : Wattrelos, Marcq-en-Barœul, Cambrai, Maubeuge, Lambersart, Armentières (déjà sondées lors des passes précédentes, sans fiche vérifiable), puis Denain (20 665) et Halluin (20 715), sondées cette passe.
+
+**Ce qui a été lu.** Recherche web (deux requêtes) : Denain, les annuaires généraux (Jours-de-marché, Que Choisir) ne donnent aucun producteur ni magasin à Denain avec horaires ; un marché est signalé sans jour précisé, à confirmer en mairie. Halluin : deux marchés recensés par un annuaire sans jour ni nom ; une ferme de vente directe citée est située à Sainghin-en-Weppes, hors commune. Aucune source officielle lue pour l'une ni l'autre commune.
+
+**Pourquoi rien n'est publié.** Aucune des deux communes ne rend une fiche vérifiable avec adresse, horaires et source indépendante ; le groupement de cinq fiches sur une même commune n'est pas atteignable. Aucune fiche isolée n'est versée.
+
+**Pistes non publiées** (anonymes) : Denain, marché à jour non confirmé (jour inconnu) ; Halluin, deux marchés recensés sans jour ni nom ; Halluin, ferme de vente directe située hors commune (Sainghin-en-Weppes), écartée.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Point d'arrêt.** Passe suivante : ne pas revenir à Denain ni à Halluin sans source officielle (mairie, carnet des producteurs de la Métropole européenne de Lille) ; descendre à Coudekerque-Branche ou Wasquehal, ou changer de département si la commune reste sans source.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
