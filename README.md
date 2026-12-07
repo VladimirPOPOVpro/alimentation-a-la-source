@@ -13663,6 +13663,28 @@ Lignes anonymes, écrites à la passe du 8 octobre 2026 (cent quatre-vingt-quatr
   454) ; sa page sur le marché de Vannes a été ouverte avant ses mentions, rien de ce qu'elle porte ne nourrit une
   fiche (règle 252). **Arradon** : le site de la commune n'ouvre aucune connexion.
 
+### Passe autonome du 7 décembre 2026 (Nord (59) visé, Mons-en-Barœul sondée) : aucune publication
+
+**Mode.** Backlog vide (0 demande « nouvelle », 1 « en_cours » inchangée). Mode 2.
+
+**Classement, règle 41.** Outre-mer écarté (règle 93). Retenu : Nord (59), déficit 4,69 sur 1 310 fiches comptées sur le code postal. La passe précédente, selon l'historique git, visait la Haute-Garonne (Occitanie) : la règle des deux passes de suite n'est pas touchée.
+
+**Correction de méthode.** La Corse est comptée sous le préfixe 20 dans `marchands.json`, et non sous 2A ou 2B : le calcul par département doit lire le code postal 20000-20199 (2A) et 20200-20299 (2B). Trois fiches corses existent (deux à Bastia, une à Furiani). Cela ne change pas le classement de cette passe.
+
+**Commune, règle 41.d.** Wattrelos, Marcq-en-Barœul, Cambrai, Lambersart, Armentières, Denain et Halluin sont déjà consignées sans fiche. Retenue : Mons-en-Barœul (21 105 habitants), la commune suivante sans fiche.
+- Registre Agence Bio (700 opérateurs du 59 lus, sept pages) : un magasin de la grande distribution (écarté, règle MODERATION) ; une ferme en vente directe à l'adresse rue Louis-Braille, dont l'enseigne porte le prénom et le nom d'une personne physique : doute sur une personne, écartée.
+- Recherche web : trois marchés recensés à Mons-en-Barœul sur un annuaire de circuit court, sans jours ni horaires ni liste d'exposants ; le site de la Ville ne donne aucun programme de marché ; aucun producteur localisé dans la commune par cet annuaire.
+
+**Pourquoi rien n'est publié.** Mons-en-Barœul ne rend aucun commerce vérifiable : la seule ferme au registre est écartée pour doute sur une personne, et les marchés n'ont ni exposants ni horaires relevés auprès d'une source officielle.
+
+**Pistes non publiées** (anonymes) : Mons-en-Barœul, ferme en vente directe, enseigne portant un nom de personne, écartée pour doute sur une personne ; Mons-en-Barœul, marchés (trois) sans jours ni exposants vérifiés.
+
+**Fiches écartées pour doute sur une personne** : une (Mons-en-Barœul, registre).
+
+**Point d'arrêt.** Passe suivante : Mons-en-Barœul reste sans fiche ; descendre à Lambersart, Armentières, Marcq-en-Barœul et Cambrai n'apporte rien de neuf sans source nouvelle. La règle 41.d pointe ensuite vers Coudekerque-Branche, Wasquehal, Halluin, Grande-Synthe, Ronchin, puis Faches-Thumesnil. Une source nouvelle serait une page d'exposants de marché publiée par la Ville ou une liste de producteurs datée.
+
+Total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
 ### Passe autonome du 7 décembre 2026 (Loire (42) reprise, Roanne sondée) : aucune publication
 
 **Mode.** Backlog : 0 demande « nouvelle », 1 « en_cours » inchangée (doute sur une personne, rien publié). Mode 2.
