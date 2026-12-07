@@ -63584,3 +63584,29 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Pistes non publiées** (anonymes) : rien de neuf par rapport aux notes précédentes.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 7 décembre 2026, passe automatisée (mode 2 : Seine-Saint-Denis (93) sondée, rien publié)
+
+**Backlog.** 0 demande « nouvelle », 1 en cours (n° 13, Var) inchangée : doute sur une personne, rien publié, aucun email envoyé.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule, dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr` relues ce jour). Déficit le plus fort : Nord (59, 6,8), Haute-Garonne (31, 5,1, épuisée par les passes précédentes), puis Seine-Saint-Denis (93, 4,7). La passe précédente visait la Loire (42, Auvergne-Rhône-Alpes) : la réserve de région écarte la Loire, et le 93 (Île-de-France) est retenu.
+
+**Commune, règle 41.d.** Commune la plus peuplée du 93 sans fiche : Aulnay-sous-Bois (87 599 habitants). Saint-Denis, Montreuil, Aubervilliers, Pantin, Saint-Ouen-sur-Seine et Livry-Gargan ont déjà une fiche ; le 93 est donc descendu à Aulnay.
+
+**Ce qui a été lu cette passe.**
+- Registre Agence Bio, Seine-Saint-Denis, 10 pages lues (451 opérateurs), filtrées sur Aulnay-sous-Bois : une vingtaine d'entrées. Presque toutes sont des grossistes ou distributeurs sans vente au public, des boulangeries, une enseigne de grande distribution généraliste et un magasin spécialisé. Quelques entrées de vente aux particuliers sont des sociétés sans activité de production ni adresse de point de vente confirmée (aucun site ni horaire lu).
+- Deux entrées sont des entreprises individuelles dont le nom est celui d'une personne physique : écartées pour doute sur une personne, non nommées, non reprises.
+- Aucune ferme, aucun marché de producteurs, aucune AMAP ni magasin de producteurs identifié à Aulnay-sous-Bois dans ce registre. Les sites officiels de la Ville et de l'office de tourisme n'ont pas été instruits plus avant cette passe.
+
+**Pourquoi rien n'est publié.** Aulnay-sous-Bois ne rend pas cinq commerces vérifiables en circuit court : aucune source indépendante ne décrit un producteur ou un point de vente de produits locaux avec horaires. Une passe ne publie pas une zone partielle (règle 52).
+
+**Pistes non publiées** (anonymes, Seine-Saint-Denis) :
+- Aulnay-sous-Bois, marchés de la Ville : jours et lieux à relever sur le site officiel de la Ville ; listes de producteurs non vérifiées. **Déblocage** : liste d'exposants publiée par la Ville ou par les exposants eux-mêmes.
+- Aulnay-sous-Bois, deux entreprises individuelles au registre Agence Bio (vente aux particuliers) : écartées pour doute sur une personne, non rouvrables.
+- Aulnay-sous-Bois, un distributeur de vente aux particuliers (registre Agence Bio) : activité à confirmer (produits, horaires, site), à reprendre si une source indépendante la décrit comme point de vente.
+
+**Fiches écartées pour doute sur une personne.** Deux (Aulnay-sous-Bois, registre, entreprises individuelles). Ni nommées ni reprises.
+
+**Point d'arrêt.** Passe suivante : Aulnay-sous-Bois reste la commune de référence du 93. Relire le site officiel de la Ville pour les marchés, puis descendre à Noisy-le-Grand (72 978 habitants) ou Drancy (72 390 habitants), sans fiche à ce jour. Si la réserve de région le permet, le Nord reste le plus fort déficit métropolitain.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
