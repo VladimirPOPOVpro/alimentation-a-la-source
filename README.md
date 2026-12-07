@@ -63767,3 +63767,23 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Creil à reprendre uniquement si le statut du Biocoop est confirmé (registre à jour ou site officiel du magasin) ; Crépy-en-Valois à reprendre si la commune publie ses horaires de marché ; sinon descendre à la commune suivante de l'Oise par population, déjà indiquée dans le registre des passes précédentes.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 7 décembre 2026, passe de fin de journée (mode 2 : Haute-Garonne (31) reprise, rien publié)
+
+**Backlog.** 0 demande « nouvelle ». Mode 2 : enrichissement de la couverture.
+
+**Classement, règles 41 et 41.c.** Métropole seule. Dernière passe : Oise (60), Hauts-de-France ; le 31 n'est donc pas exclu par la réserve de région. Retenu : Haute-Garonne (31), déficit ≈ 4,0 sur 1 310 fiches comptées sur le code postal.
+
+**Commune, règle 41.d.** Plaisance-du-Touch (point d'arrêt de la passe précédente), puis Balma (17 772 habitants) et Castanet-Tolosan. Muret non reprise, conformément au point d'arrêt.
+
+**Ce qui a été lu.** Registre Agence Bio, 31, 500 opérateurs lus : à Balma, Castanet-Tolosan et Plaisance-du-Touch, presque toutes les entrées sont des préparateurs, grossistes, sites de stockage ou entrées sans vente au public. Recherche web : les annuaires agrégés (jours-de-marche.fr, Que Choisir) donnent des marchés sans horaires à jour ; un marché de Balma est signalé le mercredi matin par une seule source non officielle ; à Castanet-Tolosan, les horaires des commerces et marchés ne sont pas trouvés dans une source à jour ; à Plaisance-du-Touch, aucune ferme ni marché en vente directe n'est confirmé sur place (une fromagerie n'y vend pas sur place d'après sa propre fiche, un maraîcher est signalé à distance non localisé).
+
+**Pourquoi rien n'est publié.** Aucune commune ne rend cinq commerces vérifiables (règle du groupement). Les fiches isolées restent en « Pistes non publiées », sans versement.
+
+**Pistes non publiées** (anonymes) : Plaisance-du-Touch, magasin bio du réseau Biocoop, sourcé, à publier avec trois autres fiches de la commune ; Plaisance-du-Touch, domaine en vente directe, sourcé, même condition ; Balma, marché du mercredi matin, horaires à confirmer auprès de la mairie ; Castanet-Tolosan, magasin bio et marché, horaires non confirmés ; Castanet-Tolosan, ferme de Montgiscard (hors commune), écartée.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Point d'arrêt.** Passe suivante : Plaisance-du-Touch à reprendre avec les fiches manquantes (ferme en vente directe avec enseigne et site, marché avec exposants relevés, point de retrait confirmé). Sinon Balma, en priorité par la mairie (page officielle des commerces et marchés). Ne pas revenir à Muret sans source nouvelle.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
