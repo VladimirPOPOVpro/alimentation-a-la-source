@@ -63677,3 +63677,25 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas revenir au registre Agence Bio d'Ajaccio. Chercher deux autres commerces de vente directe sur la commune (site de la Ville, office de tourisme, Bienvenue à la Ferme) ; si Ajaccio reste sous cinq, descente à Propriano (sondée), puis Sartène par la même méthode.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 7 décembre 2026, passe automatisée (mode 2 : Aulnay-sous-Bois (93) sondée à nouveau, rien publié)
+
+**Backlog.** 0 demande « nouvelle », 1 en cours (n° 13, Var) inchangée : doute sur une personne, rien publié, aucun email envoyé.
+
+**Secteur, règles 41, 41.c et 93.** Métropole seule, outre-mer écarté (règle 93), dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal). Réserve 41.c : la passe précédente visait la Corse-du-Sud (2A), région exclue ; Ajaccio ne peut donc pas être reprise cette passe, malgré le point d'arrêt de la passe précédente. Classement métropolitain hors Corse : Nord (59), Haute-Garonne (31), Oise (60), Loire (42), Savoie (73), Calvados (14) sont déjà sondés ou épuisés selon les notes. Retenu : Seine-Saint-Denis (93, déficit ≈ 3,4), qui n'était pas la passe précédente.
+
+**Commune, règle 41.d.** Aulnay-sous-Bois (87 599 hab.), commune la plus peuplée du 93 sans fiche. Elle a déjà été sondée à plusieurs passes sans cinq commerces vérifiables.
+
+**Recherche cette passe.**
+- Registre Agence Bio, 93, 100 opérateurs relus : sept entrées à Aulnay-sous-Bois, toutes enseignes de grande distribution, boulangeries, grossistes ou entreprises de transformation ; aucune vente directe de producteurs identifiable.
+- Recherche web (producteurs, AMAP, magasins de producteurs) : aucune AMAP ni magasin de producteurs à Aulnay-sous-Bois. Les fiches de producteurs de Jours-de-marché.fr pour le 93600 sont situées à plus de 17 km : écartées. Les marchés enregistrés sur Jours-de-marché.fr restent sans jours ni producteurs vérifiés.
+
+**Pourquoi rien n'est publié.** Aucune zone de cinq fiches vérifiables ne se forme à Aulnay-sous-Bois, et une seule commune n'est pas une zone. Aucune fiche, aucune photo, aucun géocodage BAN.
+
+**Pistes non publiées** (anonymes) : aucune nouvelle cette passe ; les pistes d'Aulnay-sous-Bois des passes précédentes restent en vigueur.
+
+**Constat de saturation.** La règle 41.d fait revenir chaque passe sur la même commune du 93 sans fiche, et les sources locales (registre, annuaires, site de la Ville) ont été épuisées plusieurs fois. Une nouvelle sonde de la même commune ne rapporte rien. Le responsable du site peut décider d'une autre source de couverture ; sans cela, les passes suivantes répéteront ce constat.
+
+**Point d'arrêt.** Passe suivante : ne pas revenir au registre Agence Bio ni à la recherche web d'Aulnay-sous-Bois. Descente de la règle 41.d à Noisy-le-Grand, puis Drancy, selon les notes existantes ; hors 93 et hors Corse, les départements du classement restent en vigueur.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
