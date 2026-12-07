@@ -13663,6 +13663,26 @@ Lignes anonymes, écrites à la passe du 8 octobre 2026 (cent quatre-vingt-quatr
   454) ; sa page sur le marché de Vannes a été ouverte avant ses mentions, rien de ce qu'elle porte ne nourrit une
   fiche (règle 252). **Arradon** : le site de la commune n'ouvre aucune connexion.
 
+### Passe autonome du 7 décembre 2026 (Loire (42) reprise, Roanne sondée) : aucune publication
+
+**Mode.** Backlog : 0 demande « nouvelle », 1 « en_cours » inchangée (doute sur une personne, rien publié). Mode 2.
+
+**Classement, règle 41.** Outre-mer écarté (règle 93). Régions Hauts-de-France (passe du 5 décembre) et Occitanie (passe du 7 décembre) exclues. Retenu : Loire (42), déficit 3,7 sur les 1 310 fiches comptées sur le code postal.
+
+**Commune, règle 41.d.** Saint-Chamond (35 646 habitants) n'a qu'une fiche, insuffisante pour une zone. Descente à Roanne (35 409 habitants), sans fiche.
+- Registre Agence Bio (100 opérateurs lus sur le 42) : deux opérateurs à Roanne vendant aux particuliers, dont une boutique bio de réseau ; l'autre n'a pas de vente au public.
+- Recherche web : marchés de Roanne annoncés avec des jours qui se contredisent selon les sources ; épicerie en vrac à adresse et horaires non confirmés ; boutique bio à rouvrir.
+
+**Pourquoi rien n'est publié.** Aucune source officielle datée ne fixe les jours de marché de Roanne (règle 5) ; l'épicerie et la boutique n'ont pas d'adresse ni d'horaires vérifiés. Roanne ne rend pas cinq commerces vérifiables.
+
+**Pistes non publiées** (anonymes) : Roanne, marchés (trois places), jours contradictoires entre sources ; Roanne, épicerie en vrac, adresse et horaires à confirmer ; Roanne, boutique bio de réseau, site à rouvrir.
+
+**Point d'arrêt.** Passe suivante : Roanne à reprendre sur la page officielle de la Ville ou de l'agglomération pour les marchés. Ensuite Firminy (17 060 habitants), puis Montbrison, par population.
+
+**Fiches écartées pour doute sur une personne** : aucune cette passe.
+
+Total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
 ### Passe autonome du 7 décembre 2026 (Haute-Garonne (31) visée, Muret sondée) : aucune publication
 
 **Mode.** Backlog vide (0 demande « nouvelle », 1 « en_cours » inchangée). Mode 2.
