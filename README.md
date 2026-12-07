@@ -63550,3 +63550,17 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Backlog.** 0 demande « nouvelle ». Aucune réponse par email.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 7 décembre 2026, passe planifiée (mode 2 : Nord (59) reprise, rien publié)
+
+**Backlog.** 0 demande « nouvelle ». La demande n° 13 (Var) reste en `en_cours` : l'enseigne est un prénom seul, et le contact joint désigne une personne privée. Doute sur une personne : rien publié, aucun email envoyé, la demande ne se rouvre pas sans déblocage du responsable du site.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule, outre-mer exclu, dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr` relues ce jour). Déficit le plus fort : Nord (59, ≈ 4,7). La passe précédente visait la Haute-Garonne (31), donc la réserve de région ne bloque pas le Nord.
+
+**Commune, règle 41.d.** Commune la plus peuplée du 59 sans fiche : Wattrelos (40 847 habitants), puis Marcq-en-Barœul, Cambrai, Maubeuge, Lambersart, Armentières. Toutes ont déjà été éprouvées (notes de novembre et des 5 et 6 décembre) sans atteindre cinq commerces vérifiables. Aucune ne se rouvre sans déblocage nommé.
+
+**Pourquoi rien n'est publié.** Une passe ne publie pas une zone partielle (règle 52). La descente du Nord est épuisée au niveau de vérification exigé par MODERATION.md, et cette passe n'a pas rouvert les sondages déjà consignés.
+
+**Pistes non publiées** (anonymes) : rien de neuf par rapport aux notes précédentes.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
