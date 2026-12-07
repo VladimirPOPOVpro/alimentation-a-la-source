@@ -63807,3 +63807,23 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas revenir à Denain ni à Halluin sans source officielle (mairie, carnet des producteurs de la Métropole européenne de Lille) ; descendre à Coudekerque-Branche ou Wasquehal, ou changer de département si la commune reste sans source.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 7 décembre 2026, passe de 16 h (mode 2 : Haute-Garonne (31) revisée, rien publié)
+
+**Backlog.** 0 demande « nouvelle ». La demande en_cours n° 13 (Var) reste sans publication et sans réponse : doute sur une personne, inchangé. Aucun email envoyé.
+
+**Classement, règles 41 et 41.c.** Métropole seule, outre-mer écarté (règle 93), dénominateur national : 34 969 communes, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Région Hauts-de-France exclue : la passe précédente visait le Nord (59). Déficit le plus élevé restant : Haute-Garonne (31), ≈ 5,1 ; suivent Seine-Saint-Denis (93), ≈ 4,7, et Oise (60), ≈ 4,4, mais l'Oise est dans la région exclue. Retenu : 31.
+
+**Commune, règles 41.d et 247.** Commune la plus peuplée du 31 sans fiche : Muret (26 079 habitants), déjà sondée sans source utilisable. Plaisance-du-Touch, point d'arrêt de la passe précédente, reprise : deux recherches web (commerces, marché hebdomadaire) ne donnent ni jour ni horaire de marché, ni ferme en vente directe vérifiée sur place ; la fromagerie de la commune ne vend pas sur place ; le point de retrait signalé à Frouzins, hors commune, n'est pas une fiche de Plaisance. La règle 247 borne la descente à douze communes éprouvées sans succès : plusieurs communes du 31 ont déjà été sondées lors des passes précédentes (Muret, Plaisance-du-Touch, Balma, Castanet-Tolosan, Saint-Gaudens, Ramonville-Saint-Agne, L'Union). Le compte exact n'a pas été reconstitué cette passe ; à établir avant de descendre vers le 93, qui est la région suivante du classement.
+
+**Ce qui a été lu.** Recherche web, deux requêtes, sur Plaisance-du-Touch (producteurs, marché, horaires). Aucune source officielle de la commune ou de l'office n'a été lue. Aucune photographie cherchée : pas de fiche.
+
+**Pourquoi rien n'est publié.** Aucune commune du 31 ne rend cinq commerces vérifiables avec adresse, horaires et source indépendante. Le groupement de cinq fiches sur une même commune n'est pas atteint (règle du groupement inchangée). Doute sur des faits (jour et horaire de marché), pas sur une personne.
+
+**Pistes non publiées** (anonymes) : Plaisance-du-Touch, magasin bio du réseau Biocoop et domaine en vente directe, sourcés lors des passes précédentes, toujours sans les trois autres fiches nécessaires ; Plaisance-du-Touch, marché hebdomadaire, jour et horaires non confirmés par une source officielle ; Plaisance-du-Touch, fromagerie qui ne vend pas sur place, écartée.
+
+**Fiches écartées pour doute sur une personne.** Aucune cette passe.
+
+**Point d'arrêt.** Passe suivante : établir le nombre de communes éprouvées du 31 au regard de la règle 247 (relecture des passes du 6 et du 7 décembre). Si la borne est atteinte, passer à la Seine-Saint-Denis (93), en commençant par la commune la plus peuplée sans fiche, sans revenir à Muret ni à Plaisance-du-Touch sans source nouvelle. Sinon, reprendre le 31 à Balma, en priorité par la page officielle de la mairie.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
