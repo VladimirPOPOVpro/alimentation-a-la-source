@@ -64460,3 +64460,26 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas relire la page d'accueil de Wattrelos. Ouvrir la rubrique « marchés » du site de la commune si son adresse est connue, sinon passer à Dunkerque ou Valenciennes, en ouvrant leur site officiel avant tout registre.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 8 décembre 2026, passe planifiée (mode 2 : Haute-Garonne (31) visée, Muret sondée, rien publié)
+
+**Backlog.** 0 demande « nouvelle » ; 1 demande « en_cours » inchangée (doute sur une personne, rien publié).
+
+**Classement, règles 41 et 41.c.** Métropole seule, outre-mer exclu (la règle de validation des coordonnées le refuse). Déficit le plus élevé : Nord (59), mais la passe précédente visait déjà le Nord : la garde « deux passes de suite » l'écarte. Suivant : Haute-Garonne (31), déficit d'environ 4,0 fiches, puis Oise (60) et Loire (42). Haute-Garonne retenue.
+
+**Commune, règle 41.d.** Communes de la Haute-Garonne sans fiche, par population : Muret (26 079), Plaisance-du-Touch (21 079), Balma, Castanet-Tolosan. Muret, la plus peuplée, est retenue.
+
+**Ce qui a été lu.** Registre Agence Bio, département 31, quatre pages de cent opérateurs. Aucune entrée d'entreprise (hors personnes physiques) à Muret, Balma ou Castanet-Tolosan. Recherche web sur les marchés de Muret et de Plaisance-du-Touch : des annuaires communautaires seulement, aucun site officiel de commune ouvert pour cette passe.
+
+**Pourquoi rien n'est publié.** Aucune fiche n'a deux sources indépendantes et actuelles concordantes. Les annuaires donnent des jours de marché sans horaires, ou une adresse de marché non confirmée. Cinq fiches groupées ne sont pas atteintes.
+
+**Pistes non publiées (anonymes, Haute-Garonne).**
+- Muret, marché de producteurs du mardi en fin d'après-midi, signalé par un annuaire secondaire qui rattache la fiche à une autre commune : adresse et horaires non vérifiés. **Déblocage** : site officiel de la commune du Muretain ou fiche de l'office de tourisme.
+- Plaisance-du-Touch, marché hebdomadaire sans horaires publiés. **Déblocage** : site de la mairie ou de Toulouse Métropole avec jour et horaires.
+- Le Lherm, groupement de producteurs (vendredi, 15 h 30 à 19 h), signalé par un annuaire touristique régional : hors des communes sondées, à reprendre lors d'une passe dédiée.
+- Colomiers, deux opérateurs bio du registre 31 : raisons sociales d'entreprise, sites non ouverts ; commune déjà pourvue en fiches.
+- Plusieurs entrées de vente directe du registre 31 (Seysses, Ramonville-Saint-Agne, Auterive, Toulouse) portent le nom de personnes physiques (entreprises individuelles) : écartées pour doute sur une personne, non nommées, ne se rouvrent pas.
+
+**Point d'arrêt.** Passe suivante : ne pas revenir sur Muret ni Plaisance-du-Touch sans un site officiel de commune à ouvrir. Choisir Oise (60) ou Loire (42) selon le déficit du jour, avec le site officiel de la commune en première source.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
