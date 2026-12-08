@@ -64371,3 +64371,17 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Roanne reste à reprendre sur une page officielle des marchés (la fiche « marchés » de la Ville, ou le service commerce de l'agglomération) quand elle répond. Si elle ne répond toujours pas, descendre à Firminy (17 060 habitants), puis Montbrison, par population. Ne pas revenir au Nord ni à l'Oise avant une passe d'une autre région.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 8 décembre 2026, passe de fin de matinée suivante (mode 2 : aucune publication)
+
+**Backlog.** 0 demande « nouvelle » ; 1 demande « en_cours » inchangée (doute sur une personne, rien publié).
+
+**Classement, règles 41, 41.c et 93.** Métropole seule, dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal). Outre-mer exclu. La Loire (région 84) est exclue par la réserve 41.c. Les départements en tête du calcul (Nord, Haute-Garonne, Oise, Calvados, Haute-Corse, Corse-du-Sud, Savoie, Alpes-de-Haute-Provence, Loire, Yvelines, Seine-Saint-Denis, Val-de-Marne…) sont tous déjà consignés comme clos ou épuisés dans les passes précédentes. Le premier candidat non épuisé de la liste est la Haute-Corse ou l'Ain, déjà écartés par leur état ; aucun déblocage nouveau n'a été trouvé.
+
+**Ce qui a été lu.** Rien de neuf : pas de nouvelle source officielle, pas de nouveau registre. Aucune commune ne rend cinq commerces vérifiables.
+
+**Pourquoi rien n'est publié.** Aucune fiche ne remplit les critères de vérification (source indépendante datée, adresse géocodée, activité confirmée, photo libre). Plutôt que de multiplier les sondages superficiels, cette passe s'arrête là.
+
+**Point d'arrêt.** Passe suivante : ne pas reprendre un département de cette liste sans une source nouvelle. Le déblocage le plus utile reste la reprise de Montataire, Roanne ou Muret sur leurs pages officielles lorsqu'elles répondent.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
