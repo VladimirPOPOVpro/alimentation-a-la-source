@@ -64444,3 +64444,19 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ouvrir le site officiel de Fécamp (ville) et l'office de tourisme du pays de Caux avant toute autre source ; si rien ne répond, passer à Elbeuf (76) ou Yvetot, sans relire le registre 76 en entier.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 8 décembre 2026, passe de nuit tardive (mode 2 : Nord (59) visé, Wattrelos reprise sur le site officiel de la commune, rien publié)
+
+**Backlog.** 0 demande « nouvelle » ; 1 demande « en_cours » inchangée (doute sur une personne, rien publié).
+
+**Classement, règles 41 et 41.c.** Métropole seule. Déficit le plus élevé hors Corse et Savoie : Nord (59). La passe précédente visait la Seine-Maritime (76, Normandie) : pas de conflit de région.
+
+**Commune, règle 41.d.** Communes du Nord sans fiche, par population : Wattrelos (40 847), Marcq-en-Barœul, Cambrai, Maubeuge, Lambersart, Armentières. Wattrelos, la plus peuplée, est retenue.
+
+**Ce qui a été lu.** Page d'accueil de `wattrelos.fr` : aucune rubrique marchés ni producteurs dans le texte rendu (site dont le contenu est chargé par script). Aucune nouvelle source ouverte pour une autre commune.
+
+**Pourquoi rien n'est publié.** Aucune source officielle de la commune ne liste de marché ou de point de vente en circuit court ; cinq fiches vérifiées ne sont pas atteintes.
+
+**Point d'arrêt.** Passe suivante : ne pas relire la page d'accueil de Wattrelos. Ouvrir la rubrique « marchés » du site de la commune si son adresse est connue, sinon passer à Dunkerque ou Valenciennes, en ouvrant leur site officiel avant tout registre.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
