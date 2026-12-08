@@ -64325,3 +64325,27 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Oise : six communes éprouvées, dans la borne de douze de la règle 247 ; la zone ne se forme pas. Passe suivante : ne pas revenir à l'Oise ; prendre le département suivant du classement hors Haute-Garonne et hors Nord, en suivant la règle 93 (pas d'outre-mer).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+### Passe autonome du 8 décembre 2026 (Loire (42) reprise, Roanne resondée sur le site de l'agglomération) : aucune publication
+
+**Mode.** Backlog : 0 demande « nouvelle », 1 « en_cours » inchangée (doute sur une personne, rien publié). Mode 2.
+
+**Classement, règles 41, 41.c et 93.** Outre-mer écarté (règle 93, La Réunion en tête). Nord (59) exclu : la passe du 8 décembre précédente visait l'Oise, même région (Hauts-de-France). Haute-Garonne exclue par le point d'arrêt de la passe précédente. Retenu : Loire (42), déficit 3,7 sur les 1 310 fiches comptées sur le code postal, région 84.
+
+**Commune, règle 41.d.** Saint-Étienne, Saint-Chamond et Saint-Just-Saint-Rambert ont déjà des fiches ; la plus peuplée sans fiche est Roanne (35 409 habitants), comme à la passe du 7 décembre. Vérification par nom de commune, et non par code INSEE comparé au code postal : ce contrôle a d'abord été fait à l'envers dans ce passage, sans effet sur le fichier.
+
+**Sources relues.**
+- `aggloroanne.fr` répond (200) : son agenda liste un « Marché producteurs fermiers du Roannais » (événement daté du 12 décembre, pas un marché régulier) ;
+- les pages « marchés et commerces » du site ne répondent pas (404) et sa recherche interne aussi ;
+- `roanne.fr` renvoie vers `aggloroanne.fr` et répond 403 à la lecture directe ;
+- le registre Agence Bio (100 opérateurs du 42) donne les mêmes deux opérateurs à Roanne que la passe du 7 décembre.
+
+**Pourquoi rien n'est publié.** Aucune page officielle datée ne fixe les jours des marchés de Roanne (règle 5) ; l'événement de décembre ne suffit pas à une fiche de marché régulier. L'épicerie en vrac et la boutique bio n'ont toujours ni adresse ni horaires vérifiés. Roanne ne rend pas cinq commerces vérifiables.
+
+**Pistes non publiées** (anonymes, Roanne) : marchés de la ville, jours à confirmer sur une page datée de la Ville ou de l'agglomération ; épicerie en vrac, adresse et horaires à confirmer ; boutique bio de réseau, site à rouvrir.
+
+**Fiches écartées pour doute sur une personne** : aucune cette passe.
+
+**Point d'arrêt.** Passe suivante : Roanne reste à reprendre sur une page officielle des marchés (la fiche « marchés » de la Ville, ou le service commerce de l'agglomération) quand elle répond. Si elle ne répond toujours pas, descendre à Firminy (17 060 habitants), puis Montbrison, par population. Ne pas revenir au Nord ni à l'Oise avant une passe d'une autre région.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
