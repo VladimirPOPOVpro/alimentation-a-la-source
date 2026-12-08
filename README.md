@@ -64265,3 +64265,31 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Constat.** Calvados visé, Lisieux sondée, rien publié. Les marchés de la commune n'ont pas d'image libre sans personnes reconnaissables. Passe suivante : reprendre Lisieux seulement si une photo libre de droits, sans personne reconnaissable, est trouvée ; sinon, appliquer la règle 41.d et passer à la commune suivante du 14 la plus peuplée sans fiche.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 8 décembre 2026, passe de 11 h 47 (mode 2 : Haute-Garonne (31) visée, Muret, Plaisance-du-Touch, Balma et Castanet-Tolosan sondées : rien publié)
+
+**Backlog.** 0 demande « nouvelle ». Une demande reste `en_cours`, inchangée (Var, doute sur une personne, rien publié).
+
+**Classement, règles 41 et 41.c.** Métropole seule, dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal), 2A et 2B séparés. La dernière passe visait le Calvados (14) : la Normandie est exclue pour cette passe. Le Nord (59, déficit 4,69) reste en tête de la formule mais demeure fermé par la règle 247, faute de zone après plusieurs passes du jour. Retenu : Haute-Garonne (31), déficit 3,96, qui n'a été éprouvée qu'à trois communes et n'est donc pas close.
+
+**Commune, règle 41.d.** Muret (26 079 habitants), la plus peuplée de la Haute-Garonne sans fiche, puis Plaisance-du-Touch, Balma et Castanet-Tolosan, dans l'ordre de population.
+
+**Ce qui a été lu.**
+- Sites officiels : muret.fr et plaisance-du-touch.fr n'ont pas répondu depuis cet environnement (connexion refusée, rien à lire). balma.fr et castanet-tolosan.fr répondent, mais leurs pages d'accueil ne donnent aucune rubrique marchés ni commerces.
+- Recherche web : les seuls marchés et points de vente signalés sont tirés d'annuaires participatifs (jours-de-marche.fr, agendas régionaux), sans source officielle datée. Le point de vente de Muret et la fromagerie de Plaisance-du-Touch portent des enseignes qui reprennent un prénom ou un nom de personne : écartés pour doute sur une personne. Le marché de producteurs de Castanet-Tolosan (un jeudi, en ligne sur réservation) n'est attesté que par un annuaire.
+
+**Ce que cela donne.** Aucune des quatre communes ne rend cinq commerces vérifiés, avec une source officielle ou un registre actif, une adresse géocodée et une photo libre. Le groupement de cinq fiches n'est atteint dans aucune.
+
+**Pistes non publiées** (anonymes, Haute-Garonne) :
+- Muret, marché de producteurs annoncé par un annuaire participatif : jours et lieu non confirmés. **Déblocage** : jours et lieu tirés du site officiel de la Ville, à une date où il répond.
+- Muret, point de vente de producteurs avec retrait de commandes en ligne, enseigne reprenant un prénom : **écarté pour doute sur une personne**. Ne se rouvre pas.
+- Plaisance-du-Touch, fromagerie à l'enseigne d'un nom de personne : **écartée pour doute sur une personne**. Ne se rouvre pas.
+- Plaisance-du-Touch, marché noté par un annuaire sans jour : **déblocage** : jour, heure et lieu sur le site de la mairie.
+- Castanet-Tolosan, marché de producteurs chez particuliers (jeudi 19 h à 20 h, sur réservation) : source unique et participative, lieu non précisé. **Déblocage** : confirmation par la mairie ou par le producteur.
+- Castanet-Tolosan, marché nocturne de l'association de La Halle : événement ponctuel, pas un point de vente permanent. Hors critère.
+
+**Fiches écartées pour doute sur une personne.** Deux, en Haute-Garonne (Muret et Plaisance-du-Touch), non nommées.
+
+**Point d'arrêt.** Passe suivante : la Haute-Garonne vient d'être visée, elle est exclue par la règle 41.c ; l'Occitanie entière est donc écartée. Les communes de Muret et Plaisance-du-Touch restent à reprendre au site officiel de leur mairie dès qu'il répond. Balma et Castanet-Tolosan restent non épuisées.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
