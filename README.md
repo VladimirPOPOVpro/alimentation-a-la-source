@@ -64137,3 +64137,25 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas revenir à Muret sans source officielle ou horaires confirmés. Le Nord (59) et la Haute-Garonne (31) ne sont pas à viser deux passes de suite ; prendre le département suivant du classement.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 8 décembre 2026, passe de 05 h 45 (mode 2 : Oise (60) visée, Nogent-sur-Oise sondée : rien publié)
+
+**Backlog.** Aucune demande « nouvelle » ; une demande reste `en_cours` (ancienne, non reprise).
+
+**Secteur, règle 41.** Population lue à l'API géographique (34 969 communes, 1 310 fiches). Déficit le plus élevé hors outre-mer (écarté par la garde de validation des coordonnées métropolitaines) : Oise (60), déficit ≈ 3,8 pour 12 fiches. La Haute-Garonne (31) de la passe précédente n'est pas reprise.
+
+**Commune, règle 41.d.** Les plus grandes communes de l'Oise ont déjà des fiches (Beauvais, Compiègne, Creil). La plus peuplée sans fiche est Nogent-sur-Oise (60180, environ 22 000 habitants).
+
+**Ce qui a été lu.**
+- Registre Agence Bio, Oise, les 614 opérateurs paginés : cinq entrées à Nogent-sur-Oise. Deux sont des enseignes de grande distribution (écartées par MODERATION.md). Une boulangerie et une entreprise de salaisons ne vendent pas au particulier. Une exploitation en vente directe est une entreprise individuelle au nom d'une personne : **écartée pour doute sur une personne**, ne se rouvre pas.
+- Recherche web : un listing de marchés annonce deux marchés pour la commune, sans nom, sans jours (source participative, probablement périmée). Aucune AMAP ni point de vente en circuit court identifié à Nogent-sur-Oise ; l'AMAP la plus proche (Creil) est déjà fichée.
+
+**Pourquoi rien n'est publié.** Aucune fiche ne réunit une source officielle et des horaires vérifiés, et le groupe de cinq n'est pas atteint.
+
+**Pistes non publiées** (anonymes, Oise) :
+- Nogent-sur-Oise, exploitation en vente directe inscrite au registre Agence Bio sous le nom d'une personne (entreprise individuelle) : **écartée pour doute sur une personne**. Ne se rouvre pas.
+- Nogent-sur-Oise, marchés (deux annoncés par un listing participatif) : **déblocage** : nom, jours et lieu tirés du site officiel de la commune.
+
+**Point d'arrêt.** Passe suivante : ne pas revenir à l'Oise deux passes de suite ; prendre le département suivant du classement, hors Haute-Garonne.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
