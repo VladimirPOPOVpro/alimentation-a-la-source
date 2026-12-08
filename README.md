@@ -64081,3 +64081,33 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas revenir à Hérouville-Saint-Clair sans source nouvelle hors registre. Descendre à Lisieux (deuxième commune du Calvados sans fiche) et vérifier cinq commerces avec une source indépendante chacun.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 8 décembre 2026 (nuit, suite) : Haute-Garonne (31) visée, Muret sondée : rien publié
+
+**Backlog.** Aucune demande « nouvelle » ; la demande en cours de l'octobre (Var) reste consignée, non reprise.
+
+**Secteur, règles 41 et 41.c.** Dénominateur national lu à l'API géographique (34 969 communes, 1 310 fiches). Classement par déficit : les départements d'outre-mer (971 à 976, 987, 988) sortent en tête, mais la validation des données refuse les coordonnées hors de France métropolitaine (`lib/validateMerchants.ts`) : ils sont écartés, et le dire ici est la seule exception appliquée. Le Nord (59), visé par la passe précédente, est écarté par la garde « deux passes de suite ». Retenu : Haute-Garonne (31), déficit ≈ 4,0 pour 24 fiches publiées.
+
+**Commune, règle 41.d.** Les quatre plus grandes communes ont déjà des fiches (Toulouse, Colomiers, Tournefeuille, Blagnac). La plus peuplée sans fiche est Muret (31600, environ 26 000 habitants).
+
+**Ce qui a été lu.**
+- Registre Agence Bio, Haute-Garonne, les 2 960 opérateurs paginés. À Muret : une vingtaine d'entrées, dont la plupart sont des exploitations en entreprise individuelle sans vente aux particuliers ; plusieurs entrées sont des entreprises individuelles au nom d'une personne (non reprises ici). Une grande surface et un magasin hard-discount sont écartés par MODERATION.md.
+- Registre des entreprises : Biocoop Muret n'a pas d'entité enregistrée à Muret (la seule entité Biocoop du code 31600 est à Seyssès).
+- Recherche web : marché de Muret et AMAP, sources contradictoires ou sans date (jours de marché non confirmés, réseau AMAP Midi-Pyrénées sans point de distribution à Muret).
+- Site officiel de la Ville (mairie-muret.fr) : 403 à la lecture automatique, page non ouverte dans le navigateur ; impossible à recouper.
+- Site de Biocoop : la page magasin de Muret répond 404 ; pas de source officielle pour les horaires.
+
+**Pourquoi rien n'est publié.** Aucune fiche ne réunit une source indépendante officielle et des horaires vérifiés. Les horaires de la seule fiche plausible (magasin bio ci-dessous) se contredisent selon les annuaires. Le groupement de cinq n'est donc pas atteint à Muret ; aucune photo déposée.
+
+**Pistes non publiées** (anonymes, Haute-Garonne) :
+- Muret, magasin bio indépendant (enseigne Biocoop, boulevard Joffrery, registre et annuaires) : existence plausible, horaires contradictoires entre annuaires (au-magasin.fr, HappyCow), pas de page officielle lisible, pas d'entité au registre à Muret. **Déblocage** : horaires confirmés par le magasin ou sur la page officielle de Biocoop pour ce magasin ; l'entité juridique du magasin à reconnaître au registre.
+- Muret, marché de producteurs (plusieurs annuaires, jours non confirmés) : **déblocage** : jours et lieu tirés du site de la Ville, à une date où il répond.
+- Muret, deux ou trois fermes ou points de vente en vente directe, inscrits au registre Agence Bio sous le nom d'une personne (entreprises individuelles) : **écartées pour doute sur une personne**. Ne se rouvrent pas.
+- Muret, point de vente de producteurs (enseigne reprenant un prénom, entreprise individuelle au nom d'une personne) : **écarté pour doute sur une personne**. Ne se rouvre pas.
+- Muret, fruitier annoncé par un annuaire : le siège au registre est au marché d'intérêt national de Toulouse (activité de gros), contradiction avec l'adresse de l'annuaire. Hors sujet pour la vente au particulier tant que l'adresse n'est pas confirmée.
+
+**Fiches écartées pour doute sur une personne.** Deux pistes Muret, écartées pour un motif personne (dénomination au nom d'un particulier). Commune : Muret. Aucun nom repris.
+
+**Point d'arrêt.** Passe suivante : ne pas revenir à Muret sans source officielle ou horaires confirmés. Le Nord (59) et la Haute-Garonne (31) ne sont pas à viser deux passes de suite ; prendre le département suivant du classement.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
