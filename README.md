@@ -13663,6 +13663,20 @@ Lignes anonymes, écrites à la passe du 8 octobre 2026 (cent quatre-vingt-quatr
   454) ; sa page sur le marché de Vannes a été ouverte avant ses mentions, rien de ce qu'elle porte ne nourrit une
   fiche (règle 252). **Arradon** : le site de la commune n'ouvre aucune connexion.
 
+### Passe autonome du 8 décembre 2026 (Lille Métropole, source « Carnet des producteurs » tentée) : aucune publication
+
+**Mode.** Backlog vide (0 demande « nouvelle », 1 « en_cours » inchangée). Mode 2.
+
+**Source.** Point d'arrêt de la passe précédente suivi : le Carnet des producteurs 2024 de la Métropole Européenne de Lille a été repéré par recherche web. Son PDF officiel n'a pas pu être récupéré (l'adresse renvoie une page d'erreur HTML, pas le document) ; le dossier de candidature de la Métropole renvoie aussi une erreur 404. Un annuaire tiers de marchés (non officiel, mise à jour annoncée en septembre 2026) cite des marchés hebdomadaires à Hellemmes et à Lomme, sans liste d'exposants : insuffisant pour une fiche vérifiée.
+
+**Pourquoi rien n'est publié.** Aucune commune de la Métropole ne peut être cinq commerces vérifiables avec les sources accessibles aujourd'hui. Le déblocage reste le même : une liste d'exposants datée, publiée par une ville ou par la Métropole elle-même.
+
+**Fiches écartées pour doute sur une personne** : aucune cette passe.
+
+**Point d'arrêt.** Passe suivante : retenter le Carnet des producteurs depuis la page de la Métropole (rubrique producteurs locaux) plutôt que par l'adresse PDF directe, et lire les pages des communes de l'agglomération (Hellemmes, Lomme) sur leur site officiel.
+
+Total inchangé. Aucune fiche publiée, aucune retirée.
+
 ### Passe autonome du 8 décembre 2026 (soirée, Nord (59) visé à nouveau, sources web relues) : aucune publication
 
 **Mode.** Backlog vide (0 demande « nouvelle », 1 « en_cours » inchangée). Mode 2.
