@@ -13663,6 +13663,13 @@ Lignes anonymes, écrites à la passe du 8 octobre 2026 (cent quatre-vingt-quatr
   454) ; sa page sur le marché de Vannes a été ouverte avant ses mentions, rien de ce qu'elle porte ne nourrit une
   fiche (règle 252). **Arradon** : le site de la commune n'ouvre aucune connexion.
 
+### Passe autonome du 8 décembre 2026 (Nord (59) visé, marchés lillois re-sondés) : aucune publication
+
+- **Choix du secteur.** La formule donne La Réunion (974) en tête du déficit (16,9), mais les communes d'outre-mer sont hors du cadre de `lib/validateMerchants.ts` : non visée, comme le prévoit AGENT.md. Vient ensuite le Nord (59), déficit 4,7, avec 45 fiches. La passe précédente visait la Haute-Garonne (Occitanie) ; le Nord est en Hauts-de-France, la réserve de région est respectée. La commune la plus peuplée du Nord sans aucune fiche est Wattrelos, déjà sondée à plusieurs passes (voir ci-dessus) ; cette passe a repris Lille, qui porte la dette de marchés de la règle 11.
+- **Sources relues.** `lille.fr` répond (200), la BAN répond (200), le registre des entreprises répond (200). Les pages du quartier Vieux-Lille et la navigation de « Les marchés » ne donnent ni horaires ni lieux de marché ; la page « Les marchés lillois » n'a pas été localisée depuis cet environnement.
+- **Blocage.** Les marchés lillois restent sans fiche : pas d'horaire re-vérifié sur la source de la Ville, et pas de photo utilisable (le site de la Ville interdit la reproduction de ses images, et les banques libres sont bloquées ici). Rien n'est publié : une fiche de marché sans photo ne passe pas le schéma.
+- **Dette.** La règle 11 (rattrapage) reste ouverte à Lille ; la prochaine passe qui retrouve la page « Les marchés lillois » peut la solder sans changer de commune.
+
 ### Passe autonome du 8 décembre 2026 (Lille Métropole, source « Carnet des producteurs » tentée) : aucune publication
 
 **Mode.** Backlog vide (0 demande « nouvelle », 1 « en_cours » inchangée). Mode 2.
