@@ -64293,3 +64293,35 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : la Haute-Garonne vient d'être visée, elle est exclue par la règle 41.c ; l'Occitanie entière est donc écartée. Les communes de Muret et Plaisance-du-Touch restent à reprendre au site officiel de leur mairie dès qu'il répond. Balma et Castanet-Tolosan restent non épuisées.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 8 décembre 2026, passe de fin de nuit (mode 2 : Oise (60) visée, Montataire et trois communes voisines sondées : rien publié)
+
+**Backlog.** 0 demande « nouvelle ». Aucune demande à traiter.
+
+**Classement, règles 41, 41.c et 93.** Métropole seule, dénominateur national (34 969 communes, 1 310 fiches comptées sur le code postal). Le déficit le plus élevé est en outre-mer (La Réunion) : écarté par la règle 93, le build refuse ces coordonnées. Le Nord (59) reste fermé par la règle 247. La dernière passe visait la Haute-Garonne (31), donc l'Occitanie est écartée. Retenu : Oise (60), déficit ≈ 3,8, la règle 41.c n'écartant que le département de la passe précédente.
+
+**Commune, règle 41.d.** Montataire (14 257 habitants), la plus peuplée de l'Oise sans fiche et non encore sondée (les cinq communes déjà éprouvées sont Creil, Crépy-en-Valois, Senlis, Nogent-sur-Oise, Noyon). Puis Méru, Pont-Sainte-Maxence et Chantilly, dans l'ordre de population.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, Oise, les 614 opérateurs paginés : aucun opérateur vendant aux particuliers à Montataire ni à Méru ; à Pont-Sainte-Maxence et à Chantilly, aucun non plus. Une entreprise individuelle de vente directe à Neuilly-sous-Clermont, Creil ou Chambly est au nom d'une personne : écartée pour doute sur une personne, ne se rouvre pas.
+- Site officiel de la Ville de Montataire : aucune rubrique marchés ni commerces ; un marché ne figure que sur l'annuaire participatif.
+- Annuaire participatif jours-de-marche.fr : Montataire, marché place de la mairie, jeudi et dimanche de 8 h à 13 h, sans précision de producteurs ; pages Méru et Pont-Sainte-Maxence introuvables (404 depuis cet environnement).
+- Bible des Marques : aucun Biocoop à Montataire ; le plus proche est à Saint-Maximin, à environ 6 km, hors commune.
+- Parc naturel Oise – Pays de France, liste de producteurs datée de 2021 : marchés et AMAP cités à Pont-Sainte-Maxence et à Chantilly, non confirmés par une source actuelle.
+- Recherches web : aucune AMAP ni magasin de producteurs identifié à Montataire ni à Méru.
+
+**Pourquoi rien n'est publié.** Montataire n'a pas de commerce vérifiable (une seule source participative, pas de producteur identifié). Méru n'a aucune source actuelle. Pont-Sainte-Maxence et Chantilly n'ont que des AMAP et des marchés attestés par un document de 2021. Aucune photo libre, sans personne reconnaissable, n'a été trouvée pour ces communes. Le groupement de cinq fiches n'est atteint dans aucune.
+
+**Pistes non publiées** (anonymes, Oise) :
+- Montataire, marché de la place de la mairie (jeudi et dimanche, 8 h à 13 h) : source unique et participative, producteurs non identifiés. **Déblocage** : confirmation par la mairie ou le gestionnaire du marché.
+- Méru, marché annoncé par un annuaire participatif sans jour : **déblocage** : jour, lieu et producteurs sur le site de la mairie.
+- Pont-Sainte-Maxence, marché du mardi matin et AMAP locale (document de 2021) : **déblocage** : horaires et contact actuels de l'AMAP et de la mairie.
+- Pont-Sainte-Maxence, exploitation en vente directe sur les marchés locaux : entreprise individuelle au nom d'une personne : **écartée pour doute sur une personne**. Ne se rouvre pas.
+- Chantilly, marchés du mercredi et du samedi matin et AMAP (document de 2021) : **déblocage** : confirmation par la mairie ou l'office de tourisme.
+- Chantilly, magasin de producteurs à localiser (fiche sans adresse) : **déblocage** : adresse et horaires tirés d'une source actuelle.
+
+**Fiches écartées pour doute sur une personne.** Deux, en Oise (une exploitation en vente directe à Pont-Sainte-Maxence et une autre à Neuilly-sous-Clermont), non nommées.
+
+**Point d'arrêt.** Oise : six communes éprouvées, dans la borne de douze de la règle 247 ; la zone ne se forme pas. Passe suivante : ne pas revenir à l'Oise ; prendre le département suivant du classement hors Haute-Garonne et hors Nord, en suivant la règle 93 (pas d'outre-mer).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
