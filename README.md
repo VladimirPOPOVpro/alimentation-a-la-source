@@ -64023,3 +64023,28 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Oise : cinq communes éprouvées, dans la borne de douze de la règle 247 ; la zone ne se forme pas. Passe suivante : changer de région (règle 41.c, la passe précédente était l'Occitanie). Candidat selon le classement : Calvados (14, déficit 3,48), désigné par la note de la passe Savoie. Le Calvados n'a encore aucune fiche publiée, et Caen a déjà été sondée (voir « Pistes non publiées à Caen »), donc la commune sera recalculée par la règle 41.d.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 8 décembre 2026, passe de nuit (mode 2 : Calvados (14) : Hérouville-Saint-Clair sondée, rien publié)
+
+**Backlog.** Aucune demande « nouvelle » ; une demande en cours, déjà consignée, non reprise.
+
+**Secteur, règles 41 et 41.c.** Dénominateur national lu à l'API géographique (34 969 communes). Retenu : Calvados (14), désigné par la note de la passe précédente. Caen (109 400 habitants) porte déjà cinq fiches de marchés et ne peut pas servir de commune de passe.
+
+**Commune, règle 41.d.** La plus peuplée du Calvados sans fiche est Hérouville-Saint-Clair (23 470 habitants). Lisieux (19 645) vient ensuite. Hérouville est retenue.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, Calvados, première page (100 opérateurs). À Hérouville-Saint-Clair : deux entrées, aucune déclarant la vente aux particuliers. Les autres entrées du département sont des exploitations en entreprise individuelle ; leurs noms de personne ne sont pas repris.
+- Recherche web sur le littoral et le bocage calvadosien : des sources (office de tourisme, annuaire Jours de Marché, Bienvenue à la Ferme) mentionnent des points de vente à Lisieux, Bayeux et Honfleur, mais aucune n'est une source à jour pour un commerce d'Hérouville-Saint-Clair.
+
+**Pourquoi rien n'est publié.** Hérouville-Saint-Clair ne rend aucun commerce vérifiable ouvert aux particuliers : aucune fiche, même isolée, ne rejoint le groupement de cinq. Aucune photo déposée. Aucune donnée personnelle reprise.
+
+**Pistes non publiées** (anonymes, Calvados) :
+- Lisieux, marché hebdomadaire du samedi matin (source : office de tourisme) : non instruit ; **déblocage** : fiche des organisateurs et horaires vérifiés, puis deux commerces de la même commune.
+- Bayeux, marché nocturne et marchés de producteurs : date et lieu contradictoires selon les sources ; **déblocage** : site de la mairie ou de l'office de tourisme pour la saison 2026-2027.
+- Honfleur, ferme en vente directe de produits laitiers au lait cru (annuaire Jours de Marché) : hors commune retenue ; **déblocage** : site de la ferme et vérification de l'adresse à la BAN.
+
+**Fiches écartées pour doute sur une personne.** Aucune dans cette passe.
+
+**Point d'arrêt.** Passe suivante : ne pas revenir à Hérouville-Saint-Clair sans source nouvelle hors registre. Descendre à Lisieux (deuxième commune du Calvados sans fiche) et vérifier cinq commerces avec une source indépendante chacun.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
