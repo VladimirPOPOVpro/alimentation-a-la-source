@@ -64426,3 +64426,21 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Le déblocage pour Muret passe par la page marchés de la mairie ou par une réponse de son service commerce. Passe suivante : ne pas relire les annuaires tiers de Muret ; soit la page officielle répond, soit la commune suivante de la Haute-Garonne est à essayer (Plaisance-du-Touch, 21 079 habitants, hors des 31 fiches actuelles).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 8 décembre 2026, passe de fin de session (mode 2 : Seine-Maritime (76) visée, Fécamp sondée au registre, rien publié)
+
+**Backlog.** 0 demande « nouvelle » ; 1 demande « en_cours » inchangée (Var, doute sur une personne, rien publié).
+
+**Classement, règles 41 et 41.c.** Métropole seule. La passe précédente visait la Haute-Garonne (Occitanie), donc elle est exclue ; le Nord, relevé à plusieurs reprises, reste fermé par la règle 247. Retenu : Seine-Maritime (76, Normandie), dont le déficit est positif (environ 3,6 fiches sur 21 publiées pour une cible de 24,6). Région distincte de la passe précédente.
+
+**Commune, règle 41.d.** Rouen, Le Havre, Dieppe, Sotteville-lès-Rouen, Saint-Étienne-du-Rouvray et Bois-Guillaume ont déjà des fiches. Commune la plus peuplée sans fiche : **Fécamp**.
+
+**Ce qui a été lu.** Registre Agence Bio, département 76, deux pages de cent opérateurs. Fécamp n'y apparaît qu'avec des opérateurs de distribution en gros ou sans vente aux particuliers ; plusieurs entrées de vente aux particuliers portent le nom d'une personne physique (entreprise individuelle) : écartées pour doute sur une personne, non nommées. Le site officiel de la commune n'a pas été ouvert pour cette passe.
+
+**Pourquoi rien n'est publié.** Fécamp ne rend aucune fiche vérifiée par une source indépendante datée ; le seul volume de vente aux particuliers vient de personnes physiques, ce qui ne suffit pas. Cinq fiches groupées ne sont pas atteintes.
+
+**Fiches écartées pour doute sur une personne** : plusieurs entrées de vente directe du registre 76 (Fécamp, Yvetot, Bolbec, Montivilliers, communes voisines), non nommées.
+
+**Point d'arrêt.** Passe suivante : ouvrir le site officiel de Fécamp (ville) et l'office de tourisme du pays de Caux avant toute autre source ; si rien ne répond, passer à Elbeuf (76) ou Yvetot, sans relire le registre 76 en entier.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
