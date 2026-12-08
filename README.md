@@ -64203,3 +64203,32 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Constat.** Le Nord est visé de nouveau sans fiche publiable. Le registre Agence Bio, lu en entier pour le département, ne donne presque que des entreprises individuelles ou des opérateurs sans vente au public. Chaque passe qui vise le Nord refait ce constat : la seule source de couverture ne suffit pas à former cinq fiches vérifiables par commune.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 8 décembre 2026 (mode 2 : Haute-Garonne (31) visée, Muret, Plaisance-du-Touch et Balma sondées : rien publié)
+
+**Backlog.** 0 demande « nouvelle », 1 demande `en_cours` inchangée. Mode 2.
+
+**Classement, règle 41.** Population lue à `geo.api.gouv.fr` : 34 969 communes. Outre-mer exclu (le validateur ne rend que la métropole). Corse comptée sous 2A/2B. Dernière passe : Nord (59), donc la réserve des deux passes de suite écarte la région Hauts-de-France. Retenu : Haute-Garonne (31), déficit 3,96 sur 1 310 fiches, devant la Savoie (73, 3,52) et le Calvados (14, 3,48).
+
+**Commune, règle 41.d.** Toulouse (514 819 hab.) et Colomiers, Tournefeuille, Blagnac, Cugnaux, Saint-Jean ont déjà des fiches. La plus peuplée sans fiche est Muret (26 079 hab.), puis Plaisance-du-Touch (21 079), Balma (17 772), Castanet-Tolosan (15 317).
+
+**Ce qui a été lu.**
+- Registre Agence Bio, Haute-Garonne, les 2 860 opérateurs paginés (vingt-neuf pages). Dans ces trois communes, les opérateurs qui vendent aux particuliers sont peu nombreux, souvent des préparateurs, des transformateurs ou des entreprises individuelles au nom de personnes (écartées pour doute sur une personne, non nommées).
+- Recherche web, Muret : seuls des annuaires participatifs (un marché de producteurs annoncé, daté et sans source officielle). Le site de la Ville n'a pas été trouvé dans les résultats. Une enseigne de « cagette » locale reprend un prénom : écartée pour doute sur une personne.
+- Recherche web, Plaisance-du-Touch : un jour de marché relevé sur un annuaire participatif, sans horaires ni lieu vérifiés.
+- Recherche web, Balma : un marché de plein vent tiré d'un guide des commerçants de 2021, un producteur maraîcher relevé sur un annuaire, sans lieu ni horaires confirmés.
+
+**Pourquoi rien n'est publié.** Aucune de ces trois communes ne rend cinq commerces avec une source indépendante et datée, ni une adresse ni des horaires vérifiés. Le groupement de cinq fiches n'est atteint dans aucune.
+
+**Pistes non publiées** (anonymes, Haute-Garonne) :
+- Muret, marché de producteurs annoncé par un annuaire participatif : pas de source officielle, en attente.
+- Muret, enseigne de vente en ligne avec retrait au marché, reprenant un prénom : **écartée pour doute sur une personne**. Ne se rouvre pas.
+- Muret, entrée de registre au nom d'une personne physique (exploitation en vente directe) : **écartée pour doute sur une personne**. Ne se rouvre pas.
+- Plaisance-du-Touch, marché relevé sur un annuaire participatif : en attente d'horaires et de lieu officiels.
+- Balma, marché de plein vent (guide 2021) et producteur maraîcher : en attente de confirmation par la mairie.
+
+**Fiches écartées pour doute sur une personne.** Deux, à Muret (non nommées).
+
+**Point d'arrêt.** Passe suivante : ouvrir le site officiel de la Ville de Muret (rubrique marchés) et celui de Plaisance-du-Touch, sans se contenter des annuaires participatifs. La Haute-Garonne n'est pas à viser deux passes de suite ; prendre le département suivant du classement hors Nord.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
