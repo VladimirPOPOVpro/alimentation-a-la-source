@@ -64239,3 +64239,29 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ouvrir le site officiel de la Ville de Muret (rubrique marchés) et celui de Plaisance-du-Touch, sans se contenter des annuaires participatifs. La Haute-Garonne n'est pas à viser deux passes de suite ; prendre le département suivant du classement hors Nord.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 8 décembre 2026, passe de fin de journée (mode 2 : Calvados (14) visé, Lisieux sondée, rien publié)
+
+**Backlog.** 0 demande « nouvelle ». La demande en `en_cours` (Var) reste inchangée : doute sur une personne, rien publié.
+
+**Classement, règle 41.** Métropole seule. Dernière passe : Haute-Garonne (31), donc la région Occitanie est écartée. Les Hauts-de-France (Nord, Oise) ont été sondés à répétition sans résultat. Retenu : Calvados (14), déficit 3,48. Dans le 14, Caen est écarté (cinq marchés déjà fichés) et Hérouville-Saint-Clair a été sondée la veille. Commune retenue : Lisieux (19 645 habitants), la plus peuplée sans fiche restante.
+
+**Ce qui a été lu.**
+- Office de tourisme Lisieux Normandie, page « marchés » : marché hebdomadaire du samedi matin, centre-ville entre la place Mitterrand et la place de la République ; produits laitiers, maraîchers, volailles vivantes.
+- jours-de-marche.fr : marché traditionnel tous les samedis de 8 h à 13 h, place de la République ; marché de producteurs les mercredis de juin à août, de 8 h à 13 h, place du Pays d'Auge (source unique, annuaire participatif).
+- Registre Agence Bio, Calvados : un seul opérateur à Lisieux vend aux particuliers, statut et lieu non vérifiés.
+- Recherche web : les fermes proposant la vente directe près de Lisieux sont hors commune (Livarot, Fontenay-le-Marmion, Sainte-Marguerite-de-Viette) ; elles sortent du groupement.
+- Base Adresse Nationale : Place de la République, 14100 Lisieux, coordonnées [0,225228 ; 49,143927], score 0,97.
+
+**Ce que cela donne.**
+- Marché du samedi : fiche possible, avec deux sources indépendantes et une adresse géocodée. Bloquée : aucune photo utilisable. La photo de l'office de tourisme montre des personnes reconnaissables (clients et vendeuse) et n'a pas de licence libre. Le build exige une image, donc rien n'est publié.
+- Marché du mercredi : source unique et adresse géocodée de façon approximative (score 0,59) ; écarté.
+- Aucune ferme ni aucun magasin de producteurs identifié dans la commune même : le groupement de cinq fiches n'est pas atteint.
+
+**Pistes non publiées** (anonymes) : Lisieux, marché du samedi (place de la République), deux sources et adresse valides, photo bloquée (personnes reconnaissables, pas de licence libre) ; Lisieux, marché de producteurs du mercredi (place du Pays d'Auge), source unique ; Lisieux, un opérateur Agence Bio vendant aux particuliers, statut et lieu non vérifiés.
+
+**Fiches écartées pour doute sur une personne.** Aucune dans cette passe.
+
+**Constat.** Calvados visé, Lisieux sondée, rien publié. Les marchés de la commune n'ont pas d'image libre sans personnes reconnaissables. Passe suivante : reprendre Lisieux seulement si une photo libre de droits, sans personne reconnaissable, est trouvée ; sinon, appliquer la règle 41.d et passer à la commune suivante du 14 la plus peuplée sans fiche.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
