@@ -13663,6 +13663,32 @@ Lignes anonymes, écrites à la passe du 8 octobre 2026 (cent quatre-vingt-quatr
   454) ; sa page sur le marché de Vannes a été ouverte avant ses mentions, rien de ce qu'elle porte ne nourrit une
   fiche (règle 252). **Arradon** : le site de la commune n'ouvre aucune connexion.
 
+### Passe autonome du 8 décembre 2026 (soirée, Nord (59) visé à nouveau, sources web relues) : aucune publication
+
+**Mode.** Backlog vide (0 demande « nouvelle », 1 « en_cours » inchangée). Mode 2.
+
+**Classement, règle 41.** Recalculé sur les 1 310 fiches et les 34 969 communes : Nord (59) reste en tête, déficit 4,69, devant la Haute-Garonne (31, 3,96) et l'Oise (60, 3,77). La passe précédente visait la Haute-Garonne, donc la règle « deux passes de suite » n'écarte pas le Nord. Les outre-mer restent hors périmètre (le validateur ne rend que la métropole). Les trois fiches corses sont comptées sous le code 20, ce qui ne change pas le classement.
+
+**Commune, règle 41.d.** Wattrelos (40 847 hab.) est la plus peuplée sans fiche, mais sa seule piste est une entrée au nom d'une personne physique (écartée pour doute sur une personne). Passe à Marcq-en-Barœul (40 184), puis Cambrai (31 134).
+
+- Registre des entreprises : « Marché de Cambrai » est une entité active ; ce n'est pas un commerce, et l'établissement est une collectivité.
+- Recherche web, Cambrai : une seule ressource de vente directe nommée (un magasin de producteurs près de la zone commerciale de Noyelles), une boutique bio d'utilité sociale sans horaires ni produits vérifiés, deux enseignes de coopérative et de négoce (écartées), un seul jour de marché sans liste d'exposants. Rien de daté par une source officielle.
+- Recherche web, Marcq-en-Barœul : trois marchés enregistrés sur un annuaire participatif qui signale lui-même des données périmées, des producteurs situés pour la plupart hors de la commune, un point Locavor de 2015 probablement fermé. Aucune liste d'exposants officielle.
+- Le guide des producteurs 2024 de Lille Métropole pourrait être la source datée qui manque : seule sa table des matières a été lue, pas les fiches. C'est la piste à ouvrir à la passe suivante.
+
+**Pourquoi rien n'est publié.** Aucune commune visée ne rend cinq commerces vérifiables avec une source datée. Une fiche isolée sortirait de la règle de groupement par commune.
+
+**Pistes non publiées** (anonymes) :
+- Wattrelos, une exploitation en vente directe au nom d'une personne physique : écartée pour doute sur une personne (déjà consignée).
+- Cambrai, une boutique bio d'utilité sociale, sans horaires ni produits vérifiés : en attente.
+- Cambrai, un magasin de producteurs près de la zone commerciale : en attente, adresse et enseigne à recouper.
+
+**Fiches écartées pour doute sur une personne** : une (Wattrelos), déjà comptée.
+
+**Point d'arrêt.** Passe suivante : ouvrir le guide des producteurs de Lille Métropole (2024) pour les communes de l'agglomération lilloise, à recouper avec le site de chaque ville. Sans source datée, le constat se répète.
+
+Total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
 ### Passe autonome du 8 décembre 2026 (Nord (59) visé, registre Agence Bio relu commune par commune) : aucune publication
 
 **Mode.** Backlog vide (0 demande « nouvelle », 1 « en_cours » inchangée). Mode 2.
