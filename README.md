@@ -64385,3 +64385,21 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas reprendre un département de cette liste sans une source nouvelle. Le déblocage le plus utile reste la reprise de Montataire, Roanne ou Muret sur leurs pages officielles lorsqu'elles répondent.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 8 décembre 2026, passe de fin de journée (mode 2 : Nord (59) relu au registre Agence Bio, rien publié)
+
+**Backlog.** 0 demande « nouvelle » ; 1 demande « en_cours » inchangée (doute sur une personne, rien publié, aucune réponse envoyée).
+
+**Classement, règles 41, 41.c et 93.** Métropole seule. Outre-mer écarté. Nord (59) retenu : déficit le plus élevé de la métropole hors Corse et Savoie. Il n'est pas la région de la passe précédente (Loire, région 84).
+
+**Commune, règle 41.d.** Les communes les plus peuplées sans fiche sont déjà dans les notes précédentes (Wattrelos, Marcq-en-Barœul, Cambrai, Lambersart, Armentières). Aucune n'est reprise ici.
+
+**Ce qui a été lu.** Registre Agence Bio, département 59, deux pages de cent opérateurs. Les communes qui y apparaissent avec vente aux particuliers (Lille, Villeneuve-d'Ascq, Roubaix, Wasquehal, Lambersart, Mons-en-Barœul, Halluin, etc.) sont des communes où le volume de commerces dépasse de loin le besoin d'une passe, ou qui ont déjà été sondées. Aucune source officielle nouvelle n'a été ouverte pour une commune sans fiche.
+
+**Pourquoi rien n'est publié.** Aucune commune ne rend cinq commerces vérifiés (source indépendante datée, adresse géocodée, activité confirmée). Une passe de plus sur les mêmes communes ne produit rien de nouveau : le point d'arrêt précédent reste valable.
+
+**Fiches écartées pour doute sur une personne** : une demande en_cours (producteur, Var) reste en attente, sans publication.
+
+**Point d'arrêt.** Ne pas reprendre le Nord sur le registre Agence Bio seul. Reprendre uniquement sur une page officielle de commune (marchés, commerces) qui répond, ou sur un site producteur daté. Si rien de nouveau ne sort, la prochaine passe devrait changer de méthode plutôt que de relire les mêmes sources.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
