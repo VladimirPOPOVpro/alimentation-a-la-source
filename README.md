@@ -64483,3 +64483,25 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas revenir sur Muret ni Plaisance-du-Touch sans un site officiel de commune à ouvrir. Choisir Oise (60) ou Loire (42) selon le déficit du jour, avec le site officiel de la commune en première source.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 8 décembre 2026, passe planifiée (mode 2 : Pas-de-Calais (62) visé, Lens sondée, rien publié)
+
+**Backlog.** 0 demande « nouvelle » ; la demande « en_cours » reste inchangée (doute sur une personne, rien publié, aucun email envoyé).
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule, outre-mer exclu, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr` (34 969 communes). Déficit le plus élevé : Nord (59), déjà éprouvé par de nombreuses communes sans succès (règle 247) ; puis Haute-Garonne (31), exclue par la réserve 41.c (passe précédente : Occitanie). Retenu : **Pas-de-Calais (62)**, Hauts-de-France, déficit d'environ 3,9 fiches, premier département de la liste non sondé ce jour-là.
+
+**Commune, règle 41.d.** Calais, Arras, Boulogne-sur-Mer, Liévin, Béthune et Nœux-les-Mines ont déjà des fiches. Commune la plus peuplée sans fiche : **Lens (32 920 habitants)**.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, département 62, première page de cent opérateurs : aucun opérateur de vente aux particuliers à Lens. Les entrées voisines (Bruay-la-Buissière, Hénin-Beaumont, Loison-sous-Lens) sont en production, distribution ou vente aux professionnels seulement.
+- Registre des entreprises : l'enseigne de magasin de producteurs « Prise Directe » est cessée, aucun de ses établissements n'est ouvert ; l'établissement le plus proche, à Vendin-le-Vieil, est fermé depuis 2022. Écarté (règle 2 : commerce fermé).
+- Site officiel de la ville (lens.fr) : certificat expiré, inaccessible depuis cet environnement. Rubrique marchés non lue.
+- Recherche web : aucun marché de producteurs ni point de vente en circuit court à Lens daté et vérifiable.
+
+**Pourquoi rien n'est publié.** Aucune fiche de Lens n'a deux sources indépendantes et actuelles concordantes ; le seul commerce de vente directe identifié est fermé. Cinq fiches groupées ne sont pas atteintes.
+
+**Fiches écartées pour doute sur une personne** : une entrée du registre 62 portant le nom d'une personne physique (production, vente aux professionnels seulement), non publiée et non nommée ici.
+
+**Point d'arrêt.** Passe suivante : ne pas relire Lens ni la page 1 du registre 62. Ouvrir en premier les sites officiels de Carvin (17 909 habitants, sans fiche) et d'Avion (17 435 habitants, sans fiche) ; si aucun ne liste de producteurs, appliquer la règle 247 pour le Pas-de-Calais et changer de département.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
