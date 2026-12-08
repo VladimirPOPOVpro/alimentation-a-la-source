@@ -13663,6 +13663,28 @@ Lignes anonymes, écrites à la passe du 8 octobre 2026 (cent quatre-vingt-quatr
   454) ; sa page sur le marché de Vannes a été ouverte avant ses mentions, rien de ce qu'elle porte ne nourrit une
   fiche (règle 252). **Arradon** : le site de la commune n'ouvre aucune connexion.
 
+### Passe autonome du 8 décembre 2026 (Nord (59) visé, Wattrelos sondée, descente non faite) : aucune publication
+
+**Mode.** Backlog : 0 demande « nouvelle », 1 « en_cours » inchangée (demande n° 13, doute sur une personne, rien publié). Mode 2.
+
+**Classement, règle 41.** Outre-mer écarté (règle 93) : La Réunion (974) reste en tête du déficit (16,9), hors du cadre de `lib/validateMerchants.ts`. Région de la passe précédente exclue : Loire (42). Retenu : Nord (59), déficit 4,7 sur les 1 310 fiches.
+
+**Commune, règle 41.d.** Wattrelos (40 847 habitants) est la plus peuplée du Nord sans fiche au décompte par adresse ; elle était déjà sondée à plusieurs passes.
+- Registre Agence Bio : 400 opérateurs du Nord lus (quatre pages de cent). Aucun opérateur à Wattrelos.
+- Recherche web : trois marchés hebdomadaires cités par des annuaires tiers. Les horaires du marché du jeudi divergent selon la source (8h–13h contre 8h30–12h30) ; le marché du dimanche place de la République paraît être le même que le marché du Laboureur, non confirmé. Le site de la Ville ne donne qu'une annonce de 2022 : pas de source officielle datée (règle 5).
+- Deux fermes en vente directe citées par un annuaire de producteurs : non vérifiées au registre ni sur leur propre site.
+- Les pages marchés de lille.fr ont répondu 404 à cette passe : la dette de la règle 11 à Lille reste ouverte.
+
+**Pourquoi rien n'est publié.** Wattrelos ne rend pas cinq commerces vérifiables sur une source officielle datée. La descente vers Marcq-en-Barœul (40 184 habitants) n'est pas faite dans cette passe : le registre y compte deux opérateurs vendant aux particuliers, à vérifier un par un.
+
+**Pistes non publiées** (anonymes) : Wattrelos, marchés hebdomadaires, horaires contradictoires entre annuaires tiers, site de la Ville daté de 2022 ; Wattrelos, deux fermes en vente directe, non vérifiées.
+
+**Point d'arrêt.** Passe suivante : Marcq-en-Barœul, à partir des deux opérateurs du registre qui vendent aux particuliers, puis le site de la Ville pour les marchés. Wattrelos à reprendre seulement si une liste de marchés datée paraît sur le site de la Ville.
+
+**Fiches écartées pour doute sur une personne** : aucune cette passe.
+
+Total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
 ### Passe autonome du 8 décembre 2026 (Nord (59) visé, marchés lillois re-sondés) : aucune publication
 
 - **Choix du secteur.** La formule donne La Réunion (974) en tête du déficit (16,9), mais les communes d'outre-mer sont hors du cadre de `lib/validateMerchants.ts` : non visée, comme le prévoit AGENT.md. Vient ensuite le Nord (59), déficit 4,7, avec 45 fiches. La passe précédente visait la Haute-Garonne (Occitanie) ; le Nord est en Hauts-de-France, la réserve de région est respectée. La commune la plus peuplée du Nord sans aucune fiche est Wattrelos, déjà sondée à plusieurs passes (voir ci-dessus) ; cette passe a repris Lille, qui porte la dette de marchés de la règle 11.
