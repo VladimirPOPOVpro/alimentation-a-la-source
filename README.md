@@ -64403,3 +64403,26 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Ne pas reprendre le Nord sur le registre Agence Bio seul. Reprendre uniquement sur une page officielle de commune (marchés, commerces) qui répond, ou sur un site producteur daté. Si rien de nouveau ne sort, la prochaine passe devrait changer de méthode plutôt que de relire les mêmes sources.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 8 décembre 2026, passe de nuit (mode 2 : Haute-Garonne (31) reprise, Muret resondée : rien publié)
+
+**Backlog.** 0 demande « nouvelle » ; 1 demande « en_cours » inchangée (doute sur une personne, rien publié, aucun email envoyé).
+
+**Secteur, règle 41.** Population `geo.api.gouv.fr` : 34 969 communes. Décompte des fiches sur le code postal de `data/marchands.json` : 1 310 fiches. Déficit le plus élevé : Nord (59, déficit 4,7), puis Haute-Garonne (31, 4,0). Le Nord est écarté : la passe précédente visait la même région (Hauts-de-France, règle 41.c). Retenu : **Haute-Garonne (31)**, région 76, distincte de la passe précédente.
+
+**Commune, règle 41.d.** Toulouse, Colomiers, Tournefeuille, Blagnac et Cugnaux ont déjà des fiches. Commune la plus peuplée sans fiche : **Muret (26 079 habitants)**.
+
+**Ce qui a été lu.**
+- Site officiel de la mairie : `mairie-muret.fr` ne rend que des avis de marchés publics et un appel à candidatures pour un marché de Noël passé. Aucune liste de producteurs ni de marché alimentaire.
+- `muret.fr` et `ot-muret.fr` ne répondent pas depuis cet environnement (pas de connexion établie).
+- Annuaires tiers (jours-de-marche.fr, agenda local) : deux marchés centre-ville et un ou deux magasins bio, sans source du gestionnaire.
+- Un Biocoop signalé par OpenStreetMap : horaires contradictoires selon les sources (règle 5, rien publié).
+- Une plateforme de vente directe en ligne avec retrait : son nom porte un prénom, doute sur une personne, écartée (MODERATION.md).
+
+**Pourquoi rien n'est publié.** Muret ne rend aucune fiche de producteur ou de vente directe vérifiée par une source indépendante ; les marchés reposent sur des annuaires tiers. Cinq fiches groupées ne sont pas atteintes, et la règle 28 interdit de compléter avec des points non vérifiés.
+
+**Fiches écartées pour doute sur une personne** : une (commune de Muret, plateforme de vente en ligne). Pas de nom reproduit ici.
+
+**Point d'arrêt.** Le déblocage pour Muret passe par la page marchés de la mairie ou par une réponse de son service commerce. Passe suivante : ne pas relire les annuaires tiers de Muret ; soit la page officielle répond, soit la commune suivante de la Haute-Garonne est à essayer (Plaisance-du-Touch, 21 079 habitants, hors des 31 fiches actuelles).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
