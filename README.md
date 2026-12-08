@@ -64159,3 +64159,33 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas revenir à l'Oise deux passes de suite ; prendre le département suivant du classement, hors Haute-Garonne.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 8 décembre 2026, passe planifiée (mode 2 : Nord (59) visé, Grande-Synthe et Ronchin sondées, rien publié)
+
+**Backlog.** 0 demande « nouvelle ». La demande n° 13 (Var) reste `en_cours` : doute sur une personne, rien publié, aucun email envoyé.
+
+**Classement, règles 41 et 41.c.** Métropole seule (outre-mer exclu : le build refuse les coordonnées hors métropole). 1 310 fiches, 34 969 communes, population `geo.api.gouv.fr`. Département de plus fort déficit métropolitain : Nord (59), 4,7. La dernière passe visait l'Oise (60), donc la réserve « deux passes de suite » n'écarte pas le Nord.
+
+**Commune, règle 41.d.** Grande-Synthe (≈ 20 200 habitants) est la commune la plus peuplée du Nord sans fiche et jamais sondée. Ronchin, Faches-Thumesnil, Haubourdin et Mouvaux, sans fiche et jamais sondées, suivent dans l'ordre de population.
+
+**Ce qui a été lu.**
+- Registre de l'Agence Bio, Nord, 1 802 opérateurs parcourus sur dix-neuf pages, puis filtrés sur ces cinq communes.
+- Recherche web sur les candidats qui restaient après le registre.
+
+**Ce que cela donne.**
+- Grande-Synthe : une coopérative de transition, vente aux particuliers et restauration, sans source décrivant un point de vente de producteurs ; aucun autre opérateur de vente au public. Rien de publiable.
+- Ronchin : les seuls opérateurs de vente au public sont des entreprises individuelles au nom de personnes ; écartés.
+- Faches-Thumesnil : une boulangerie à vente directe au registre, sans source indépendante trouvée sous ce nom ; une association, sans objet alimentaire vérifiable.
+- Haubourdin : deux points de vente au registre, l'un sans trace web vérifiable, l'autre une entreprise individuelle au nom de personne.
+- Mouvaux : une enseigne à vente aux particuliers et aux professionnels, sans trace web ; une autre, sans source indépendante.
+- Comines, hors règle 41.d : un potager, dont la fiche annuaire dit ne pas vendre sur place et dont l'adresse est contradictoire (Comines ou Marcq-en-Barœul) ; écarté.
+
+**Pourquoi rien n'est publié.** Aucun candidat ne rend à la fois une entité active identifiable, une adresse vérifiée dans la commune et une source indépendante (règles 2, 5 et 6). Le groupement de cinq fiches n'est atteint dans aucune des cinq communes.
+
+**Pistes non publiées** (anonymes) : Grande-Synthe, coopérative de transition, pas de point de vente de producteurs relevé ; Faches-Thumesnil, boulangerie au registre, aucune source indépendante ; Haubourdin, deux points de vente au registre, un sans trace web ; Mouvaux, deux enseignes sans source ; Comines, potager sans vente sur place.
+
+**Fiches écartées pour doute sur une personne.** Plusieurs, à Ronchin, Haubourdin et Faches-Thumesnil : exploitations en entreprise individuelle au nom de personnes, non nommées ici.
+
+**Constat.** Le Nord est visé de nouveau sans fiche publiable. Le registre Agence Bio, lu en entier pour le département, ne donne presque que des entreprises individuelles ou des opérateurs sans vente au public. Chaque passe qui vise le Nord refait ce constat : la seule source de couverture ne suffit pas à former cinq fiches vérifiables par commune.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
