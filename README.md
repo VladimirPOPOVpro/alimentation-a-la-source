@@ -13663,6 +13663,39 @@ Lignes anonymes, écrites à la passe du 8 octobre 2026 (cent quatre-vingt-quatr
   454) ; sa page sur le marché de Vannes a été ouverte avant ses mentions, rien de ce qu'elle porte ne nourrit une
   fiche (règle 252). **Arradon** : le site de la commune n'ouvre aucune connexion.
 
+### Passe autonome du 8 décembre 2026 (Nord (59) visé, registre Agence Bio relu commune par commune) : aucune publication
+
+**Mode.** Backlog vide (0 demande « nouvelle », 1 « en_cours » inchangée). Mode 2.
+
+**Classement, règle 41.** Outre-mer écarté (le validateur ne rend que la métropole). La passe précédente, selon l'historique git, visait le Calvados (14, Normandie) : la réserve des deux passes de suite écarte donc la Normandie. Retenu : Nord (59), déficit 4,69 sur 1 310 fiches comptées sur le code postal, devant la Haute-Garonne (31, 3,96) et l'Oise (60, 3,77).
+
+**Commune, règle 41.d.** Les communes du 59 les plus peuplées sans fiche restent Wattrelos, Marcq-en-Barœul, Cambrai, Maubeuge, Lambersart, Armentières, La Madeleine, Mons-en-Barœul, Coudekerque-Branche, Wasquehal, Halluin, Denain, Croix, Grande-Synthe, Ronchin et Faches-Thumesnil. Elles sont déjà consignées dans les passes précédentes.
+
+- Registre Agence Bio, les 1 802 opérateurs du 59 (toutes les pages) relus, filtrés sur la vente aux particuliers et sur la ville de l'adresse. Aucune commune n'en rend cinq utilisables :
+  - Wattrelos : une enseigne de grande distribution et un établissement médico-social (écartés) ; une entrée au nom d'une personne physique (doute sur une personne, écartée).
+  - Cambrai : trois commerces bio à nom commercial (une boutique indépendante, une enseigne de réseau, une autre), sans horaires ni produits relevés auprès d'une source officielle.
+  - Haubourdin : deux commerces à nom commercial sans horaires ni produits relevés ; une entrée au nom d'une personne physique (écartée) ; des enseignes de grande distribution (écartées).
+  - Coudekerque-Branche : un commerce à nom commercial sans source datée ; le reste est de la grande distribution (écarté).
+  - Grande-Synthe : une coopérative de transition écologique à nom commercial, sans horaires ni produits vérifiés ; deux entrées au nom de personnes physiques (écartées).
+  - Croix, Faches-Thumesnil, Ronchin, Halluin, Maubeuge, Wasquehal, Marcq-en-Barœul, Lambersart, Armentières, Mons-en-Barœul, Denain : une ou deux exploitations à nom commercial au mieux, le reste hors sujet, industriel, médico-social, ou au nom de personnes physiques.
+- Aucune source web nouvelle n'a été ajoutée à cette passe.
+
+**Pourquoi rien n'est publié.** Aucune commune du Nord ne rend cinq commerces vérifiables avec les sources actuelles. Les commerces à nom commercial sont au plus trois par commune, et sans source datée (horaires, produits, adresse confirmée par la Ville ou par le commerce lui-même). Une fiche isolée sortirait de la règle de groupement par commune.
+
+**Pistes non publiées** (anonymes) :
+- Wattrelos, une exploitation en vente directe au nom d'une personne physique : écartée pour doute sur une personne.
+- Haubourdin, une exploitation en vente directe au nom d'une personne physique : écartée pour doute sur une personne.
+- Grande-Synthe, deux exploitations en vente directe au nom de personnes physiques : écartées pour doute sur une personne.
+- Cambrai, trois commerces bio à nom commercial, sans source datée : en attente.
+- Haubourdin, deux commerces à nom commercial, sans source datée : en attente.
+- Grande-Synthe, une coopérative à nom commercial, sans horaires ni produits vérifiés : en attente.
+
+**Fiches écartées pour doute sur une personne** : quatre entrées (Wattrelos, Haubourdin, Grande-Synthe deux), toutes au registre, aucune publiée.
+
+**Point d'arrêt.** Passe suivante : Nord reste la tête du classement. Il ne peut pas former une zone de cinq fiches avec les sources actuelles ; une source datée (rubrique marchés de la Ville, liste d'exposants publiée par un marché, ou annuaire de producteurs localisé) est le seul déblocage. Sans elle, la passe reprendra le même constat.
+
+Total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
 ### Passe autonome du 7 décembre 2026 (Nord (59) visé, Mons-en-Barœul sondée) : aucune publication
 
 **Mode.** Backlog vide (0 demande « nouvelle », 1 « en_cours » inchangée). Mode 2.
