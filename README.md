@@ -64505,3 +64505,21 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas relire Lens ni la page 1 du registre 62. Ouvrir en premier les sites officiels de Carvin (17 909 habitants, sans fiche) et d'Avion (17 435 habitants, sans fiche) ; si aucun ne liste de producteurs, appliquer la règle 247 pour le Pas-de-Calais et changer de département.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 8 décembre 2026, passe de fin de session (mode 2 : Haute-Garonne (31) sondée, Muret reste la commune éprouvée, rien publié)
+
+**Backlog.** 0 demande « nouvelle ». Une demande « en_cours » (ajout, Var, producteur) reste inchangée : doute sur une personne, rien publié, aucun email envoyé.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr` (34 969 communes). Déficit le plus élevé : Nord (59), déjà éprouvé ; Haute-Garonne (31) ensuite, sondée à plusieurs passes, pas de reprise de la même région que la passe précédente (Hauts-de-France, Pas-de-Calais). Retenu : **Haute-Garonne (31)**.
+
+**Commune, règle 41.d.** Toulouse, Colomiers, Tournefeuille, Blagnac et Cugnaux ont déjà des fiches. Commune la plus peuplée sans fiche : **Muret (26 079 habitants)**, déjà sondée sans succès à plusieurs passes ; rien de neuf n'a été trouvé.
+
+**Ce qui a été lu.** Registre Agence Bio, département 31, première page de cent opérateurs : les entrées de Blagnac et de Saint-Jean sont en production ou vente aux professionnels ; à L'Union, une seule entrée déclare la vente aux particuliers, sans commerce identifiable en commune de vente directe ni fiche vérifiable. Aucun point de vente en circuit court à Muret à deux sources concordantes et actuelles.
+
+**Pourquoi rien n'est publié.** Aucune commune de la descente n'a deux sources indépendantes et actuelles concordantes pour cinq commerces groupés. Rien n'est inventé.
+
+**Pistes non publiées (anonymes, Haute-Garonne).** Une entrée du registre 31 désignant une personne physique (production, vente aux professionnels seulement) : non publiée, non nommée.
+
+**Point d'arrêt.** Passe suivante : ne pas relire Muret ni la première page du registre 31. Changer de département selon la règle 41 (déficit le plus élevé hors Hauts-de-France et hors Occitanie) ; les communes de la Seine-Saint-Denis et de l'Ille-et-Vilaine sont déjà éprouvées (règle 247), donc la descente reprend à la commune suivante sans refaire le criblage.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
