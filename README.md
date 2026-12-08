@@ -64523,3 +64523,17 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas relire Muret ni la première page du registre 31. Changer de département selon la règle 41 (déficit le plus élevé hors Hauts-de-France et hors Occitanie) ; les communes de la Seine-Saint-Denis et de l'Ille-et-Vilaine sont déjà éprouvées (règle 247), donc la descente reprend à la commune suivante sans refaire le criblage.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 9 décembre 2026 (mode 2 : aucune publication)
+
+**Backlog.** 0 demande « nouvelle » ; une demande « en_cours » reste inchangée (doute sur une personne, rien publié).
+
+**Secteur, règles 41, 41.c et 247.** Calcul brut relu sur geo.api.gouv.fr (34 969 communes, métropole), 1 310 fiches comptées sur le code postal : déficit le plus fort au Nord (59), puis Haute-Garonne (31), Seine-Saint-Denis (93) et Oise (60). La Haute-Garonne est exclue par la règle 41.c (passe précédente en Occitanie). La Seine-Saint-Denis et le Nord sont déjà au-delà de la borne de douze communes de la règle 247.
+
+**Ce qui a été lu.** Liste des fiches existantes du 59 et du 60 (aucune nouvelle source ouverte pour une commune sans fiche). Site de la Ville de Creil joignable, non lu ; site de la Ville de Compiègne répond par une redirection, non lu.
+
+**Pourquoi rien n'est publié.** Aucun commerce nouveau n'a été instruit à deux sources indépendantes et actuelles : la passe n'a pas trouvé de commune neuve à sonder dans les départements retenus par le calcul.
+
+**Point d'arrêt.** Le calcul brut renvoie sans cesse vers le Nord et la Haute-Garonne, déjà éprouvés. Passe suivante : ouvrir la rubrique marchés du site de Creil et les pages suivantes du registre Agence Bio pour l'Oise, ou, si rien ne sort, choisir un département à déficit moindre sans contrevenir à la règle 41.c.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
