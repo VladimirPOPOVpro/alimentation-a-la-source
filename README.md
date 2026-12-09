@@ -64860,3 +64860,24 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ouvrir la rubrique marchés du site de la mairie de Ramonville-Saint-Agne et la fiche de « Saveurs D'Ici » ; si la commune ne rend toujours pas cinq fiches, descendre à Fonsorbes ou Saint-Jean. Pas de Haute-Garonne deux passes de suite (règle 41.c) : la passe suivante vise autre chose que l'Occitanie.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
+
+## Passe autonome du 9 décembre 2026, passe de 15:44 (mode 2 : Nord (59) visé, Wattrelos reprise, rien publié)
+
+**Backlog.** 0 demande « nouvelle » ; la demande « en_cours » reste inchangée (doute sur une personne, rien publié).
+
+**Secteur, règles 41 et 41.c.** Calcul relu sur geo.api.gouv.fr (métropole seule), 1 310 fiches comptées sur le code postal. Déficit le plus fort en métropole : Nord (59, 4,7), puis Haute-Garonne (31, 4,0) et Oise (60, 3,8). La passe précédente visait la Haute-Garonne (Occitanie) : règle 41.c, la passe ne vise donc pas l'Occitanie. Le Nord est en Hauts-de-France, région de la passe de midi, mais pas de la passe immédiatement précédente.
+
+**Commune, règle 41.d.** Wattrelos (40 847 habitants) reste la plus peuplée du Nord sans fiche. Elle est sondée à plusieurs passes sans source à jour ; cette passe ne reprend pas la même recherche.
+
+**Ce qui a été lu.** Recherche web « Bienvenue à la ferme Nord » : la page régionale du réseau est la seule source de référence ; les exploitations citées par les documents (salons, communiqués) ne donnent ni horaires ni produits vérifiés, et ne font pas un groupement par commune. Recherche web « Armentières marchés » : les annuaires participatifs (jours-de-marche.fr, Que Choisir, Mappy) donnent deux marchés et un magasin de producteurs situé à La Chapelle-d'Armentières, commune voisine, sans horaires vérifiés ; le site officiel de la Ville n'apparaît pas dans les résultats.
+
+**Pourquoi rien n'est publié.** Aucune commune du Nord ne rend cinq commerces vérifiés par deux sources indépendantes et actuelles (règles 6 et 28). Les annuaires tiers ne suffisent pas à dater un fait, et le registre de l'Agence Bio pour le Nord ne donne en tête que des distributeurs et des exploitations identifiées par des noms patronymiques (écartées pour doute sur une personne, non nommées, ne se rouvrent pas).
+
+**Pistes non publiées (anonymes, Nord).**
+- Armentières, site officiel de la Ville non trouvé par la recherche : **déblocage** : rubrique marchés du site officiel de la commune, horaires et liste d'exposants.
+- La Chapelle-d'Armentières, magasin de producteurs (commune voisine, hors du groupement) : **déblocage** : site ou fiche du commerce, horaires confirmés par une source datée.
+- Bienvenue à la ferme, Nord : exploitations citées par les communiqués de salon, à reprendre une à une par commune, une fois la page régionale du réseau lue.
+
+**Point d'arrêt.** Passe suivante : ouvrir la page régionale de Bienvenue à la ferme (Nord-Pas-de-Calais) et le site officiel de la Ville d'Armentières avant toute recherche web. Si aucun des deux ne donne cinq commerces vérifiables, descendre à Marcq-en-Barœul ou Cambrai selon la règle 41.d, et appliquer la règle 247 si toutes les communes du Nord restent vides.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
