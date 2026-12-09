@@ -64788,3 +64788,29 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : reprendre le 93 à Épinay-sur-Seine, puis Bobigny, avec la rubrique marchés de la commune. Le 31 et le 59 restent en tête mais ne sont pas visés la passe suivante (règle 41.c et épuisement du Nord). Le 2B n'est pas visé la passe suivante (règle 41.c).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
+
+## Passe autonome du 9 décembre 2026, passe de fin de journée (mode 2 : Haute-Garonne (31) visée, Ramonville-Saint-Agne et Seysses sondées au registre, rien publié)
+
+**Backlog.** 0 demande « nouvelle » ; 1 demande « en_cours » inchangée (doute sur une personne, rien publié).
+
+**Secteur, règles 41 et 41.c.** Population `geo.api.gouv.fr`, 1 310 fiches comptées sur le code postal, total métropolitain 66,2 millions. Le Nord (59) reste épuisé (registre lu en entier, notes précédentes). Le 31 suit au rang du déficit (4,0) et n'a pas été visé la passe précédente : retenu. Le 2B est exclu par la règle 41.c (visé la veille).
+
+**Commune, règle 41.d.** Les communes du 31 sans fiche, par population : Muret (sondée à plusieurs reprises), Plaisance-du-Touch et Balma (sondées), Ramonville-Saint-Agne (15 158 habitants, première non sondée), puis Fonsorbes, Saint-Jean, Castelginest, Villeneuve-Tolosane, Seysses. Toulouse et Colomiers ont déjà des fiches : hors règle 41.d.
+
+**Ce qui a été lu.** Registre Agence Bio, département 31, 2 860 opérateurs lus (vingt-neuf pages de cent), filtrés sur les communes ci-dessus.
+- Ramonville-Saint-Agne : une boulangerie et un grossiste ; aucun point de vente en circuit court identifiable.
+- Seysses : une ferme en vente directe au registre (catégorie et horaires non vérifiés, aucune seconde source) ; le reste relève de personnes physiques ou de grossistes.
+- Fonsorbes, Saint-Jean, Villeneuve-Tolosane, Castelginest : entrées de grossistes, de snacking ou de particuliers ; rien d'exploitable sans seconde source.
+
+**Pourquoi rien n'est publié.** Aucune commune du 31 sans fiche ne rend cinq commerces vérifiables par deux sources indépendantes et actuelles (règles 6 et 28).
+
+**Pistes non publiées (anonymes, Haute-Garonne).**
+- Ferme en vente directe de Seysses (registre) : déblocage par son point de vente, ses horaires et son site.
+- Ferme en vente directe de Castanet-Tolosan (registre, commune déjà sondée) : déblocage par une seconde source.
+- Ferme de Cugnaux (registre, vente aux particuliers, commune déjà pourvue de deux fiches) : hors règle 41.d tant que la commune est pourvue.
+
+**Fiches écartées pour doute sur une personne** : plusieurs entrées du registre 31 au nom de personnes physiques (Auterive, Seysses, Fonsorbes, Muret, Leguevin, Balma), non nommées ; ne se rouvrent pas.
+
+**Point d'arrêt.** Passe suivante : Ramonville-Saint-Agne avec la rubrique marchés de la commune et l'office de tourisme ; puis Fonsorbes. Le 31 n'est pas visé deux passes de suite (règle 41.c) : la passe suivante vise le 60 (Oise) ou le 42 (Loire) selon le déficit.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
