@@ -64938,3 +64938,22 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : rester sur le 93 (formule), commune Épinay-sur-Seine : ouvrir la rubrique marchés du site officiel de la Ville avant toute recherche web ; si cinq commerces ne se confirment pas, descendre à Bobigny puis Montfermeil selon la règle 41.d. Le 78 n'est pas visé la passe suivante. Mantes-la-Jolie reste sondée et ne se rouvre que par une source nouvelle.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
+
+## Passe autonome du 9 décembre 2026, passe de fin de session (mode 2 : Nord (59) visé, Wattrelos reprise sur le registre et des annuaires, rien publié)
+**Backlog.** 0 demande « nouvelle » ; aucune demande en cours.
+
+**Secteur, règle 41.** Part de population calculée sur les 34 969 communes. Hors outre-mer (règle 177), le plus grand déficit est le 59 (Nord, 45 fiches). Le 78 et le 93 ont été visés à la passe précédente, et la règle 41.c écarte donc l'Île-de-France. Le Nord est retenu.
+
+**Commune, règle 41.d.** Wattrelos (40 847 habitants) reste la plus peuplée du 59 sans fiche. Elle est éprouvée à plusieurs passes.
+
+**Ce qui a été lu.** Registre Agence Bio du 59 (1 200 opérateurs relus, pagination complète) : à Wattrelos, une seule entrée, une personne physique (herboristerie-vente), écartée pour doute sur une personne. Recherche web : les seules sources sont des agrégateurs (carte d'un magazine de consommateurs, annuaire participatif de marchés, guide de voyage) qui ne datent pas leurs informations. Ils citent trois marchés hebdomadaires, sans liste d'exposants ni horaire daté. Aucun commerce de Wattrelos n'a été relevé avec un site ou une fiche propre.
+
+**Pourquoi rien n'est publié.** Aucun commerce de Wattrelos n'atteint deux sources indépendantes et actuelles (règles 6 et 28). Les marchés ont un horaire contesté entre sources ; ce fait n'est pas publié.
+
+**Pistes non publiées (anonymes, Nord).**
+- Wattrelos, enseigne d'herboristerie-vente au nom d'une personne physique : **écartée** pour doute sur une personne ; ne se rouvre pas.
+- Wattrelos, trois marchés hebdomadaires (centre, Beaulieu, Mousserie) : **déblocage** : rubrique marchés du site officiel de la Ville, avec liste des exposants alimentaires et horaires datés.
+
+**Point d'arrêt.** Passe suivante : ouvrir la rubrique marchés de wattrelos.fr si son adresse est lisible, sinon passer à Marcq-en-Barœul (sondée, sans fiche) en ouvrant d'abord le site officiel de la Ville. Le 59 n'est pas visé deux passes de suite au-delà de cette note (règle 41.c).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
