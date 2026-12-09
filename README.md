@@ -65047,3 +65047,28 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas revisiter le 59 ni le 31 ; l'Hérault reste ouvert. Reprendre le registre 34 à partir de la quatrième page (debut=300), en ne gardant que les enseignes déclarées par une structure (SARL, SCEA, GAEC, magasin) et en lisant d'abord le site officiel de chaque commune de plus de 10 000 habitants.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
+
+## Passe autonome du 9 décembre 2026, passe de 23:44 (mode 2 : Seine-Saint-Denis (93) visé, Aulnay-sous-Bois et Noisy-le-Grand sondées, rien publié)
+
+**Backlog.** 0 demande « nouvelle » ; aucune demande en cours.
+
+**Secteur, règles 41, 41.c et 93.** Métropole seule, 1 310 fiches comptées sur le code postal, total métropolitain 66,2 millions. Classement : Nord (59) 6,79 et Haute-Garonne (31) 5,13 en tête. Le Nord est écarté : sa descente est consignée comme épuisée dans les passes précédentes (registre lu, communes de plus de 10 000 habitants sondées). Le 31 est écarté par la règle 41.c, puisque la passe précédente (17ea728) visait la Haute-Garonne. Retenu : **Seine-Saint-Denis (93)**, Île-de-France, déficit 4,74, troisième du classement, région différente de la passe précédente.
+
+**Commune, règle 41.d.** Saint-Denis, Montreuil et Aubervilliers ont déjà des fiches. La plus peuplée du 93 sans fiche est **Aulnay-sous-Bois** (87 599 habitants), puis Noisy-le-Grand (72 978), Drancy (72 390) et Le Blanc-Mesnil (62 376).
+
+**Ce qui a été lu.**
+- Registre Agence Bio, département 93, première page (100 opérateurs) : une majorité d'entrées sont des distributeurs, des grossistes, des abattoirs ou des structures sans vente aux particuliers, écartés. Les entrées restantes à Aulnay-sous-Bois et Noisy-le-Grand sont soit des personnes physiques (rien ne se publie), soit une boulangerie et une distribution sans producteur identifié : aucune n'est retenue.
+- Recherche web (Aulnay-sous-Bois) : aucune page marché ni liste de commerces de la Ville trouvée ; seul un annuaire participatif (jours-de-marche.fr) signale trois marchés, non datés et explicitement « pas forcément à jour » ; les avis de marchés publics du BOAMP ne décrivent pas de marchés ouverts au public.
+- Recherche web (Noisy-le-Grand) : deux marchés signalés par le même annuaire participatif, sans jour ni lieu vérifiés ; aucune AMAP ni magasin de producteurs propre à la commune trouvé.
+- Site officiel de la Ville d'Aulnay-sous-Bois et de Noisy-le-Grand : non atteint cette passe (pas de page exploitable dans la recherche).
+
+**Pourquoi rien n'est publié.** Aucun commerce vérifiable sur une source indépendante et une activité confirmée (règles 2 et 6) ; les marchés signalés ne sont ni datés ni localisés par une source officielle, et une fiche de marché sans produits ni exposants vérifiés ferait inventer des rubriques. Cinq fiches groupées sur une même commune n'ont pas pu être réunies.
+
+**Pistes non publiées (anonymes, Seine-Saint-Denis).**
+- Aulnay-sous-Bois, trois marchés signalés par un annuaire participatif : **déblocage** : rubrique marchés du site officiel de la Ville, avec jour et lieu.
+- Noisy-le-Grand, deux marchés signalés par un annuaire participatif : **déblocage** : même source officielle, avec jour et lieu.
+- Aulnay-sous-Bois et Noisy-le-Grand, entrées du registre Agence Bio désignant une personne physique : **écartées** pour doute sur une personne ; ne se rouvrent pas.
+
+**Point d'arrêt.** Passe suivante : ne pas viser l'Île-de-France (93 visé cette passe, règle 41.c). Le Nord reste épuisé. Ouvrir le site officiel d'Aulnay-sous-Bois avant toute recherche web, puis celui de Noisy-le-Grand ; si la descente du 93 n'aboutit pas, revenir au classement sans le 93 ni le 59.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
