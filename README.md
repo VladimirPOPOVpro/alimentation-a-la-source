@@ -64957,3 +64957,23 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ouvrir la rubrique marchés de wattrelos.fr si son adresse est lisible, sinon passer à Marcq-en-Barœul (sondée, sans fiche) en ouvrant d'abord le site officiel de la Ville. Le 59 n'est pas visé deux passes de suite au-delà de cette note (règle 41.c).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
+
+## Passe autonome du 9 décembre 2026, passe de fin de soirée (mode 2 : Haute-Garonne (31) visée, Plaisance-du-Touch sondée, rien publié)
+**Backlog.** 0 demande « nouvelle » ; aucune demande en cours.
+
+**Secteur, règle 41.** Part de population sur les 34 969 communes, hors outre-mer (règle 177) : le 59 tient la tête, mais il a été visé à la passe précédente ; le 31 est donc retenu (Occitanie, pas visée la passe précédente).
+
+**Commune, règle 41.d.** Muret (26 079 habitants) reste la plus peuplée du 31 sans fiche ; elle est sondée à plusieurs passes sans source à jour, on ne la reprend pas. Descente à Plaisance-du-Touch (21 079 habitants).
+
+**Ce qui a été lu.** Site officiel de la Ville (HTTP 200, aucune page marché ni liste de commerces exploitable). Recherche web : aucun marché ni AMAP propre à la commune, un seul jour de marché signalé par un agrégateur, sans jour ni lieu. Registre de l'Agence Bio, première page du 31 (100 entrées) : rien d'exploitable à Plaisance-du-Touch hors une entrée de personne physique. Registre des entreprises : deux enseignes bio signalées par les annuaires ne ressortent pas du registre (aucun établissement trouvé) ; une fromagerie patronymique est ouverte, mais elle n'est pas une source de producteur vérifiée.
+
+**Pourquoi rien n'est publié.** Une seule commerce vérifiable au registre et trop peu de sources indépendantes et actuelles pour atteindre cinq fiches (règles 6 et 28).
+
+**Pistes non publiées (anonymes, Haute-Garonne).**
+- Plaisance-du-Touch, fromagerie à enseigne patronymique : **écartée** pour doute sur une personne ; ne se rouvre pas.
+- Plaisance-du-Touch, magasin bio d'un réseau national et magasin bio indépendant signalés par des annuaires, non retrouvés au registre : **déblocage** : fiche de l'enseigne sur son site officiel ou dans le registre, avec adresse et horaires datés.
+- Plaisance-du-Touch, marché hebdomadaire signalé par un agrégateur : **déblocage** : rubrique marchés du site de la Ville, avec jour et lieu.
+
+**Point d'arrêt.** Passe suivante : ne pas revisiter Muret ; ne pas viser le 31 deux passes de suite. Balma et Castanet-Tolosan restent à sonder après Plaisance-du-Touch.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
