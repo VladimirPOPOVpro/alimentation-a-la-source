@@ -64567,3 +64567,31 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ouvrir la page « Les halles » de ville-chaumont.fr ; chercher la raison sociale du magasin de producteurs au registre ; si Chaumont ne rend toujours pas cinq fiches, descendre à Langres puis Bar-sur-Aube, par population, en gardant le 52 (règle 41.c : la région 44 n'est pas reprise la passe suivante).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 9 décembre 2026, passe planifiée (mode 2 : Nord (59) visé, Lambersart sondée au registre, rien publié)
+
+**Backlog.** 0 demande « nouvelle » ; 1 demande « en_cours » inchangée (doute sur une personne, rien publié).
+
+**Classement, règles 41 et 41.c.** Métropole seule (les départements d'outre-mer sont hors du contrôle de `lib/validateMerchants.ts`). Déficit le plus élevé : Nord (59, 6,8), devant la Haute-Garonne (31, 5,1). La passe précédente visait la Haute-Marne (52, Grand Est) : pas de conflit de région avec le Nord.
+
+**Commune, règle 41.d.** Communes du Nord sans fiche, par population : Wattrelos (40 847, déjà sondée sans succès les 8 décembre), Marcq-en-Barœul (40 184), Cambrai (31 134), Maubeuge (28 767), Lambersart (27 090).
+
+**Ce qui a été lu.** Registre Agence Bio, département 59, dix-neuf pages de cent opérateurs (1 804 lus), filtrées sur les communes ci-dessus et sur leurs entrées « vente aux particuliers » :
+- Marcq-en-Barœul : moins de trois entrées de vente aux particuliers, dont une seule est une enseigne de commerce ; pas assez pour cinq fiches.
+- Cambrai : quatre entrées ; une chaîne de magasins bio (règle 3, à relire sur sa page de magasin), une enseigne de vente en ligne et un distributeur de gros (écarté). Trois candidats au plus.
+- Maubeuge : quatre entrées, dont une grande surface (hors sujet), un établissement de travail protégé et un magasin de jardin dont le site reste à ouvrir. Pas assez pour cinq fiches.
+- Lambersart : cinq entrées de vente aux particuliers ; deux sont des entreprises individuelles dont le nom est celui d'une personne (écartées pour doute sur une personne, non nommées), les autres demandent une vérification au registre des entreprises et un site officiel avant toute inscription.
+
+**Pourquoi rien n'est publié.** Aucune des cinq communes n'atteint cinq fiches vérifiées par deux sources indépendantes et actuelles (règles 6 et 28). Le registre seul ne suffit pas : aucun site de commerce n'a été ouvert, aucune photo ni horaire n'a été relevé. Wattrelos ne rend toujours rien.
+
+**Pistes non publiées (anonymes, Nord).**
+- Cambrai, magasin bio de réseau : déblocage par la page du magasin sur le site du réseau, horaires du point de vente et photo libre.
+- Maubeuge, magasin de jardin : déblocage par le site du magasin et le registre des entreprises.
+- Lambersart, trois entrées du registre : déblocage par les raisons sociales exactes au registre et les sites des commerces.
+- Marcq-en-Barœul : déblocage par la rubrique marchés du site de la commune.
+
+**Fiches écartées pour doute sur une personne** : deux entrées du registre 59 à Lambersart, non nommées.
+
+**Point d'arrêt.** Passe suivante : Lambersart d'abord, en ouvrant le site officiel de la commune (rubrique marchés), puis les sites des trois commerces ; si la commune ne rend toujours pas cinq fiches, descendre à Marcq-en-Barœul, puis à Cambrai. La passe suivante ne reprend pas les Hauts-de-France (règle 41.c : pas deux passes de suite dans la même région).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
