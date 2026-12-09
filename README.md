@@ -64640,3 +64640,25 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ouvrir la rubrique marchés du site de la commune d'Armentières ; si Armentières ne rend toujours pas cinq fiches, descendre à Marcq-en-Barœul et Cambrai déjà éprouvées ; sinon passer à La Madeleine ou Mons-en-Barœul (par population), dans le Nord, en gardant la règle 41.c.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
+
+## Passe autonome du 9 décembre 2026, passe planifiée de fin de matinée (mode 2 : Haute-Garonne (31) visée, Muret et voisines sondées au registre, rien publié)
+
+**Backlog.** 0 demande « nouvelle » ; 1 demande « en_cours » inchangée (doute sur une personne, rien publié).
+
+**Classement, règles 41 et 41.c.** Métropole seule. Déficit le plus élevé : Nord (59, 6,8), mais le Nord (Hauts-de-France) a été visé par la passe précédente : la règle 41.c l'exclut. Vient ensuite la Haute-Garonne (31, Occitanie, 5,1 ; 24 fiches publiées). Aucun conflit de région.
+
+**Commune, règle 41.d.** Communes de la Haute-Garonne sans fiche, par population : Muret (26 079), Plaisance-du-Touch (21 079), Balma (17 772), Castanet-Tolosan (15 317), Ramonville-Saint-Agne (15 158). Muret reste la commune la plus peuplée sans fiche.
+
+**Ce qui a été lu.** Registre Agence Bio, département 31, 2 861 opérateurs lus (vingt-neuf pages de cent), filtrés sur ces communes et sur les entrées « vente aux particuliers ». Une dizaine d'entrées de vente à Muret, Plaisance-du-Touch, Ramonville-Saint-Agne et Castanet-Tolosan désignent des personnes physiques en entreprise individuelle : écartées pour doute sur une personne, non nommées. Le reste se compose de grandes surfaces (hors sujet), de grossistes et de vente en ligne.
+
+**Pourquoi rien n'est publié.** Aucune commune de ce secteur ne rend cinq commerces vérifiables : les candidats restants n'ont ni site ouvert, ni horaires, ni photo relevés, et deux sources indépendantes manquent (règles 6 et 28). Un groupement sur une agglomération (règle 28) demanderait de sourcer chaque commune séparément, ce qui n'a pas été fait dans cette passe.
+
+**Pistes non publiées (anonymes, Haute-Garonne).**
+- Castanet-Tolosan, ferme en vente directe (registre, sans site) : déblocage par le site de la ferme et son adresse de vente.
+- Ramonville-Saint-Agne, vente bio en entreprise (registre, sites à ouvrir) : déblocage par la page du point de vente et l'adresse exacte.
+
+**Fiches écartées pour doute sur une personne** : une dizaine d'entrées du registre 31 (Muret, Plaisance-du-Touch, Ramonville-Saint-Agne, Castanet-Tolosan), non nommées ; une enseigne à prénom en Haute-Garonne, écartée pour doute, non nommée.
+
+**Point d'arrêt.** Passe suivante : ne pas reprendre l'Occitanie (règle 41.c : pas deux passes de suite dans la même région). Le déficit le plus élevé hors Hauts-de-France et Occitanie est la Seine-Saint-Denis (93, Île-de-France, 4,7) ; sa commune la plus peuplée sans fiche sera à vérifier au registre avant toute visite.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
