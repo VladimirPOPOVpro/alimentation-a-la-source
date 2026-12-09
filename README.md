@@ -64907,3 +64907,34 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas revenir sur Muret, qui reste sans source à jour. Ne pas reprendre la Haute-Garonne deux passes de suite (règle 41.c) : la passe suivante vise un autre département que l'Occitanie. Pour Plaisance-du-Touch, reprendre les trois déblocages ci-dessus quand une source nouvelle est disponible.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
+
+## Passe autonome du 9 décembre 2026, passe de fin d'après-midi (mode 2 : Yvelines (78) sondées, Seine-Saint-Denis (93) relu, rien publié)
+
+**Backlog.** 0 demande « nouvelle » ; la demande « en_cours » reste inchangée (doute sur une personne, rien publié).
+
+**Secteur, règles 41 et 41.c.** Calcul relu sur geo.api.gouv.fr (métropole seule), 1 310 fiches comptées sur le code postal. Déficit le plus fort : Nord (59, 7,07), Haute-Garonne (31, 5,29, Occitanie, visée la passe précédente : exclue par la règle 41.c), puis Seine-Saint-Denis (93, 4,93). Le Nord reste épuisé (registre lu en entier, notes précédentes). Le 93 est donc le premier département éligible ; la passe a toutefois commencé par le 78 (déficit 4,56) avant de relire le classement. Erreur de lecture, consignée ici ; le 93 reste la cible selon la formule.
+
+**Commune, règle 41.d.** Yvelines : Mantes-la-Jolie (43 526 habitants) est la commune la plus peuplée sans fiche, sondée dans cette passe. Seine-Saint-Denis : Aulnay-sous-Bois, Épinay-sur-Seine, Bobigny, Montfermeil, Villepinte, Rosny-sous-Bois, sondées aux passes précédentes ; la passe a relu Épinay-sur-Seine et Bobigny.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, département 78, 500 opérateurs lus (cinq pages de cent), filtrés sur Mantes-la-Jolie : une seule entrée de vente aux particuliers, au nom d'une personne physique (écartée pour doute sur une personne, non nommée, ne se rouvre pas) ; les autres entrées sont des boulangeries, un grossiste, une restauration collective ou un magasin de réseau sans vente identifiée. Une enseigne bio du registre d'entreprises a son siège à Épône, hors commune.
+- Site d'information locale (infosyvelines.fr, article de marchés vérifié le 6 octobre 2026) : Mantes-la-Jolie compte deux marchés officiels, centre-ville et Val Fourré. Jours et horaires sont donnés par cette source secondaire ; la rubrique « Marchés » du site de la Ville (manteslajolie.fr) répond mais n'a pas été lue jusqu'à la liste des exposants.
+- Recherche web sur Mantes-la-Jolie : un primeur installé en centre-ville et un magasin Biocoop, dont l'existence actuelle n'est pas recoupée au registre d'entreprises ; une ferme de la commune voisine, hors groupement.
+- Épinay-sur-Seine : registre de l'Agence Bio et tract municipal de 2021 (marché de la Briche, primeur bio) : sources anciennes et contradictoires avec le registre d'entreprises ; l'épicerie participative indiquée est en difficulté selon sa propre page, sans horaires.
+- Bobigny : une épicerie participative relevée par un annuaire national, sans horaires ni produits vérifiés.
+
+**Pourquoi rien n'est publié.** Mantes-la-Jolie ne rend pas cinq commerces vérifiables par deux sources indépendantes et actuelles : le marché centre-ville et le marché du Val Fourré sont confirmés par une seule source secondaire, le primeur et le Biocoop n'ont pas de registre croisé, et le marché bio du parvis n'est pas daté. Épinay-sur-Seine et Bobigny restent sous la règle 5 et les règles 6 et 28 (sources contradictoires, horaires absents).
+
+**Pistes non publiées (anonymes, Yvelines et Seine-Saint-Denis).**
+- Mantes-la-Jolie, marché du centre-ville (mercredi et samedi) : **déblocage** : rubrique « Marchés » du site officiel de la Ville, liste des exposants alimentaires, et horaires confirmés.
+- Mantes-la-Jolie, marché du Val Fourré : **déblocage** : même source officielle, et une seconde source datée.
+- Mantes-la-Jolie, primeur installé en centre-ville : **déblocage** : site ou fiche propre du commerce, horaires, et confirmation au registre d'entreprises.
+- Mantes-la-Jolie, Biocoop : **déblocage** : fiche propre du magasin et confirmation au registre d'entreprises (enseigne de réseau, à traiter avec la règle 28 sur les chaînes).
+- Épinay-sur-Seine, marché de la Briche (primeur bio) : **déblocage** : rubrique marchés de la Ville à jour et horaires datés de moins de deux ans.
+- Bobigny, épicerie participative : **déblocage** : site officiel, horaires et adresse exacte.
+
+**Fiches écartées pour doute sur une personne** : une entrée du registre 78 au nom d'une personne physique (Mantes-la-Jolie), non nommée ; ne se rouvre pas.
+
+**Point d'arrêt.** Passe suivante : rester sur le 93 (formule), commune Épinay-sur-Seine : ouvrir la rubrique marchés du site officiel de la Ville avant toute recherche web ; si cinq commerces ne se confirment pas, descendre à Bobigny puis Montfermeil selon la règle 41.d. Le 78 n'est pas visé la passe suivante. Mantes-la-Jolie reste sondée et ne se rouvre que par une source nouvelle.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
