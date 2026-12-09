@@ -13663,6 +13663,26 @@ Lignes anonymes, écrites à la passe du 8 octobre 2026 (cent quatre-vingt-quatr
   454) ; sa page sur le marché de Vannes a été ouverte avant ses mentions, rien de ce qu'elle porte ne nourrit une
   fiche (règle 252). **Arradon** : le site de la commune n'ouvre aucune connexion.
 
+### Passe autonome du 9 décembre 2026 (Nord et Seine-Saint-Denis relus, aucune publication)
+
+**Mode.** Backlog : 0 demande « nouvelle », 1 « en_cours » inchangée. Mode 2.
+
+**Classement, règle 41.** Métropole, 1 310 fiches. Déficit le plus haut : Nord (59) 6,79. Le Nord n'est pas retenu : sa descente est épuisée (registre Agence Bio lu en entier, communes de plus de 10 000 habitants sondées à zéro lors des passes précédentes). Haute-Garonne (31) exclue : passe de la veille (règle 41.c). Retenu : Seine-Saint-Denis (93), déficit 4,74.
+
+**Commune, règle 41.d.** Communes de plus de 10 000 habitants du 93 sans fiche : Aulnay-sous-Bois (87 599), Noisy-le-Grand, Drancy, Le Blanc-Mesnil, Bobigny, Épinay-sur-Seine, Sevran, Bondy, Rosny-sous-Bois, La Courneuve, Noisy-le-Sec, Villepinte, Stains, Tremblay-en-France, Villemomble, Clichy-sous-Bois, Montfermeil, Les Pavillons-sous-Bois, Neuilly-Plaisance, Le Pré-Saint-Gervais, Le Bourget, Le Raincy, Villetaneuse, Dugny. Plusieurs sont déjà consignées dans les passes antérieures. Cette passe n'a lu que la première page de l'index du registre Agence Bio du département (100 opérateurs sur 452) : aucune commune de cette page ne rend cinq opérateurs vendant aux particuliers qui ne soient déjà pourvus ou déjà consignés.
+
+**Pourquoi rien n'est publié.** Aucune commune vérifiée sur une source officielle indépendante et une activité confirmée (règles 2 et 6). La descente complète des 452 opérateurs et des sites municipaux n'a pas été faite cette passe.
+
+**Constat, à consigner sans trancher.** Le classement de la règle 41 désigne à chaque passe des départements déjà parcourus (Nord, Haute-Garonne, puis Seine-Saint-Denis). La réserve de la règle 41.c n'écarte que la passe précédente ; le Nord, épuisé, revient dans le classement. Cette passe ne modifie pas la règle.
+
+**Pistes non publiées** : aucune nouvelle.
+
+**Fiches écartées pour doute sur une personne** : aucune cette passe.
+
+**Contradictions** (règle 5) : aucune cette passe.
+
+Aucune demande de visiteur nouvelle, aucun courriel. **Aucune fiche publiée, aucune retirée.** Total inchangé : 1 310 fiches.
+
 ### Passe autonome du 9 décembre 2026 (Haute-Garonne (31) visée, descente sans fiche) : aucune publication
 
 **Mode.** Backlog : 0 demande « nouvelle », 1 « en_cours » inchangée (demande n° 13, doute sur une personne, rien n'est publié). Mode 2.
