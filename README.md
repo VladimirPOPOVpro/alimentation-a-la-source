@@ -64838,3 +64838,25 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : lire la rubrique marchés du site de Creil, puis descendre à la commune suivante du 60 par population sans fiche, selon la règle 247.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 9 décembre 2026, passe automatisée (mode 2 : Haute-Garonne (31) visée, Seysses et Ramonville sondées, rien publié)
+
+**Backlog.** 0 demande « nouvelle » ; la demande « en_cours » reste inchangée (doute sur une personne, rien publié).
+
+**Secteur, règles 41 et 41.c.** Calcul relu sur geo.api.gouv.fr (métropole seule), 1 310 fiches comptées sur le code postal. Déficit le plus fort : Nord (59, 4,7), puis Haute-Garonne (31, 4,0). Le Nord et l'Oise sont tous deux en Hauts-de-France, région de la passe précédente : règle 41.c, donc Haute-Garonne (Occitanie).
+
+**Commune, règle 41.d.** Toulouse, Colomiers, Tournefeuille, Blagnac et Cugnaux ont déjà des fiches. Communes sans fiche, par population : Muret (sondée à plusieurs passes), Plaisance-du-Touch et Balma (sondées), Ramonville-Saint-Agne et Seysses (sondées au registre le 9 décembre). Passe menée sur Seysses et Ramonville.
+
+**Ce qui a été lu.** Registre Agence Bio, département 31, 2 860 opérateurs lus sur 29 pages de cent. Entrées « vente aux particuliers » à Seysses, Ramonville-Saint-Agne, Fonsorbes, Saint-Jean, Castelginest et Villeneuve-Tolosane : presque toutes sont des producteurs, des préparateurs ou des grossistes, ou des entreprises individuelles dont le nom est celui d'une personne (écartées pour doute sur une personne, non nommées, ne se rouvrent pas).
+
+**Vérification d'une piste.** L'enseigne « Plaisance du Bio » (30 route d'Ox, Seysses), encore au registre, est fermée depuis le 1er septembre 2021 selon le registre des établissements (data.gouv.fr) : écartée, elle ne se rouvre pas. Un magasin « Saveurs D'Ici » (Seysses) n'apparaît que dans une synthèse automatique : rien d'ouvert ni vérifié.
+
+**Pourquoi rien n'est publié.** Aucune des deux communes n'atteint cinq fiches vérifiées par deux sources indépendantes et actuelles (règles 6 et 28). Le registre ne fournit pas de commerce de détail vérifié, et aucun site de commerce n'a encore été ouvert.
+
+**Pistes non publiées (anonymes, Haute-Garonne).**
+- Seysses, magasin « Saveurs D'Ici » : **déblocage** : site ou fiche du commerce, horaires, et une source indépendante (registre des entreprises ou annuaire local).
+- Ramonville-Saint-Agne, magasin bio de réseau au registre (Distribution, certification engagée) : **déblocage** : page propre du magasin (horaires, adresse exacte), et confirmation au registre des entreprises qu'il est en activité.
+
+**Point d'arrêt.** Passe suivante : ouvrir la rubrique marchés du site de la mairie de Ramonville-Saint-Agne et la fiche de « Saveurs D'Ici » ; si la commune ne rend toujours pas cinq fiches, descendre à Fonsorbes ou Saint-Jean. Pas de Haute-Garonne deux passes de suite (règle 41.c) : la passe suivante vise autre chose que l'Occitanie.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
