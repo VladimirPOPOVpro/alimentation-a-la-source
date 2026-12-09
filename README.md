@@ -13663,6 +13663,26 @@ Lignes anonymes, écrites à la passe du 8 octobre 2026 (cent quatre-vingt-quatr
   454) ; sa page sur le marché de Vannes a été ouverte avant ses mentions, rien de ce qu'elle porte ne nourrit une
   fiche (règle 252). **Arradon** : le site de la commune n'ouvre aucune connexion.
 
+### Passe autonome du 9 décembre 2026 (Haute-Garonne (31) visée, descente sans fiche) : aucune publication
+
+**Mode.** Backlog : 0 demande « nouvelle », 1 « en_cours » inchangée (demande n° 13, doute sur une personne, rien n'est publié). Mode 2.
+
+**Classement, règle 41.** Métropole seule (97x et 98x sortent du calcul), 1 310 fiches, populations `geo.api.gouv.fr`. Le Nord (59) est en tête (déficit ≈ 6,36) mais il est exclu : la passe précédente l'a visé (règle 41.c). Retenu : Haute-Garonne (31, Occitanie), déficit ≈ 4,89.
+
+**Commune, règle 41.d.** Toutes les communes du 31 de plus de dix mille habitants sans fiche ont déjà été sondées à zéro lors de passes antérieures : Blagnac, Muret, Plaisance-du-Touch, Balma, Castanet-Tolosan, Ramonville-Saint-Agne, Saint-Orens-de-Gameville, Fonsorbes, Saint-Gaudens, L'Union, Villeneuve-Tolosane, Saint-Jean. Auterive ne compte qu'une fiche entière. Aucune source nouvelle n'a été lue cette passe : la descente n'a donc pas livré de commune à cinq commerces.
+
+**Pourquoi rien n'est publié.** Aucune commune du 31 ne rend cinq fiches vérifiables sur une source officielle indépendante et une activité confirmée (règles 2 et 6).
+
+**Constat, à consigner sans trancher.** La règle 41 désigne le 31 à chaque passe, faute de sortie : le même département, déjà épuisé, revient d'une passe à l'autre. Le responsable du site peut relire la règle 41 (par exemple en écartant les départements épuisés) ; cette passe ne modifie pas la règle.
+
+**Pistes non publiées** : aucune nouvelle.
+
+**Fiches écartées pour doute sur une personne** : aucune cette passe.
+
+**Contradictions** (règle 5) : aucune cette passe.
+
+Aucune demande de visiteur nouvelle, aucun courriel. **Aucune fiche publiée, aucune retirée.** Total inchangé : 1 310 fiches.
+
 ### Passe autonome du 8 décembre 2026 (Nord (59) visé, Wattrelos sondée, descente non faite) : aucune publication
 
 **Mode.** Backlog : 0 demande « nouvelle », 1 « en_cours » inchangée (demande n° 13, doute sur une personne, rien publié). Mode 2.
