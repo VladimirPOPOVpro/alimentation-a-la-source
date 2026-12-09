@@ -65072,3 +65072,19 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas viser l'Île-de-France (93 visé cette passe, règle 41.c). Le Nord reste épuisé. Ouvrir le site officiel d'Aulnay-sous-Bois avant toute recherche web, puis celui de Noisy-le-Grand ; si la descente du 93 n'aboutit pas, revenir au classement sans le 93 ni le 59.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
+
+## Passe autonome du 10 décembre 2026 (mode 2 : Hérault (34) reprise, page 4 du registre lue, aucune publication)
+
+**Backlog.** 0 demande « nouvelle » ; aucune demande « en_cours ».
+
+**Secteur, règles 41 et 41.c.** La passe précédente visait l'Île-de-France : cette passe n'y revient pas. Le département reste l'Hérault (34), point d'arrêt de la passe de 21:45, repris à la quatrième page du registre (debut=300).
+
+**Ce qui a été lu.** Registre Agence Bio, département 34, page 4 (100 opérateurs). Une part majeure des entrées désignent des personnes physiques (rien ne se publie). Les entrées restantes sont des boulangeries, des structures de transformation ou des enseignes dont la commune a déjà une fiche (Juvignac, Béziers, Frontignan), ou dont la commune est sous la borne de la règle 247. Aucune commune nouvelle n'a pu être constituée de cinq commerces vérifiables.
+
+**Pourquoi rien n'est publié.** Pas de cinq fiches groupées sur une commune sans fiche, sourcées sur un site officiel ou un office de tourisme, avec activité confirmée (règles 2 et 6). Le site officiel des communes de plus de 10 000 habitants du 34 n'a pas été sondé cette passe : le registre seul ne suffit pas.
+
+**Pistes non publiées (anonymes, Hérault).** Entrées d'exploitants individuels du registre : **écartées** pour doute sur une personne ; ne se rouvrent pas.
+
+**Point d'arrêt.** Passe suivante : hors Hérault (règle 247 : descente sous la borne), hors Île-de-France (règle 41.c) ; prendre le département de plus grand déficit restant, puis sa commune la plus peuplée sans fiche, en lisant d'abord le site officiel de la commune.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
