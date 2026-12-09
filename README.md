@@ -64757,3 +64757,34 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : la Corse reste ouverte (sept communes éprouvées sur douze) ; reprendre par Corte (marchés de la régie municipale) avant toute nouvelle commune. Les Hauts-de-France et l'Occitanie ne seront pas visés la passe suivante (règle 41.c).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 9 décembre 2026, passe planifiée (mode 2 : Seine-Saint-Denis (93) relu, rien publié)
+
+**Backlog.** 0 demande « nouvelle » ; 1 demande « en_cours » inchangée (doute sur une personne, rien publié).
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule (outre-mer écarté, règle 93). Population `geo.api.gouv.fr`, 1 310 fiches comptées sur le code postal, total métropolitain 66,2 millions. Classement : Nord (59) 6,79 et Haute-Garonne (31) 5,13 en tête, mais le Nord est épuisé (registre lu en entier, notes précédentes) et l'Occitanie n'est pas visée la passe suivante selon le point d'arrêt de la passe précédente. La passe d'avant visait la Haute-Corse : la Corse est exclue par la règle 41.c. Retenu : **Seine-Saint-Denis (93)**, Île-de-France, déficit 4,74, troisième du classement.
+
+**Commune, règle 41.d.** Aulnay-sous-Bois (87 599 habitants) n'a pas rendu de fiche, et la descente reprend dans le 93 par les communes suivantes sans fiche : Épinay-sur-Seine, Bobigny, Montfermeil, Villepinte, Rosny-sous-Bois.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, département 93, 452 opérateurs lus (cinq pages de cent), filtrés sur ces communes. Aulnay-sous-Bois : vingt et une entrées, dont aucune ne se rattache à un point de vente identifiable en circuit court ; une seule entrée de vente aux particuliers n'a pas de nature identifiable sans seconde source.
+- Épinay-sur-Seine : une entrée de primeur bio dont le registre d'entreprises donne une société de gros (sous une autre enseigne et une autre adresse). Un tract municipal de 2021 mentionne un stand de produits bio le samedi au marché de la Briche. Les sources se contredisent et sont anciennes : rien ne se publie (règle 5).
+- Bobigny : une épicerie participative relevée par un annuaire national, sans site ni horaires vérifiés ; une entrée de producteur au registre, sans enseigne ni horaires. Une seconde source manque (règles 6 et 28).
+- Montfermeil : une enseigne bio figure au registre, mais aucun annuaire ni site indexé ne la décrit (adresse et horaires introuvables). Les autres commerces bio de la commune sont des chaînes, hors sujet.
+- Villepinte : une ferme maraîchère du Sausset est citée par la presse et par le département comme producteur régional. Adresse de vente, horaires et point de vente non vérifiés : rien ne se publie sans eux.
+
+**Pourquoi rien n'est publié.** Aucune commune du 93 ne rend cinq commerces vérifiables par deux sources indépendantes et actuelles (règles 6 et 28). Les candidats sont isolés, dispersés sur plusieurs communes, ou sans point de vente confirmé.
+
+**Pistes non publiées (anonymes, Seine-Saint-Denis).**
+- Marché de la Briche, Épinay-sur-Seine, le samedi : déblocage par la liste des commerçants à jour publiée par la commune, et les horaires du marché.
+- Épicerie participative de Bobigny : déblocage par son site officiel, ses horaires et son adresse exacte.
+- Enseigne bio de Montfermeil figurant au registre : déblocage par une seconde source (site, annuaire, fiche d'établissement).
+- Ferme maraîchère de Villepinte (enseigne au registre) : déblocage par son point de vente, ses horaires et son site.
+
+**Fiches écartées pour doute sur une personne** : cinq entrées du registre 93 au nom de personnes physiques (Rosny-sous-Bois, Sevran, La Courneuve, Villepinte deux fois), non nommées ; ne se rouvrent pas.
+
+**Contradictions** (règle 5) : Épinay-sur-Seine, registre et tract municipal ; consignée ci-dessus.
+
+**Point d'arrêt.** Passe suivante : reprendre le 93 à Épinay-sur-Seine, puis Bobigny, avec la rubrique marchés de la commune. Le 31 et le 59 restent en tête mais ne sont pas visés la passe suivante (règle 41.c et épuisement du Nord). Le 2B n'est pas visé la passe suivante (règle 41.c).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
