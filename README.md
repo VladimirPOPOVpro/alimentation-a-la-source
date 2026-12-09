@@ -64881,3 +64881,29 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ouvrir la page régionale de Bienvenue à la ferme (Nord-Pas-de-Calais) et le site officiel de la Ville d'Armentières avant toute recherche web. Si aucun des deux ne donne cinq commerces vérifiables, descendre à Marcq-en-Barœul ou Cambrai selon la règle 41.d, et appliquer la règle 247 si toutes les communes du Nord restent vides.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
+
+## Passe autonome du 9 décembre 2026, passe de fin de soirée (mode 2 : Haute-Garonne (31) visée, Plaisance-du-Touch sondée au site officiel, rien publié)
+
+**Backlog.** 0 demande « nouvelle » ; la demande « en_cours » reste inchangée (doute sur une personne, rien publié).
+
+**Secteur, règles 41, 41.c et 41.d.** Métropole seule, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr` (34 969 communes). Déficit le plus élevé : Nord (59, 4,69), puis Haute-Garonne (31, 3,96), Oise (60, 3,77). La passe précédente visait le Nord (Hauts-de-France) : règle 41.c, le Nord est donc sauté. La Haute-Garonne, Occitanie, est ouverte.
+
+**Commune, règle 41.d.** Toulouse, Colomiers, Tournefeuille, Blagnac et Cugnaux ont déjà des fiches. Commune la plus peuplée sans fiche : Muret (26 079 habitants), sondée à plusieurs passes sans source à jour. Les notes précédentes ouvraient pour Plaisance-du-Touch (21 079 habitants) le déblocage « site officiel de la mairie dès qu'il répond » : il répond cette fois (HTTP 200, plaisancedutouch.fr). Passe menée sur Plaisance-du-Touch.
+
+**Ce qui a été lu.**
+- Site officiel de la Ville : rubrique « Le marché de plein vent », qui indique un marché tous les jeudis et samedis de 8h à 12h45, place Bombail. Le texte précise qu'il s'agit de commerçants titulaires, saisonniers et occasionnels, sans préciser qu'il s'agit de producteurs ni de vente alimentaire : fiche non retenue en l'état.
+- Annuaire municipal des professionnels, recherche « bio » : six résultats, dont deux points d'alimentation (un magasin bio de réseau, avenue des Pyrénées, et une enseigne bio de la rue Bernadet). Aucun n'est encore recoupé avec le registre des entreprises ni avec une source de commerce propre.
+- Recherche « ferme », « producteur », « fromage », « miel » dans l'annuaire : la requête ne filtre pas, les résultats sont ceux de l'annuaire global (services, bâtiment, santé). Aucune exploitation identifiée.
+
+**Pourquoi rien n'est publié.** Plaisance-du-Touch ne rend à ce stade que deux points alimentaires à vérifier et un marché mixte : il en manque au moins trois pour atteindre les cinq fiches groupées. Publier deux fiches isolées sortirait du groupement et de la règle 28.
+
+**Fiches écartées pour doute sur une personne** : une entrée de l'annuaire municipal (praticien de bien-être, en nom propre), non nommée ; ne se rouvre pas.
+
+**Pistes non publiées (anonymes, Haute-Garonne).**
+- Plaisance-du-Touch, magasin bio de réseau à l'avenue des Pyrénées : **déblocage** : page propre du magasin (horaires, adresse exacte) et confirmation au registre des entreprises que l'établissement est actif.
+- Plaisance-du-Touch, enseigne bio de la rue Bernadet : **déblocage** : site ou fiche du commerce, horaires, et une source indépendante.
+- Plaisance-du-Touch, marché de plein vent du jeudi et du samedi : **déblocage** : liste des exposants alimentaires ou producteurs, publiée par la Ville ou par un exposant.
+
+**Point d'arrêt.** Passe suivante : ne pas revenir sur Muret, qui reste sans source à jour. Ne pas reprendre la Haute-Garonne deux passes de suite (règle 41.c) : la passe suivante vise un autre département que l'Occitanie. Pour Plaisance-du-Touch, reprendre les trois déblocages ci-dessus quand une source nouvelle est disponible.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
