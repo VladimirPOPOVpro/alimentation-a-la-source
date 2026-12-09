@@ -64537,3 +64537,33 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Le calcul brut renvoie sans cesse vers le Nord et la Haute-Garonne, déjà éprouvés. Passe suivante : ouvrir la rubrique marchés du site de Creil et les pages suivantes du registre Agence Bio pour l'Oise, ou, si rien ne sort, choisir un département à déficit moindre sans contrevenir à la règle 41.c.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 9 décembre 2026, passe planifiée (mode 2 : Haute-Marne (52) visée, Chaumont sondée, rien publié)
+
+**Backlog.** 0 demande « nouvelle » ; une demande « en_cours » reste inchangée (doute sur une personne, rien publié).
+
+**Secteur, règles 41, 41.c, 93 et 247.** Métropole seule, outre-mer écarté (règle 93). 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr` (34 969 communes). Hauts-de-France exclus : la passe précédente (9 décembre) visait le Nord et l'Oise (règle 41.c). Retenu : **Haute-Marne (52)**, Grand Est, région 44, déficit d'environ 3,2 fiches, zéro fiche publiée. Le 52 avait été visé le 23 octobre, avec Saint-Dizier sondée sans fiche ; la passe reprend donc à la commune suivante.
+
+**Commune, règle 41.d.** Saint-Dizier, la plus peuplée du 52, est déjà éprouvée (23 octobre). Commune suivante : **Chaumont (20 827 habitants)**.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, département 52, quatre pages de cent opérateurs. Chaumont n'y compte aucun producteur ni point de vente en circuit court ; les seules entrées de vente aux particuliers sont une grande surface et une enseigne de plein air, toutes deux hors sujet. Plusieurs entrées désignent des personnes physiques (vente aux professionnels seulement) : écartées pour doute sur une personne, non nommées.
+- Registre des entreprises : une enseigne de magasin bio à Chaumont est active (établissement ouvert, siège en ville, création 2019). Elle n'a pas été retenue faute de site, de photo et d'horaires confirmés par une source du commerce.
+- Carte des circuits courts (source indépendante) : deux points de vente à Chaumont, un magasin de producteurs route de Langres et un magasin bio. Horaires publiés, produits relevés (produits laitiers, œufs, épicerie, pains). Le magasin de producteurs n'apparaît sous aucune raison sociale au registre des entreprises : activité non confirmée.
+- Site de la Ville (`ville-chaumont.fr`, joignable) : rubrique « Les halles » et gazette des halles, non lues en détail.
+- Recherche web : un marché hebdomadaire aux Halles le samedi matin, annoncé seulement par des agendas événementiels, non confirmé par la Ville.
+
+**Source à éviter.** `chaumont.fr` n'est pas le site de la mairie : le site lui-même le précise, c'est un site commercial privé. Ne pas s'y fier pour Chaumont.
+
+**Pourquoi rien n'est publié.** Chaumont ne rend pas cinq fiches vérifiées par deux sources indépendantes et actuelles : une seule enseigne a une source de registre et une source de carte, et son site comme sa photo manquent. Règle 28 : pas de complément non vérifié.
+
+**Pistes non publiées (anonymes, Chaumont).**
+- Marché hebdomadaire des Halles, le samedi matin : déblocage par la page « Les halles » du site officiel de la Ville.
+- Magasin de producteurs, route de Langres : déblocage par la raison sociale exacte au registre et par le site du magasin.
+- Magasin bio, Chaumont : déblocage par le site du magasin et une photo libre.
+
+**Fiches écartées pour doute sur une personne** : plusieurs entrées du registre 52 (personnes physiques), non nommées.
+
+**Point d'arrêt.** Passe suivante : ouvrir la page « Les halles » de ville-chaumont.fr ; chercher la raison sociale du magasin de producteurs au registre ; si Chaumont ne rend toujours pas cinq fiches, descendre à Langres puis Bar-sur-Aube, par population, en gardant le 52 (règle 41.c : la région 44 n'est pas reprise la passe suivante).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
