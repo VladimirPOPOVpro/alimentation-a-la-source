@@ -64682,3 +64682,29 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas reprendre l'Occitanie (règle 41.c : pas deux passes de suite dans la même région). Le déficit le plus élevé hors Hauts-de-France et Occitanie est la Seine-Saint-Denis (93, Île-de-France, 4,7) ; sa commune la plus peuplée sans fiche sera à vérifier au registre avant toute visite.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
+
+## Passe autonome du 9 décembre 2026, passe planifiée (mode 2 : Nord (59) visé, La Madeleine et Mons-en-Barœul sondées, rien publié)
+
+**Backlog.** 0 demande « nouvelle » ; 1 demande « en_cours » inchangée (doute sur une personne, rien publié).
+
+**Secteur, règles 41, 41.c, 93 et 224.** Dénominateur : toutes les communes que rend `geo.api.gouv.fr` (règle 224), outre-mer compris ; le classement écarte les départements d'outre-mer (règle 93). 1 310 fiches comptées sur le code postal. Déficit le plus élevé en métropole : Nord (59). La passe précédente visait la Seine-Saint-Denis (Île-de-France) : le Nord (Hauts-de-France) est donc éligible.
+
+**Commune, règle 41.d.** Communes du Nord sans fiche, par population : Wattrelos, Marcq-en-Barœul, Cambrai, Maubeuge, Lambersart et Armentières ont déjà été éprouvées sans succès. Commune suivante : **La Madeleine (21 790 habitants)**.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, département 59, 1 804 opérateurs lus (vingt pages de cent), filtrés sur La Madeleine, Mons-en-Barœul, Coudekerque-Branche et Wasquehal. À La Madeleine : une grande surface, une entrée administrative de la commune elle-même (hors sujet), et une entrée au nom d'une personne physique (écartée pour doute sur une personne, non nommée). À Mons-en-Barœul : une seule entrée de vente aux particuliers, au nom d'une personne physique (écartée). À Coudekerque-Branche : une supérette (hors sujet), un magasin bio sous une raison sociale de distribution (sans site trouvé à ce jour), et une entrée au nom d'une personne physique (écartée).
+- Recherche web : aucun marché de producteurs confirmé à La Madeleine ni à Mons-en-Barœul par une source officielle de la commune. Les pages de la Ville retrouvées renvoient à des appels d'offres et à des agendas, pas à une liste de producteurs. Les annuaires de marchés ne sont pas des sources indépendantes au sens de la règle 6.
+
+**Pourquoi rien n'est publié.** Ni La Madeleine ni Mons-en-Barœul ne rendent un commerce vérifiable par deux sources indépendantes et actuelles (règles 6 et 28). Le registre n'y montre aucun producteur ou point de vente en circuit court identifiable ; le magasin bio de Coudekerque-Branche n'a ni site ni horaires confirmés. Rien n'est publié.
+
+**Borne, règle 247.** La descente du Nord compte maintenant sept communes éprouvées (Wattrelos, Marcq-en-Barœul, Cambrai, Maubeuge, Lambersart, Armentières, La Madeleine), sous la borne de douze.
+
+**Pistes non publiées (anonymes, Nord).**
+- Magasin bio de Coudekerque-Branche, raison sociale de distribution au registre : déblocage par l'enseigne exacte au registre, son site officiel, ses horaires et une photo libre.
+- Marché de La Madeleine ou de Mons-en-Barœul : déblocage par la rubrique marchés du site officiel de la commune (jour, lieu, producteurs présents).
+
+**Fiches écartées pour doute sur une personne** : trois entrées du registre 59 (La Madeleine, Mons-en-Barœul, Coudekerque-Branche), non nommées.
+
+**Point d'arrêt.** La passe suivante ne reprend pas les Hauts-de-France (règle 41.c). Quand le Nord sera de nouveau visé, la descente reprendra à Mons-en-Barœul (21 105 habitants), puis Coudekerque-Branche.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
