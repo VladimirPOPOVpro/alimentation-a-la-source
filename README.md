@@ -64615,3 +64615,28 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Lambersart d'abord, en ouvrant le site officiel de la commune (rubrique marchés), puis les sites des trois commerces ; si la commune ne rend toujours pas cinq fiches, descendre à Marcq-en-Barœul, puis à Cambrai. La passe suivante ne reprend pas les Hauts-de-France (règle 41.c : pas deux passes de suite dans la même région).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
+
+## Passe autonome du 9 décembre 2026, passe planifiée (mode 2 : Nord (59) visé, Armentières sondée, rien publié)
+
+**Backlog.** 0 demande « nouvelle » ; 1 demande « en_cours » inchangée (doute sur une personne, rien publié).
+
+**Secteur, règles 41, 41.c et 93.** Métropole seule (outre-mer écarté, règle 93). 1 310 fiches comptées sur le code postal ; populations `geo.api.gouv.fr` (34 969 communes). La passe précédente visait la Haute-Garonne (Occitanie) : le Nord (Hauts-de-France) est donc éligible, et reste le département au plus fort déficit. Le Nord a déjà été sondé les passes précédentes sans publication.
+
+**Commune, règle 41.d.** Communes du Nord sans fiche, par population : Wattrelos, Marcq-en-Barœul, Cambrai, Maubeuge et Lambersart ont été éprouvées les passes précédentes sans résultat. Commune suivante : **Armentières (26 998 habitants)**.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, département 59, pages de cent opérateurs (une vingtaine de pages) : à Armentières, une seule entrée de vente aux particuliers hors enseigne, une entreprise de vente en gros écartée. Une autre entrée vise la commune voisine et désigne une personne physique : écartée pour doute sur une personne, non nommée.
+- Recherche web (agrégateurs de circuits courts et annuaire de marchés) : des marchés et producteurs sont annoncés, mais aucun jour de marché ni aucune adresse de commerce n'est confirmé par une source officielle de la commune. Les annuaires ne sont pas des sources indépendantes au sens de la règle 6.
+- Un magasin de producteurs se trouve à la commune voisine de La Chapelle-d'Armentières : il n'est pas à Armentières et son activité n'est pas confirmée au registre.
+
+**Pourquoi rien n'est publié.** Armentières ne rend aucune fiche vérifiée par deux sources indépendantes et actuelles (règles 6 et 28). Aucun site de commerce n'a été ouvert, aucune photo ni horaire n'a été relevé. Le secteur n'est pas assez documenté pour cinq fiches.
+
+**Pistes non publiées (anonymes, Armentières et communes voisines).**
+- Marché hebdomadaire d'Armentières : déblocage par la rubrique marchés du site officiel de la commune (jour, lieu, producteurs présents).
+- Magasin de producteurs de La Chapelle-d'Armentières (commune voisine) : déblocage par la raison sociale exacte au registre et le site du magasin.
+
+**Fiches écartées pour doute sur une personne** : une entrée du registre 59 à La Chapelle-d'Armentières, non nommée.
+
+**Point d'arrêt.** Passe suivante : ouvrir la rubrique marchés du site de la commune d'Armentières ; si Armentières ne rend toujours pas cinq fiches, descendre à Marcq-en-Barœul et Cambrai déjà éprouvées ; sinon passer à La Madeleine ou Mons-en-Barœul (par population), dans le Nord, en gardant la règle 41.c.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
