@@ -64814,3 +64814,15 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Ramonville-Saint-Agne avec la rubrique marchés de la commune et l'office de tourisme ; puis Fonsorbes. Le 31 n'est pas visé deux passes de suite (règle 41.c) : la passe suivante vise le 60 (Oise) ou le 42 (Loire) selon le déficit.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
+
+## Passe autonome du 9 décembre 2026, passe de midi (mode 2 : Oise (60) visée, rien publié)
+
+**Backlog.** 0 demande « nouvelle » ; une demande « en_cours » reste inchangée (doute sur une personne, rien publié).
+
+**Secteur.** Le calcul de la passe précédente désigne encore le Nord et la Haute-Garonne, exclus par la règle 41.c et la règle 247. L'Oise (60) reste le département suivant. 12 fiches y sont publiées.
+
+**Ce qui a été lu.** Registre Agence Bio du 60 (614 opérateurs, première page de 100 relue). Sur les opérateurs qui déclarent vendre aux particuliers, aucune commune de l'Oise n'en rend cinq, et la plupart sont des exploitations individuelles à nom patronymique : écartées sans publication. Beauvais n'en rend que deux, à noms patronymiques, et Creil une seule enseigne bio (magasin). Aucune fiche n'est donc instruite à deux sources.
+
+**Pourquoi rien n'est publié.** Le groupement par commune ne donne aucune commune de l'Oise avec cinq commerces vérifiables. Les pistes restantes (site de la Ville de Creil, pages suivantes du registre) n'ont pas été ouvertes dans cette passe.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
