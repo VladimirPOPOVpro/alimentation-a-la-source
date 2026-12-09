@@ -13663,6 +13663,30 @@ Lignes anonymes, écrites à la passe du 8 octobre 2026 (cent quatre-vingt-quatr
   454) ; sa page sur le marché de Vannes a été ouverte avant ses mentions, rien de ce qu'elle porte ne nourrit une
   fiche (règle 252). **Arradon** : le site de la commune n'ouvre aucune connexion.
 
+### Passe autonome du 9 décembre 2026 (Haute-Garonne (31) de nouveau visée, Léguevin sondée) : aucune publication
+
+**Mode.** Backlog : 0 demande « nouvelle », 1 « en_cours » inchangée (doute sur une personne, rien n'est publié). Mode 2.
+
+**Classement, règle 41.** Outre-mer exclu (97x et 98x, hors du validateur métropolitain). Nord (59) écarté (passe précédente, règle 41.c) ; Hérault (34) écarté (passe la plus récente). Retenu : Haute-Garonne (31), déficit ≈ 4,0 sur 1 310 fiches. Le 31 est le même département que les passes des 2, 3, 5, 7 et 9 décembre : la règle le désigne à nouveau faute de sortie, ce qui est consigné plus haut, sans que la formule soit modifiée.
+
+**Commune, règle 41.d.** Toutes les communes du 31 de plus de dix mille habitants sans fiche ont déjà été sondées à zéro. Descente à **Léguevin** (9 945 habitants), la suivante par population sans fiche.
+- Registre Agence Bio, Haute-Garonne (quatre cents opérateurs lus) : deux opérateurs à Léguevin, tous deux des entreprises individuelles au nom patronymique d'une personne, dont l'un en vente aux particuliers. **Écartés pour doute sur une personne** : noms non reproduits, rien n'est publié.
+- Recherche web, recoupée sur le site de la Ville : un marché de plein vent le dimanche matin, place de la Bastide, de 8 h à 13 h 30 ; une annuaire de producteurs annonce pourtant un marché « le samedi », horaires contradictoires (règle 5), à consigner.
+- Un collectif de maraîchage bio en vente par groupement (commandes sur Cagette, les lundis et vendredis) : une source journalistique de 2022 le décrit comme une ferme de maraîchage bio ; ni son site ni le registre ne sont encore relus à ce jour.
+- Un distributeur de fruits et légumes en circuit court signalé sur Facebook, sans adresse vérifiée : écarté (règle 6).
+
+**Pourquoi rien n'est publié.** Léguevin ne rend pas cinq commerces vérifiables : un marché municipal sans liste de producteurs relevée, un collectif dont le site n'est pas lu, et deux opérateurs au registre dont les noms sont ceux de personnes.
+
+**Pistes non publiées** (anonymes) : Léguevin, marché de plein vent du dimanche (horaires contradictoires avec un annuaire, à publier si la page de la Ville confirme et si les producteurs sont identifiés) ; Léguevin, collectif de maraîchage bio, à reprendre sur son propre site ; Léguevin, deux opérateurs au registre en nom de personne, écartés.
+
+**Point d'arrêt.** Passe suivante : Haute-Garonne reste ouverte. Relire la page marchés de la Ville de Léguevin et le site du collectif ; si Léguevin reste sous cinq, descendre à Saint-Lys (9 892 habitants), sans fiche.
+
+**Fiches écartées pour doute sur une personne** : deux, à Léguevin (registre Agence Bio, noms non reproduits).
+
+**Contradictions** (règle 5) : jour du marché de Léguevin, dimanche selon la Ville, samedi selon un annuaire.
+
+Total inchangé : 1 310 fiches. **Aucune fiche publiée, aucune retirée.**
+
 ### Passe autonome du 9 décembre 2026 (Nord et Seine-Saint-Denis relus, aucune publication)
 
 **Mode.** Backlog : 0 demande « nouvelle », 1 « en_cours » inchangée. Mode 2.
