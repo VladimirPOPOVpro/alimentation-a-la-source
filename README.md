@@ -64977,3 +64977,28 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas revisiter Muret ; ne pas viser le 31 deux passes de suite. Balma et Castanet-Tolosan restent à sonder après Plaisance-du-Touch.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
+
+## Passe autonome du 9 décembre 2026, passe de 20:50 (mode 2 : Nord (59) visé, Wattrelos sondée au site officiel, rien publié)
+**Backlog.** 0 demande « nouvelle » ; aucune demande en cours.
+
+**Secteur, règle 41.** Calcul sur geo.api.gouv.fr, 1 310 fiches comptées sur le code postal, hors outre-mer (règle 177) : Nord (59, déficit 4,7), puis Haute-Garonne (31, 4,0) et Oise (60, 3,8). La passe précédente visait la Haute-Garonne : le 31 est écarté (règle 41.c). Le Nord est retenu.
+
+**Commune, règle 41.d.** Wattrelos (40 847 habitants) reste la plus peuplée du 59 sans fiche. Cette passe la reprend par son site officiel, qui était jusqu'ici lu à tort.
+
+**Correction de source.** Les notes précédentes renvoyaient à « wattrelos.fr » pour la rubrique marchés. Ce domaine est un site commercial privé (annuaire, comparateur), pas le site de la Ville. Le site officiel est **ville-wattrelos.fr**, rubrique « La vie économique » puis « Les marchés ».
+
+**Ce qui a été lu.**
+- Site officiel de la Ville, rubrique « Les marchés » (HTTP 200) : quatre marchés hebdomadaires, sans liste d'exposants ni produits : Beaulieu (mercredi après-midi), centre-ville (jeudi matin, parking rue Gustave-Delory), la Mousserie (vendredi matin, rue Frédéric-Chopin), le Laboureur (dimanche matin, place de la République et rue Carnot). Aucune page de commerces de bouche ou de producteurs n'est liée depuis les rubriques économiques.
+- Site de Bienvenue à la Ferme : HTTP 403 depuis cet environnement, page régionale non lue.
+- Site officiel de Marcq-en-Barœul : hôte injoignable (échec de connexion) ; la page prévue au point d'arrêt n'a donc pas pu être lue.
+- Les données ouvertes de l'Agence Bio et du registre des entreprises n'ont pas été relues cette passe ; elles ont été lues aux passes précédentes.
+
+**Pourquoi rien n'est publié.** Les quatre marchés sont confirmés par la Ville, mais ni leurs produits ni leurs exposants ne sont vérifiés : une fiche de marché sans produits vérifiés ferait inventer des rubriques. Sans commerce vérifié, la commune ne rend que quatre fiches au mieux, et la règle 28 n'en autorise la publication que complétée par une commune limitrophe du même office de tourisme, qui n'a pas été trouvée cette passe.
+
+**Pistes non publiées (anonymes, Nord).**
+- Wattrelos, quatre marchés hebdomadaires (site officiel de la Ville) : **déblocage** : une source de produits ou d'exposants par marché (page de la Ville, office de tourisme ou annonce datée), avec la fiche de chaque commerce ambulant ; sans cela, le marché reste un fait sans contenu.
+- Wattrelos, enseigne d'herboristerie-vente au nom d'une personne physique : **écartée** pour doute sur une personne ; ne se rouvre pas (déjà notée).
+
+**Point d'arrêt.** Passe suivante : ne pas viser le 59 (visé cette passe, règle 41.c). Prendre le département de plus grand déficit hors 59 et hors 31, en pensant à lire l'office de tourisme de la commune avant le site de la Ville. Si le Nord reste à reprendre, la prochaine passe reviendra à Marcq-en-Barœul une fois son site joignable.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
