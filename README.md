@@ -64734,3 +64734,26 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ouvrir la rubrique marchés du site de Saint-Orens-de-Gameville ; si la commune ne rend toujours pas cinq fiches, descendre à Fonsorbes ou L'Union (déjà éprouvées : à ne reprendre qu'avec une source neuve) ou passer à une autre région (le 31 ne sera pas reprise la passe suivante, règle 41.c). Le 2B (Haute-Corse, déficit comparable, zéro fiche par code postal) reste à sonder en priorité.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 9 décembre 2026, passe planifiée (mode 2 : Haute-Corse (2B) visée, Biguglia sondée, rien publié)
+
+**Backlog.** 0 demande « nouvelle » ; 1 demande « en_cours » inchangée (doute sur une personne, rien publié).
+
+**Secteur, règles 41, 41.c et 247.** Le 2B reste le premier département métropolitain éligible, comme l'annonçait le point d'arrêt de la passe précédente ; l'Occitanie a été visée la passe d'avant, elle est donc exclue par la règle 41.c. La descente en Corse compte maintenant sept communes éprouvées (Ajaccio, Porto-Vecchio, Borgo, Bastia, Calvi, Corte, Biguglia) ; la borne de la règle 247 (douze) n'est pas atteinte.
+
+**Commune, règle 41.d.** Biguglia (20620), commune suivante désignée par le point d'arrêt, sans fiche publiée.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, département 2B, 400 opérateurs lus (quatre pages de cent). Filtrés sur Biguglia : un opérateur de distribution (grande surface, hors sujet), un grossiste bio et une entreprise de préparation (hors sujet pour un point de vente en circuit court), deux entrées de producteurs au nom de personnes physiques (écartées pour doute sur une personne, non nommées), et une entrée de production et distribution sans site ni horaires.
+- Mairie de Biguglia, blog 2026 (page lue le 9 décembre) : aucune annonce de marché des producteurs parmi les articles récents.
+- Recherche web : un marché des producteurs appelé « Mercatu di i Pruduttori » est cité par plusieurs sources (Visit Corsica, un annuaire de marchés, un article de la mairie de 2023 qui le décrit « tous les samedis de 8 h à 13 h, Piazza di l'Albore »). Les sources sont anciennes ou agrégées ; la page Facebook du marché mentionne un créneau de vendredi (24/12) qui contredit le samedi. Aucune liste de producteurs présents n'a été lue sur une source officielle à jour.
+
+**Pourquoi rien n'est publié.** La seule piste sérieuse est un marché, donc une fiche à un seul commerce : elle ne rend pas la passe de cinq fiches, son jour de tenue est contesté entre sources (règle 5), et aucune photo honnête n'a été relevée sur une source de la commune ou du marché. Aucun autre commerce de Biguglia ne tient deux sources indépendantes et actuelles (règles 6 et 28). Rien n'est publié.
+
+**Pistes non publiées (anonymes, Haute-Corse).**
+- Marché des producteurs de Biguglia, le samedi matin, place de l'Albore : déblocage par une annonce à jour de la mairie (jour et horaires 2026), la liste des producteurs présents, et une photo du marché sans personne reconnaissable.
+- Deux entrées de producteurs au registre 2B à Biguglia, au nom de personnes physiques : écartées pour doute sur une personne, non nommées ; ne se rouvrent pas.
+
+**Point d'arrêt.** Passe suivante : la Corse reste ouverte (sept communes éprouvées sur douze) ; reprendre par Corte (marchés de la régie municipale) avant toute nouvelle commune. Les Hauts-de-France et l'Occitanie ne seront pas visés la passe suivante (règle 41.c).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
