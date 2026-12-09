@@ -64708,3 +64708,29 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** La passe suivante ne reprend pas les Hauts-de-France (règle 41.c). Quand le Nord sera de nouveau visé, la descente reprendra à Mons-en-Barœul (21 105 habitants), puis Coudekerque-Branche.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
+
+## Passe autonome du 9 décembre 2026, passe planifiée (mode 2 : Haute-Garonne (31) visée, Saint-Orens-de-Gameville sondée, rien publié)
+
+**Backlog.** 0 demande « nouvelle » ; 1 demande « en_cours » inchangée (doute sur une personne, rien publié).
+
+**Secteur, règles 41, 41.c et 93.** Métropole seule (outre-mer écarté, règle 93). 1 310 fiches comptées sur le code postal ; populations `geo.api.gouv.fr`. Déficit le plus élevé en métropole : Nord (59), mais la passe précédente visait le Nord (Hauts-de-France) : la règle 41.c l'exclut. Retenu : **Haute-Garonne (31)**, Occitanie, déficit le plus fort après le Nord, 24 fiches publiées.
+
+**Commune, règle 41.d.** Communes de plus de 10 000 habitants du 31 sans fiche : Muret, Plaisance-du-Touch, Balma, Castanet-Tolosan, Ramonville-Saint-Agne, Saint-Gaudens, L'Union et Fonsorbes ont déjà été éprouvées sans publication. Commune suivante : **Saint-Orens-de-Gameville (14 646 habitants)**, sans fiche et non sondée dans les notes précédentes.
+
+**Ce qui a été lu.**
+- Agglomération toulousaine : agenda de Toulouse Métropole, marché de plein vent place de la Fraternité, un samedi matin de 8 h à 13 h (octobre 2026). Source officielle de la métropole, mais aucune liste de producteurs présents, ni jour de marché confirmé par la commune de Saint-Orens elle-même.
+- Recherche web : un magasin de producteurs rue du Centre, cité par un guide de commerces (Au-Magasin) ; date, adresse exacte et horaires non confirmés ; pas de seconde source indépendante.
+- Annuaire Jours-de-marché : des producteurs listés, mais la plupart à plusieurs kilomètres de la commune ; rien à inscrire.
+- Pas de seconde source pour un magasin bio ni une ferme située dans la commune.
+
+**Pourquoi rien n'est publié.** Saint-Orens-de-Gameville ne rend aucune fiche vérifiée par deux sources indépendantes et actuelles (règles 6 et 28) : un marché sans liste de producteurs, un magasin de producteurs non confirmé par le registre ni par son site. Aucun site de commerce n'a été ouvert, aucune photo ni horaire n'a été relevé. Les communes voisines déjà éprouvées ne rendent pas non plus cinq fiches.
+
+**Pistes non publiées (anonymes, Haute-Garonne).**
+- Marché de plein vent de Saint-Orens-de-Gameville, place de la Fraternité, samedi matin : déblocage par la rubrique marchés du site officiel de la commune (liste des producteurs présents, horaires confirmés).
+- Magasin de producteurs rue du Centre, à Saint-Orens-de-Gameville : déblocage par la raison sociale exacte au registre des entreprises, le site du magasin et ses horaires.
+
+**Fiches écartées pour doute sur une personne** : aucune nouvelle dans cette passe.
+
+**Point d'arrêt.** Passe suivante : ouvrir la rubrique marchés du site de Saint-Orens-de-Gameville ; si la commune ne rend toujours pas cinq fiches, descendre à Fonsorbes ou L'Union (déjà éprouvées : à ne reprendre qu'avec une source neuve) ou passer à une autre région (le 31 ne sera pas reprise la passe suivante, règle 41.c). Le 2B (Haute-Corse, déficit comparable, zéro fiche par code postal) reste à sonder en priorité.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
