@@ -65002,3 +65002,24 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas viser le 59 (visé cette passe, règle 41.c). Prendre le département de plus grand déficit hors 59 et hors 31, en pensant à lire l'office de tourisme de la commune avant le site de la Ville. Si le Nord reste à reprendre, la prochaine passe reviendra à Marcq-en-Barœul une fois son site joignable.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
+
+### Passe autonome du 9 décembre 2026, passe de 21:45 (mode 2 : Hérault (34) visé, registre lu sur 300 opérateurs, aucune publication)
+
+**Backlog.** 0 demande « nouvelle » ; 1 demande « en_cours » inchangée (doute sur une personne, rien n'est publié).
+
+**Secteur, règles 41, 41.c, 93 et 177.** Métropole seule, dénominateur national, 1 310 fiches comptées sur le code postal. Exclus : Nord (59) et Haute-Garonne (31) par le point d'arrêt de la passe de 20:50 ; région Hauts-de-France exclue par la réserve 41.c (passe précédente dans le Nord). Retenu : Hérault (34, Occitanie), déficit ≈ 4,36, premier département ouvert du classement.
+
+**Commune, règle 41.d.** Communes de plus de 10 000 habitants du 34 sans fiche à ce jour : la descente porte d'abord sur les grandes communes (Béziers, Sète, Lunel, Agde, Pézenas, Lodève) ; Montpellier est déjà consignée dans les « Pistes non publiées » de passes antérieures.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, département 34 : 3 309 opérateurs au total ; 300 lus (trois pages de cent), sur la première page du registre seulement. Parmi eux, environ 86 déclarent « vente aux consommateurs », et une majorité de ces entrées sont des exploitants en nom personnel, qui ne sont pas nommés ici (règle absolue : une enseigne seulement, jamais un nom patronymique).
+- Les grossistes et la grande distribution du registre sont écartés (règle de MODERATION.md sur les commerces généralistes).
+- Aucune commune n'a été sondée sur son site officiel ni sur l'office de tourisme : la descente n'a pas dépassé le registre.
+
+**Pourquoi rien n'est publié.** Aucune enseigne vérifiée sur une source indépendante et une activité confirmée (règles 2 et 6) : à ce stade, les entrées utiles du registre sont soit des personnes physiques (rien ne se publie), soit des grossistes. Cinq fiches vérifiables sur une même commune n'ont pas pu être réunies. Une fiche sans source indépendante n'est pas publiée.
+
+**Pistes non publiées (anonymes, Hérault).** Plusieurs exploitants individuels de vente directe identifiés au registre (commune de l'intérieur du département) : **écartées** pour doute sur une personne ; ne se rouvrent pas.
+
+**Point d'arrêt.** Passe suivante : ne pas revisiter le 59 ni le 31 ; l'Hérault reste ouvert. Reprendre le registre 34 à partir de la quatrième page (debut=300), en ne gardant que les enseignes déclarées par une structure (SARL, SCEA, GAEC, magasin) et en lisant d'abord le site officiel de chaque commune de plus de 10 000 habitants.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
