@@ -64826,3 +64826,15 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Pourquoi rien n'est publié.** Le groupement par commune ne donne aucune commune de l'Oise avec cinq commerces vérifiables. Les pistes restantes (site de la Ville de Creil, pages suivantes du registre) n'ont pas été ouvertes dans cette passe.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 9 décembre 2026, passe de fin de journée (mode 2 : Oise (60) reprise, rien publié)
+
+**Backlog.** 0 demande « nouvelle » ; la demande « en_cours » reste inchangée (doute sur une personne : enseigne qui porte un prénom, contact privé ; rien publié, ligne anonyme dans « Pistes non publiées »).
+
+**Secteur.** Oise (60) reprise, en deuxième page du registre Agence Bio (100 opérateurs relus, offset 100). Aucune commune de cette page ne rend cinq commerces vérifiables : le maximum est de trois, et ce sont surtout des exploitations à nom patronymique (écartées). Le site de la Ville de Creil répond (HTTP 200), mais sa rubrique marchés n'a pas été lue dans cette passe.
+
+**Pourquoi rien n'est publié.** Le groupement par commune reste vide dans le 60 à ce stade. Aucun commerce n'a été instruit à deux sources indépendantes et actuelles.
+
+**Point d'arrêt.** Passe suivante : lire la rubrique marchés du site de Creil, puis descendre à la commune suivante du 60 par population sans fiche, selon la règle 247.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
