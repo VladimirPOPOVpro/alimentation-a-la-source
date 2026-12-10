@@ -65256,3 +65256,26 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas reprendre la Haute-Garonne deux passes de suite (règle 41.c). Lire le site officiel de Tournefeuille quand il est joignable, puis Blagnac (27 604 habitants) si Tournefeuille ne rend pas cinq fiches.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 10 décembre 2026, passe de 08:45 (mode 2 : Nord (59) visé, Mons-en-Barœul sondée, aucune publication)
+
+**Backlog.** 0 demande « nouvelle » ; 1 demande « en_cours » inchangée (doute sur une personne, rien publié).
+
+**Secteur, règles 41, 41.c, 93.** Métropole seule (outre-mer écarté, règle 93). Fiches comptées sur le code postal : 1 178 en métropole. Région de la passe précédente (Haute-Garonne, Occitanie) fermée à cette passe (règle 41.c). Classement métropolitain hors Occitanie : Nord (59) en tête, déficit ≈ 7,6 (45 fiches) ; puis Yvelines (78) ≈ 4,8 ; Oise (60) ≈ 4,7 ; Loire (42) ≈ 4,6. Retenu : Nord.
+
+**Commune, règle 41.d.** Les communes du 59 les plus peuplées sans fiche sont déjà consignées comme sondées lors de passes précédentes (Wattrelos, Marcq-en-Barœul, Cambrai, Lambersart, Armentières, Denain, Halluin). Retenue : Mons-en-Barœul (21 105 habitants).
+
+**Ce qui a été lu.**
+- Registre Agence Bio, Nord : 400 opérateurs lus (quatre pages de cent). Aucun opérateur déclaré en vente aux particuliers à Mons-en-Barœul.
+- Recherche web, Mons-en-Barœul : trois marchés recensés par un annuaire participatif, sans horaires ni noms vérifiés ; un carnet des producteurs de la Métropole européenne de Lille (2024) cité comme piste, non relu ; un salon de Noël ponctuel (agenda de la Ville).
+- Site officiel de la Ville : pages marchés non lues dans cette passe.
+
+**Pourquoi rien n'est publié.** Aucune fiche de Mons-en-Barœul n'a d'adresse ni d'horaires vérifiés par une source du commerce ou de la Ville ; les cinq fiches groupées ne sont pas réunies (règles 2, 5 et 6).
+
+**Pistes non publiées (Mons-en-Barœul).**
+- Marché de la commune : **déblocage** = liste des marchés et horaires publiée par la Ville (page marchés de son site) ou par le carnet des producteurs de la Métropole, avec une source indépendante.
+- Points de vente directe de la commune : **déblocage** = adresse et horaires publiés par le commerce lui-même.
+
+**Point d'arrêt.** Passe suivante : ne pas viser le Nord (règle 41.c) ; viser l'Yvelines (78), la commune la plus peuplée sans fiche ; ou, si la Ville de Mons-en-Barœul publie sa liste des marchés, reprendre Mons-en-Barœul en premier.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
