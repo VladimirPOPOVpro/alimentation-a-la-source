@@ -65352,3 +65352,30 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas revenir sur le Nord (épuisé, règle 247) ni sur la Normandie (passe précédente, règle 41.c). Le Pas-de-Calais (62) a été consigné à huit communes éprouvées sur douze ; sa descente peut être reprise sur une commune neuve avant la borne. Si la passe est refusée au Pas-de-Calais, le classement passe au département suivant hors PACA, Nord, Haute-Garonne, Seine-Saint-Denis et Normandie.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 10 décembre 2026, passe de 12:44 (mode 2 : Haute-Garonne (31) visée, Saint-Orens-de-Gameville sondée, aucune publication)
+
+**Mode.** Backlog vide (0 demande « nouvelle », 6 intégrées, 6 refusées, 1 en cours inchangée). Mode 2.
+
+**Classement, règle 41.** Outre-mer exclu (règle 177). Région Hauts-de-France exclue : passe précédente (11:45, Nord). Retenu : Haute-Garonne (31), déficit 5,13 sur les 1 310 fiches comptées sur le code postal, métropole seule.
+
+**Commune, règle 41.d.** Communes du 31 sans fiche, par population : Muret (26 079, sondée à plusieurs passes, non reprise), Plaisance-du-Touch (21 079, sondée), Balma (17 772, sondée), Castanet-Tolosan (15 317, sondée), Ramonville-Saint-Agne (15 158, sondée au registre le 9 décembre), puis **Saint-Orens-de-Gameville (14 646)**, première commune du 31 sans fiche et non sondée dans les notes précédentes.
+
+**Sources lues.**
+- Registre Agence Bio, département 31 : 2 861 opérateurs lus (vingt-neuf pages de cent), filtrés sur Saint-Orens-de-Gameville et les communes voisines, puis sur les entrées « vente aux particuliers » — une seule entrée de la commune ouvre à la vente, une boulangerie, et une boucherie bio à enseigne prénom, écartée pour doute sur une personne (règle de personnes, non nommée).
+- Annuaire de marchés (jours-de-marche.fr) : un marché biologique le samedi de 8h à 13h, centre-ville. Source agrégée, non reprise comme fait sans une source officielle.
+- Agenda de la Métropole de Toulouse : un marché de plein vent place de la Fraternité, un samedi (événement de la Semaine du Goût, sans horaire hebdomadaire confirmé).
+- Guide Au-Magasin : un magasin de producteurs rue du Centre, sans nom ni horaires ; le guide date peut-être. Non vérifié.
+- Site officiel de la commune : non trouvé. Le domaine saint-orens-de-gameville.fr ne répond pas ; le domaine ville-saint-orens.fr appartient à une autre commune et n'est pas utilisé.
+
+**Pourquoi rien n'est publié.** Un seul marché est attesté par trois sources concordantes sur le principe, mais sans jours ni horaires confirmés par la Ville ou la Métropole : ce n'est pas un fait vérifié. Le magasin de producteurs n'a ni nom ni horaires vérifiés. Il n'existe pas cinq commerces vérifiables sur la commune (règles 2, 5 et 6). Une fiche isolée ne se publie pas.
+
+**Pistes non publiées (31, Saint-Orens-de-Gameville).**
+- Marché du samedi, centre-ville : **déblocage** = jours et horaires publiés par la Ville ou la Métropole, avec une source officielle datée.
+- Magasin de producteurs de la rue du Centre : **déblocage** = nom, adresse, horaires et téléphone confirmés par le commerce lui-même.
+- Boucherie bio à enseigne prénom : écartée pour doute sur une personne ; ne se rouvre pas.
+- Boulangerie, entrée registre : hors catégories du site à ce jour ; ne se publie pas sans lecture de la règle 73.
+
+**Point d'arrêt.** Passe suivante : ne pas viser le 31 deux passes de suite (règle 41.c) ; ne pas revenir sur Muret (sans source à jour). Saint-Orens-de-Gameville à reprendre une fois le site officiel de la commune trouvé, sinon descente à Balma et Castanet-Tolosan, déjà sondées, puis Saint-Gaudens et Fonsorbes.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
