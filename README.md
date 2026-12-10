@@ -65487,3 +65487,23 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** La descente de la règle 247 atteint sa borne ici : douze communes de l'Oise éprouvées (Creil, Crépy-en-Valois, Senlis, Nogent-sur-Oise, Noyon, Montataire, Méru, Pont-Sainte-Maxence, Chantilly, Clermont, Chambly, Lamorlaye). **L'Oise est consignée épuisée.** Passe suivante : ne pas viser la région Hauts-de-France deux passes de suite ; le classement reprend au rang suivant hors Nord et Oise (règle 41.c et 247), en Occitanie si la passe n'est plus la précédente.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 10 décembre 2026, passe de nuit (mode 2 : Calvados (14) repris, Ifs sondée par recherche, aucune publication)
+
+**Mode.** Backlog vide (0 demande « nouvelle » ; 1 demande « en_cours » inchangée, doute sur une personne, rien publié). Mode 2.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule, populations `geo.api.gouv.fr`, 1 310 fiches comptées sur le code postal. La passe précédente visait les Hauts-de-France (Oise) : la région est fermée à cette passe (règle 41.c). Le Nord (59) et l'Oise (60) sont épuisés (règle 247) ; la Haute-Garonne (31) et la Seine-Saint-Denis (93) ont été sondées à répétition sans zone. Retenu : **Calvados (14, Normandie)**, déficit en tête des départements non épuisés, descente déjà entamée depuis la passe du 22 novembre.
+
+**Commune, règle 41.d.** Communes du 14 sans fiche, par population : Hérouville-Saint-Clair, Lisieux, Bayeux, Falaise, Ifs, Ouistreham, Mondeville et Mézidon sont déjà sondées (passes précédentes). Retenue ici : **Ifs (11 937 habitants)**.
+
+**Ce qui a été lu.** Recherche web sur Ifs : des articles de presse régionale anciens signalent un marché le mercredi matin dans le bourg et un marché le vendredi matin à Ifs Plaine ; un annuaire participatif de marchés recense une ferme de vente directe à Ifs, sans adresse ni horaires confirmés. Registre Agence Bio, Calvados, première page (100 opérateurs sur 1 376) : aucun opérateur à Ifs déclaré en vente aux particuliers.
+
+**Pourquoi rien n'est publié.** Aucune source officielle n'a été ouverte pendant cette passe : ni le site de la Ville d'Ifs, ni celui du marché, ni la fiche de l'office de tourisme de Caen la mer. Les jours de marché viennent de presse ancienne et d'un annuaire, non confirmés par la Ville ; la ferme n'a ni nom ni téléphone vérifiés. Une fiche isolée ne se publie pas, et Ifs ne rend pas cinq commerces vérifiables dans les sources lues (règles 2, 5 et 52).
+
+**Pistes non publiées (14).**
+- Ifs, marchés (mercredi bourg, vendredi Ifs Plaine) : **déblocage** = jours et lieu publiés par la Ville d'Ifs ou l'office de tourisme.
+- Ifs, ferme de vente directe (annuaire participatif) : **déblocage** = nom, adresse, horaires et téléphone confirmés par le producteur lui-même, et site officiel ouvert.
+
+**Point d'arrêt.** Passe suivante : ne pas viser la Normandie deux passes de suite (règle 41.c). Ouvrir d'abord le site officiel de la Ville d'Ifs, puis celui de Caen la mer pour le marché ; à défaut, descendre à Mondeville déjà sondée sans succès, puis Ouistreham. Si la descente du Calvados n'aboutit pas, le classement reprend hors Hauts-de-France, Nord, Haute-Garonne et Seine-Saint-Denis.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
