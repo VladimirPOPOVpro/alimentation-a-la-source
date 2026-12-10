@@ -65160,3 +65160,25 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Nord (59), commune suivante par population sans fiche, Wasquehal (20 726 habitants), en lisant d'abord le site officiel de la commune et le registre Agence Bio du 59. Si la descente atteint la borne de douze communes éprouvées (règle 247), passer au département suivant du classement, hors AuRA (règle 41.c).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 10 décembre 2026 (mode 2 : Nord (59) repris, Wasquehal sondée, aucune publication)
+
+**Backlog.** 0 demande « nouvelle » ; aucune demande « en_cours ».
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule. Le département de plus grand déficit reste le Nord (59, déficit ≈ 4,7 ; 45 fiches pour 3,79 % de la population). La passe précédente visait Haute-Garonne/Occitanie : le Nord est donc ouvert. La descente du Nord compte huit communes éprouvées sur la borne de douze ; la commune suivante par population sans fiche est Wasquehal (20 726 habitants), reprise ici comme point d'arrêt annoncé.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, département 59, page 1 (100 opérateurs) : une seule entrée pour Wasquehal, sans vente aux particuliers (aucune fiche).
+- Site officiel de la Ville (rubrique « Marchés dans la Ville ») : marché du centre-ville le mercredi et le samedi, de 8 h à 13 h, côté de l'Hôtel de Ville (rue Michelet). Source institutionnelle, confirmée.
+- Site officiel d'Otera Wasquehal (magasin de produits frais en circuit court, enseigne d'un réseau de magasins) : adresse 408 rue Albert-Bailly, horaires lus sur la page du magasin (lundi au samedi 8 h 30 – 20 h, dimanche 8 h 30 – 13 h), téléphone publié par l'enseigne, image de la fiche du magasin (og:image) ; activité confirmée par la page du magasin.
+- Annuaire des commerçants de la Ville, épicerie vrac du centre : une fiche officielle existe, mais le nom de l'enseigne reprend le prénom du titulaire (identifié sur un compte public) : **écartée** pour doute sur une personne, ne se rouvre pas.
+- Grand Frais Wasquehal : supermarché (hall alimentaire), écarté comme généraliste (`MODERATION.md`).
+- Annuaires de producteurs (local.bio, local.direct, jours-de-marche) : une entrée de type exploitant individuel écartée pour doute sur une personne ; les autres ne donnent pas d'horaires vérifiés. LocalBiz : annuaire sans fiche détaillée.
+
+**Pourquoi rien n'est publié.** Wasquehal rend deux fiches solides (le marché de la Ville, Otera) et une piste écartée pour doute sur une personne. Il manque au moins trois commerces vérifiables pour un groupe de cinq sur une même commune (règles 2, 5 et 6) ; la passe ne publie pas une fiche isolée.
+
+**Pistes non publiées (anonymes, Nord).** Wasquehal : une épicerie vrac du centre, enseigne au prénom du titulaire : **écartée** pour doute sur une personne ; ne se rouvre pas. Wasquehal : un producteur en entrée individuelle sur les annuaires de producteurs : **écarté** pour le même motif.
+
+**Point d'arrêt.** Passe suivante : Wasquehal reprise pour trouver les trois commerces manquants (magasin de producteurs, AMAP, ferme de vente directe) ; à défaut, la descente passe à la commune suivante par population sans fiche, dans le Nord, et la borne de douze (règle 247) est comptée à partir de celle-ci. Marché du centre-ville et Otera Wasquehal déjà vérifiés : à intégrer dès que le groupe est complet.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
