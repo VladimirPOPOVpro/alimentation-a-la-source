@@ -65207,7 +65207,7 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 - Lucciana : La Ferme Corse, registre actif, horaires et site non lus : **déblocage** = horaires publiés par l'enseigne, et une seconde source indépendante.
 
 **Incohérences de procédure (consignées, pas remontées).**
-- La note du 10 décembre visant Rive-de-Gier (Loire) note cette commune comme « non éprouvée ». Or la note du 2 novembre l'avait déjà éprouvée, et la borne de douze de la règle 247 était atteinte par la Loire dès le 24 novembre (« douze communes éprouvées, la passe suivante change de département »). La reprise de la Loire les 10 décembre (Montbrison, Rive-de-Gier) ne relève donc pas de la règle 247 sans déblocage nommé : elle est à reclasser.
+- La note du 10 décembre visant Rive-de-Gier (Loire) note cette commune comme « non éprouvée ». Or la passe du 17 novembre l'avait déjà éprouvée, et la borne de douze de la règle 247 était atteinte par la Loire dès le 24 novembre (« douze communes éprouvées, la passe suivante change de département »). La reprise de la Loire les 10 décembre (Montbrison, Rive-de-Gier) ne relève donc pas de la règle 247 sans déblocage nommé : elle est à reclasser.
 - Corte est listée comme « éprouvée » dans la note du 9 décembre tout en étant le point d'arrêt de la même passe : la présente note la reprend sur ses pistes restantes (marchés et commerces), sans la réouvrir en fiche.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
