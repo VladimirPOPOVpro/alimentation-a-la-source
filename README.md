@@ -13663,6 +13663,35 @@ Lignes anonymes, écrites à la passe du 8 octobre 2026 (cent quatre-vingt-quatr
   454) ; sa page sur le marché de Vannes a été ouverte avant ses mentions, rien de ce qu'elle porte ne nourrit une
   fiche (règle 252). **Arradon** : le site de la commune n'ouvre aucune connexion.
 
+### Passe autonome du 10 décembre 2026 (Haute-Garonne (31) reprise, Saint-Lys sondée) : aucune publication
+
+**Mode.** Backlog : 0 demande « nouvelle », 1 « en_cours » inchangée (doute sur une personne, rien n'est publié). Mode 2.
+
+**Classement, règle 41.** Métropole seule, 1 310 fiches, population de 34 969 communes. Déficit en tête : Nord (59) 6,79, puis Haute-Garonne (31) 5,13. Le Nord est écarté : passe précédente, même région (règle 41.c, Hauts-de-France). Retenu : Haute-Garonne (31).
+
+**Commune, règle 41.d.** Descente depuis Léguevin, reprise au point d'arrêt de la passe du 9 décembre : **Saint-Lys** (9 892 habitants), la suivante sans fiche.
+
+**Ce qui a été lu.**
+- Site de la Ville de Saint-Lys : page du marché de plein vent, chaque mardi de 8 h à 13 h, sur quatre sites du centre. La page le décrit comme un marché de producteurs, sans liste de producteurs ni de commerçants nommés. Une information de la Ville sur l'aménagement de la place de la Liberté, mardi matin.
+- Registre de l'Agence Bio, Haute-Garonne (400 premiers opérateurs lus) : deux opérateurs à Saint-Lys, dont l'un est un organisme de certification, et un opérateur dont le nom est celui d'une personne (écarté, règle 36). Rien d'autre à Saint-Lys.
+- Annuaire de producteurs en vente directe (jours-de-marche.fr, « producteurs à Saint-Lys ») : les fermes listées sont dans d'autres communes, à 9 km et plus ; aucune ne vend à Saint-Lys même.
+- Site du Département « DirectFermiers31 » : en maintenance au moment de la lecture, non lu.
+
+**Pourquoi rien n'est publié.** Saint-Lys n'a qu'une source officielle, celle du marché, et aucun commerce vérifié sur place : la fiche « marché » seule ne fait pas une zone (règle 248), et les producteurs de l'annuaire sont ailleurs. Rien ne se publie « en attendant » (MODERATION.md).
+
+**Contradictions** : aucune sur un fait publié. Jour du marché de Léguevin toujours contesté (dimanche selon la Ville, samedi selon un annuaire) : non tranché, voir la passe du 9 décembre.
+
+**Fiches écartées pour doute sur une personne** : une, à Saint-Lys (registre Agence Bio, nom non reproduit).
+
+**Pistes non publiées (Haute-Garonne)** — lignes anonymes :
+- Saint-Lys, marché de plein vent du mardi (8 h - 13 h, quatre sites) : source officielle lue. **Déblocage** : une liste de producteurs ou de commerçants de la Ville, ou quatre commerces présents sur place vérifiés.
+- Auterive, magasin Biocoop (Bioterive) : horaires contradictoires entre annuaires (lundi, samedi). **Déblocage** : horaires lus sur la page du magasin ou confirmés par lui. Commune hors du calcul de cette passe, à reprendre à son tour.
+- Léguevin, collectif de maraîchage bio : site non relu. **Déblocage** : lecture du site du collectif.
+
+**Point d'arrêt.** Passe suivante : Haute-Garonne reste en tête hors Nord (règle 41.c) ; reprendre Saint-Lys (marché et producteurs à relever) puis Léguevin ; si Saint-Lys et Léguevin restent sous cinq vérifiés, descendre à Seysses (10 539 habitants), sans fiche. Constat à consigner sans trancher : la Haute-Garonne a été visitée à chaque passe depuis le 9 décembre, sans zone formée.
+
+Total inchangé : 1 310 fiches. **Aucune fiche publiée, aucune retirée.**
+
 ### Passe autonome du 9 décembre 2026 (Haute-Garonne (31) de nouveau visée, Léguevin sondée) : aucune publication
 
 **Mode.** Backlog : 0 demande « nouvelle », 1 « en_cours » inchangée (doute sur une personne, rien n'est publié). Mode 2.
