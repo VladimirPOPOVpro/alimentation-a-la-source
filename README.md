@@ -65182,3 +65182,34 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Wasquehal reprise pour trouver les trois commerces manquants (magasin de producteurs, AMAP, ferme de vente directe) ; à défaut, la descente passe à la commune suivante par population sans fiche, dans le Nord, et la borne de douze (règle 247) est comptée à partir de celle-ci. Marché du centre-ville et Otera Wasquehal déjà vérifiés : à intégrer dès que le groupe est complet.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
+
+## Passe autonome du 10 décembre 2026, passe planifiée (mode 2 : Haute-Corse (2B) visée, Corte sondée puis Lucciana entamée, rien publié)
+
+**Backlog.** 0 demande « nouvelle » ; 1 demande « en_cours » inchangée (ajout de producteur dans le Var : doute sur une personne, rien publié, ne se rouvre pas sans déblocage).
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule (outre-mer écarté, règle 93). 1 310 fiches comptées sur le code postal. La passe précédente visait le Nord (59, Hauts-de-France) : la région est fermée à cette passe (règle 41.c). Hors Hauts-de-France, le classement place en tête le 2B (Haute-Corse, déficit ≈ 3,56), devant la Savoie (73, ≈ 3,52) et le Calvados (14, ≈ 3,48). Le 2B reste ouvert : sept communes éprouvées au 9 décembre, borne de douze non atteinte. Hors cette passe : Loire (42), Hérault (34), Haute-Garonne (31) et Oise (60) ne sont pas repris (voir « Incohérences de procédure » ci-dessous).
+
+**Commune, règle 41.d.** Point d'arrêt de la passe du 9 décembre : Corte (7 819 habitants), la plus peuplée du 2B sans fiche après Borgo et Biguglia, déjà éprouvées ; la passe reprend Corte sur ses marchés et ses commerces.
+
+**Ce qui a été lu.**
+- Registre des entreprises, Corte : **CAVES PRODUCTEURS REUNIS** (cave coopérative, siège à Corte) est à l'état « cessée » : exclue (règle 6).
+- **A Robba Paisana** (magasin de producteurs collectif, 6 avenue de la République) : registre actif (siège à cette adresse, code NAF 47.19B), article de la presse régionale qui décrit le point de vente collectif fermier, fiche Que Choisir « magasin de producteurs ». Horaires et téléphone **non vérifiés** : Que Choisir ne les rend pas dans le texte lu, Petit Futé affiche « fermé » sur un instantané de 2025. Géocodage BAN : 6 avenue de la République 20250 Corte, score 0,96, coordonnées `[9.150621, 42.312703]`.
+- **Marché des producteurs de Corte** : organisé par une association de quartier (et non par la régie municipale, comme le supposait le point d'arrêt), en nocturne (19 h à minuit), sur des places qui tournent (Purette, Saint-Pancrace, jardins de la mairie, place Padoue, Baliri). Pas de calendrier 2026 publié par la Ville ni par l'association : **non publiable**, aucun lieu fixe.
+- **La Vie Claire Corte** : horaires lus sur un annuaire participatif (mise à jour 20 août 2026), mais enseigne de magasin bio généraliste et non de producteurs : non retenue.
+
+**Pourquoi rien n'est publié.** Corte ne rend qu'un commerce vérifiable (A Robba Paisana, horaires absents). Cinq fiches groupées sur une même commune ne sont pas réunies (règles 2, 5 et 6). Une fiche isolée, avec horaires inconnus, ne se publie pas.
+
+**Descente.** Corte éprouvée (huitième commune du 2B). Commune suivante par population sans fiche : **Lucciana** (6 923 habitants). Une seule source de vente directe trouvée à ce stade, lue en entamant la commune : **La Ferme Corse**, registre actif (siège 2421 route de l'Aéroport, 20290 Lucciana, code NAF 70.10Z), fiche Que Choisir « magasin de producteurs », article de la presse régionale (environ cinquante producteurs et artisans corses). Horaires et site non lus : la commune n'est pas éprouvée.
+
+**Pistes non publiées (anonymes, Haute-Corse).**
+- Corte : A Robba Paisana, horaires et téléphone absents : **déblocage** = horaires et téléphone publiés par le magasin lui-même.
+- Corte : marché des producteurs de quartier, nocturne, lieux tournants : **déblocage** = calendrier 2026 publié par la Ville ou par l'association, et une photo sans personne reconnaissable.
+- Lucciana : La Ferme Corse, registre actif, horaires et site non lus : **déblocage** = horaires publiés par l'enseigne, et une seconde source indépendante.
+
+**Incohérences de procédure (consignées, pas remontées).**
+- La note du 10 décembre visant Rive-de-Gier (Loire) note cette commune comme « non éprouvée ». Or la note du 2 novembre l'avait déjà éprouvée, et la borne de douze de la règle 247 était atteinte par la Loire dès le 24 novembre (« douze communes éprouvées, la passe suivante change de département »). La reprise de la Loire les 10 décembre (Montbrison, Rive-de-Gier) ne relève donc pas de la règle 247 sans déblocage nommé : elle est à reclasser.
+- Corte est listée comme « éprouvée » dans la note du 9 décembre tout en étant le point d'arrêt de la même passe : la présente note la reprend sur ses pistes restantes (marchés et commerces), sans la réouvrir en fiche.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
+
+**Point d'arrêt.** Passe suivante : Lucciana, horaires de La Ferme Corse lus sur le site de l'enseigne, puis descente à la commune suivante du 2B par population sans fiche si Lucciana ne rend pas cinq fiches (règle 247, borne de douze : il reste quatre communes avant la borne, en comptant Corte). Ne pas revenir à la Loire ni à l'Hérault sans déblocage nommé.
