@@ -65108,3 +65108,26 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Rive-de-Gier (15 242 habitants) par population, en lisant d'abord le site officiel de la commune et le registre Agence Bio du 42. Si la Loire n'y rend pas cinq fiches, passer au rang suivant du classement (Savoie 73, Calvados 14, à égalité vers 3,5), sans revenir au Nord ni à la Haute-Garonne.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 10 décembre 2026 (mode 2 : Nord (59) repris, Coudekerque-Branche sondée, aucune publication)
+
+**Backlog.** 0 demande « nouvelle » ; aucune demande « en_cours ».
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule. La passe précédente visait la Loire (42, Auvergne-Rhône-Alpes) : l'AuRA est fermée à cette passe, les Hauts-de-France ne le sont pas. Le département de plus grand déficit hors AuRA est le Nord (59), déficit ≈ 4,7. La Haute-Garonne (31) et l'Oise (60) suivent ; le Nord reste ouvert, sa descente compte huit communes éprouvées sur la borne de douze (règle 247).
+
+**Commune, règle 41.d.** La commune la plus peuplée du 59 sans fiche et non encore éprouvée est Coudekerque-Branche (20 787 habitants), après La Madeleine et Mons-en-Barœul, déjà sondées.
+
+**Ce qui a été lu.**
+- Recherche web sur les commerces bio et de producteurs de Coudekerque-Branche : trois enseignes sortent (un magasin bio « Un Autre Chemin », une épicerie coopérative de type tiers-lieu, une succursale Biocoop).
+- Horaires du magasin bio « Un Autre Chemin » : deux annuaires donnent des plages qui ne concordent pas, et un article local décrit la même enseigne à Grande-Synthe avec d'autres horaires. Horaires non confirmés par une source du commerce.
+- Biocoop : horaires lus sur un annuaire de marques ; l'offre « producteurs locaux » n'est pas détaillée sur une source officielle de la commune.
+- Épicerie coopérative : horaires absents des sources lues.
+- Registre Agence Bio du 59 : la lecture par script a été refusée (403) depuis cet environnement ; la passe n'a donc pas pu le relire pour Coudekerque-Branche.
+
+**Pourquoi rien n'est publié.** Coudekerque-Branche ne rend pas cinq commerces vérifiables : aucune source officielle de la commune ni de l'office de tourisme ne liste de marché ou de producteurs pour la ville, et les horaires du magasin bio principal se contredisent d'une source à l'autre (règles 2, 5 et 6). Une fiche sur un horaire incertain a été écartée plutôt que publiée avec `a_confirmer`, faute de pouvoir la rattacher à un commerce précis.
+
+**Pistes non publiées (anonymes, Nord).** Une entrée du registre pour Coudekerque-Branche relève d'un exploitant individuel : **écartée** pour doute sur une personne ; ne se rouvre pas.
+
+**Point d'arrêt.** Passe suivante : Nord (59), commune suivante par population sans fiche, Wasquehal (20 726 habitants), en lisant d'abord le site officiel de la commune et le registre Agence Bio du 59. Si la descente atteint la borne de douze communes éprouvées (règle 247), passer au département suivant du classement, hors AuRA (règle 41.c).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
