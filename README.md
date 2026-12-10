@@ -65507,3 +65507,27 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas viser la Normandie deux passes de suite (règle 41.c). Ouvrir d'abord le site officiel de la Ville d'Ifs, puis celui de Caen la mer pour le marché ; à défaut, descendre à Mondeville déjà sondée sans succès, puis Ouistreham. Si la descente du Calvados n'aboutit pas, le classement reprend hors Hauts-de-France, Nord, Haute-Garonne et Seine-Saint-Denis.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 10 décembre 2026, passe du soir (mode 2 : Haute-Corse (2B) reprise, Lucciana sondée, aucune publication)
+
+**Mode.** Backlog vide (0 demande « nouvelle » ; 1 demande « en_cours » inchangée, doute sur une personne, rien publié). Mode 2.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule (outre-mer écarté, règle 177), populations `geo.api.gouv.fr` (34 969 communes), 1 310 fiches comptées sur le code postal. La passe précédente visait la Normandie (Calvados) : la région est fermée à cette passe (règle 41.c). Le Nord (59) et l'Oise (60) sont épuisés (règle 247), la Haute-Garonne (31) aussi. Retenu : **Haute-Corse (2B, Corse)**, déficit ≈ 3,56, premier département ouvert du classement, suivant le point d'arrêt de la passe précédente (Corte sondée, Lucciana à reprendre).
+
+**Commune, règle 41.d.** Lucciana (6 923 habitants), commune suivante du 2B sans fiche après Borgo, Biguglia et Corte éprouvées, Furiani ayant déjà une fiche.
+
+**Ce qui a été lu.**
+- Recherche web sur La Ferme Corse (Lucciana, route de l'aéroport) : registre actif, fiche Que Choisir « magasin de producteurs », article de presse régionale (environ cinquante producteurs et artisans). Les horaires lundi–samedi 9 h–19 h concordent ; le dimanche diverge (« 9 h–13 h » sur Que Choisir et un autre annuaire, « 9 h–19 h » ailleurs). Le site officiel de l'enseigne n'a pas été ouvert pendant cette passe, et le téléphone vient d'un annuaire, non confirmé par l'enseigne. Contradiction de fait consignée (règle 5) : le dimanche ne se publie pas sans confirmation.
+- Les Halles de Lucciana (route de l'aéroport) : horaires publiés sur un agrégateur et sur les réseaux de la halle (commerçants lundi–samedi 8 h–20 h, dimanche 8 h–13 h ; boulangerie et crêperie à leurs propres horaires). C'est un espace multi-commerces (primeur, fromagerie, boulangerie, restauration, loisirs), pas un point de vente de producteurs : catégorie à trancher (règle 4). Une publication de Facebook donne en outre une adresse qui n'est pas à Lucciana. Non retenue en l'état.
+- Marchés : aucun marché de producteurs à Lucciana même dans les sources lues ; ceux qui sont cités (Marana-Golo, Biguglia, Vignale, Borgo) se tiennent dans d'autres communes.
+- Registre Agence Bio, 2B : non relu pendant cette passe.
+
+**Pourquoi rien n'est publié.** Lucciana ne rend qu'une fiche de producteurs solide, et celle-ci a des horaires contradictoires et un téléphone non confirmé par l'enseigne. Les Halles relèvent d'une catégorie non tranchée et d'une adresse contestée. Cinq fiches groupées sur une même commune ne sont pas réunies (règles 2, 5 et 6). Une fiche isolée ne se publie pas.
+
+**Pistes non publiées (Haute-Corse, anonymes).**
+- Lucciana : La Ferme Corse, horaires du dimanche contradictoires : **déblocage** = horaires publiés par l'enseigne elle-même, et site officiel ou téléphone confirmé par elle.
+- Lucciana : Les Halles, multi-commerces : **déblocage** = adresse confirmée par la mairie ou le gestionnaire, et décision de catégorie (règle 4).
+
+**Point d'arrêt.** Passe suivante : Calvi (5 788 habitants), commune suivante du 2B sans fiche par population, dans la borne de douze communes de la règle 247. Ouvrir d'abord le site officiel de la Ville de Calvi et l'office de tourisme. Ne pas revenir à la Loire ni à l'Hérault sans déblocage nommé.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
