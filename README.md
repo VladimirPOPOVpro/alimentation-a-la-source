@@ -65326,3 +65326,29 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas revenir sur la Normandie ni sur le Pas-de-Calais deux passes de suite (règle 41.c). Lire le site de la Ville de Hérouville-Saint-Clair si joignable, puis Ifs (11 937 habitants) ou Mondeville (10 331 habitants) ; à défaut, le classement passe au département suivant hors PACA, Nord, Haute-Garonne et Seine-Saint-Denis.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 10 décembre 2026, passe de 11:45 (mode 2 : Nord (59) sondé, Marcq-en-Barœul, aucune publication)
+
+**Backlog.** 0 demande « nouvelle » ; 1 demande « en_cours » inchangée (doute sur une personne, rien publié, ne se rouvre pas sans déblocage).
+
+**Secteur, règles 41, 41.c et 247.** Calcul relu sur `geo.api.gouv.fr` (métropole seule, 1 310 fiches comptées sur le code postal). Le plus fort déficit est le Nord (59, ≈ 6,8). Mais le Nord est déjà consigné « épuisé » par la passe de 10:45 et les passes précédentes : la passe ne l'a donc pas repris comme cible, elle l'a seulement sondé. Ce point est noté ici pour ne pas le croire ouvert : le calcul brut ne tient pas compte de l'état d'épuisement, il faut le lire avec les règles 247 et 41.c.
+
+**Commune, règle 41.d.** Marcq-en-Barœul (21 105 habitants) est la commune de plus grande population sans fiche dans le Nord ; elle a été sondée, sans que le groupe de cinq se constitue.
+
+**Sources lues.**
+- Registre Agence Bio, département 59 : 400 opérateurs lus sur 1 804. Aucun opérateur déclaré en vente aux particuliers à Marcq-en-Barœul dans ces pages ; les entrées de la commune sont des grossistes, une boulangerie-chaîne, une personne physique en distribution (écartée, ne se nomme pas), et un supermarché.
+- Recherche web, « marché » : la commune compte trois marchés recensés par un annuaire participatif, sans jours ni horaires vérifiés. Le carnet des producteurs de la MEL (2024) indique un calendrier des marchés, illisible dans l'extrait lu.
+- Recherche web, « AMAP / vente directe » : une AMAP liée à une maraîchère de la commune livre à Lille (hors commune, écartée) ; une maraîchère de la commune est signalée par un annuaire participatif sans adresse de vente vérifiée ; un magasin de fruits et légumes de la commune est recensé par un guide, sans horaires vérifiés.
+- Site officiel de la Ville de Marcq-en-Barœul : non lu cette passe.
+
+**Pourquoi rien n'est publié.** Aucune fiche de Marcq-en-Barœul n'a d'horaires ni d'adresse de vente confirmés par une source du commerce ou de la Ville ; il n'existe pas cinq commerces vérifiables sur la commune (règles 2, 5 et 6). Une fiche isolée ne se publie pas.
+
+**Pistes non publiées (Nord).**
+- Marcq-en-Barœul, marchés : **déblocage** = jours et horaires publiés par la Ville ou par l'agglomération, avec une source indépendante et datée.
+- Marcq-en-Barœul, magasin de fruits et légumes : **déblocage** = adresse de vente, horaires et téléphone confirmés par le commerce lui-même.
+- Marcq-en-Barœul, maraîchage urbain : **déblocage** = lieu de vente ouvert au public, vérifié sur le site du producteur.
+- Marcq-en-Barœul, AMAP : hors commune (livraison à Lille) ; non éligible au groupe de cinq.
+
+**Point d'arrêt.** Passe suivante : ne pas revenir sur le Nord (épuisé, règle 247) ni sur la Normandie (passe précédente, règle 41.c). Le Pas-de-Calais (62) a été consigné à huit communes éprouvées sur douze ; sa descente peut être reprise sur une commune neuve avant la borne. Si la passe est refusée au Pas-de-Calais, le classement passe au département suivant hors PACA, Nord, Haute-Garonne, Seine-Saint-Denis et Normandie.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
