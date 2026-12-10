@@ -65439,3 +65439,25 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas viser le 59 deux passes de suite (règle 41.c). Reprendre la descente à Lambersart ou Armentières si un site de Ville répond ; à défaut, Oise (60) au rang suivant du classement.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 10 décembre 2026, passe de 17:45 (mode 2 : Haute-Garonne (31) visée, Saint-Orens-de-Gameville sondée une nouvelle fois, aucune publication)
+
+**Mode.** Backlog vide (0 demande « nouvelle » ; 1 demande « en_cours » inchangée, doute sur une personne, rien publié). Mode 2.
+
+**Classement, règle 41.** Outre-mer exclu (règle 177). Hauts-de-France exclus : passe précédente (Nord, 59). Retenu : Haute-Garonne (31), déficit 4,0 sur les 1 310 fiches comptées sur le code postal, métropole seule ; devant le Calvados, la Loire et la Haute-Corse à déficit égal ou inférieur.
+
+**Commune, règle 41.d.** Saint-Orens-de-Gameville (14 646 habitants) reste la première commune du 31 sans fiche ; Muret, Plaisance-du-Touch, Balma, Castanet-Tolosan et Ramonville-Saint-Agne sont déjà sondées sans source nouvelle.
+
+**Sources lues.**
+- Site officiel de la commune : introuvable. Les domaines saint-orens-de-gameville.fr et mairie-saint-orens.fr ne répondent pas depuis cet environnement.
+- Le domaine saint-orens.fr répond, mais ce n'est pas le site de la commune : c'est un comparateur de professionnels, qui annonce lui-même que le site est **en vente**. Il n'est pas une source officielle et n'est pas repris. Note de domaine : un domaine de ville qui répond ne prouve pas qu'il appartienne à la commune ; une page « Site en vente » l'écrit noir sur blanc.
+- Registre des entreprises, département 31 : une entrée de Muret à personne physique (écartée, règle de personnes, non nommée) ; aucune nouvelle entrée ouverte à la vente à Saint-Orens-de-Gameville.
+- Annuaire de Muret, sites de Muret, Balma, Plaisance-du-Touch : aucune réponse depuis cet environnement pendant cette passe.
+
+**Pourquoi rien n'est publié.** Aucune commune du 31 sans fiche ne rend cinq commerces vérifiables dans les sources lues. Les pistes déjà consignées (marché du samedi de Saint-Orens, magasin de producteurs de la rue du Centre) n'ont toujours ni jours ni horaires confirmés par la Ville ou la Métropole, ni nom et téléphone confirmés par le commerce lui-même. Une fiche isolée ne se publie pas (règles 2, 5 et 6).
+
+**Pistes non publiées (31).** Inchangées : marché du samedi de Saint-Orens (**déblocage** : jours et horaires publiés par la Ville ou la Métropole, source officielle datée) ; magasin de producteurs de Saint-Orens (**déblocage** : nom, adresse, horaires et téléphone confirmés par le commerce).
+
+**Point d'arrêt.** Passe suivante : ne pas viser le 31 deux passes de suite (règle 41.c) ; ne pas reprendre Saint-Orens-de-Gameville sans site officiel joignable. Descente à Saint-Gaudens ou Fonsorbes après le prochain tour du classement,  ou Calvados (14) selon le déficit du moment .
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
