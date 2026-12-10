@@ -65461,3 +65461,29 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas viser le 31 deux passes de suite (règle 41.c) ; ne pas reprendre Saint-Orens-de-Gameville sans site officiel joignable. Descente à Saint-Gaudens ou Fonsorbes après le prochain tour du classement,  ou Calvados (14) selon le déficit du moment .
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 10 décembre 2026, passe de 19:44 (mode 2 : Oise (60) visée, Clermont, Chambly et Lamorlaye sondées, aucune publication)
+
+**Mode.** Backlog vide (0 demande « nouvelle » ; 1 demande « en_cours » inchangée, doute sur une personne, rien publié). Mode 2.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule (outre-mer écarté, règle 177), populations `geo.api.gouv.fr` (34 969 communes), 1 310 fiches comptées sur le code postal. La passe précédente visait la Haute-Garonne (Occitanie) : la région est fermée à cette passe (règle 41.c). Le Nord (59, déficit ≈ 4,7) reste épuisé (règle 247, registre lu en entier). Retenu : **Oise (60, Hauts-de-France)**, déficit ≈ 3,8, premier département ouvert du classement.
+
+**Commune, règle 41.d.** Communes de l'Oise sans fiche, par population : Montataire, Méru, Pont-Sainte-Maxence et Chantilly sont déjà sondées (passe du 8 décembre). Retenue ici : **Clermont (10 564 habitants)**, puis **Chambly (9 959)**, dans l'ordre de population.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, département 60 : 614 opérateurs relus (sept pages de cent). Clermont : une seule entrée, une personne physique (écartée, règle de personnes, non nommée). Chambly : une entrée, sans vente aux particuliers. Lamorlaye : trois entrées, toutes sans vente aux particuliers.
+- Recherche web sur Clermont (60600) : aucun AMAP ni magasin de producteurs identifié dans la commune ; un marché signalé par un annuaire participatif, sans jour ni lieu ; une ferme voisine déjà publiée dans la base.
+- Recherche web sur Chambly et Lamorlaye : des magasins bio de réseau (chaîne), un magasin de produits locaux signalé par un comparateur de circuit court, un marché du samedi à Lamorlaye cité par un document du Parc naturel régional de 2021, des AMAP et paniers cités par la même source. Rien n'est lu sur un site officiel de commune, d'office de tourisme ou de commerce depuis cet environnement pendant cette passe.
+
+**Pourquoi rien n'est publié.** Aucune des trois communes ne rend cinq commerces vérifiables : pas de site officiel joignable, pas de jours ni d'horaires confirmés par la Ville ou le commerce lui-même, et les enseignes bio de réseau ne sont pas des commerces de producteurs (règles 2, 5 et 6). Une fiche isolée ne se publie pas.
+
+**Pistes non publiées (60).**
+- Clermont, marché : **déblocage** = jours, lieu et producteurs publiés par la Ville ou l'office de tourisme.
+- Lamorlaye, magasin de produits locaux (catégorie `magasin-bio` ou `producteur` à trancher selon la règle 73) : **déblocage** = nom, adresse, horaires et téléphone confirmés par le commerce lui-même.
+- Lamorlaye, marché du samedi : **déblocage** = jours et lieu sur le site de la Ville.
+- Chambly, magasins bio de réseau : hors catégories du site à ce jour (commerces généralistes d'une enseigne nationale).
+- Clermont, entrée à personne physique : écartée pour doute sur une personne ; ne se rouvre pas.
+
+**Point d'arrêt.** La descente de la règle 247 atteint sa borne ici : douze communes de l'Oise éprouvées (Creil, Crépy-en-Valois, Senlis, Nogent-sur-Oise, Noyon, Montataire, Méru, Pont-Sainte-Maxence, Chantilly, Clermont, Chambly, Lamorlaye). **L'Oise est consignée épuisée.** Passe suivante : ne pas viser la région Hauts-de-France deux passes de suite ; le classement reprend au rang suivant hors Nord et Oise (règle 41.c et 247), en Occitanie si la passe n'est plus la précédente.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
