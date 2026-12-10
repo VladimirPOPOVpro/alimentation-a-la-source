@@ -65303,3 +65303,26 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Saint-Laurent-du-Var reprise en lisant le site de la Ville (rubrique marchés) et l'office de tourisme ; si rien ne se vérifie, Menton (30 604 habitants), puis Cagnes-sur-Mer une seule fois sur une source nouvelle. Ne pas revenir sur les Hauts-de-France ni l'Occitanie deux passes de suite (règle 41.c).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 10 décembre 2026, passe de 10:45 (mode 2 : Calvados (14) visé, Hérouville-Saint-Clair sondée, aucune publication)
+
+**Backlog.** 0 demande « nouvelle » ; 1 demande « en_cours » inchangée (doute sur une personne, rien publié, ne se rouvre pas sans déblocage).
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. La passe précédente visait les Alpes-Maritimes (PACA) : la région est fermée à cette passe (règle 41.c). Le Pas-de-Calais (62) est à peu près épuisé (huit communes éprouvées sur douze, règle 247) ; Nord (59), Haute-Garonne (31) et Seine-Saint-Denis (93) sont épuisés. Retenu : **Calvados (14, Normandie)**, la Normandie n'ayant pas été visée deux passes de suite.
+
+**Commune, règle 41.d.** Hérouville-Saint-Clair (23 470 habitants), la plus peuplée du 14 sans fiche.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, Calvados, première page (100 opérateurs sur 1 376) : aucun opérateur déclaré en vente aux particuliers à Hérouville-Saint-Clair. Les entrées de vente au public voisines (Mondeville, Caen, Lisieux) relèvent d'autres communes ou d'entreprises sans vente directe vérifiée.
+- Recherche web, Hérouville-Saint-Clair : un article de presse régionale non daté donne des marchés hebdomadaires (mercredi et samedi matin) ; l'annuaire participatif jours-de-marche.fr ne recense qu'un jour de marché ; les fermes listées sont à plusieurs dizaines de kilomètres ; une AMAP mentionnée est en liste d'attente, source non datée.
+- Site officiel de la Ville et de l'agglomération Caen la mer : non lus cette passe (pages non confirmées joignables).
+
+**Pourquoi rien n'est publié.** Aucune fiche de Hérouville-Saint-Clair n'a d'horaires confirmés par une source du commerce ou de la Ville, et il n'existe pas cinq commerces vérifiables sur la commune (règles 2, 5 et 6). Une fiche isolée ne se publie pas.
+
+**Pistes non publiées (Calvados).**
+- Hérouville-Saint-Clair, marchés hebdomadaires : **déblocage** = horaires publiés par la Ville ou par l'agglomération, avec une source indépendante et datée.
+- Hérouville-Saint-Clair, AMAP : **déblocage** = point de distribution et calendrier publiés par l'AMAP elle-même, à jour.
+
+**Point d'arrêt.** Passe suivante : ne pas revenir sur la Normandie ni sur le Pas-de-Calais deux passes de suite (règle 41.c). Lire le site de la Ville de Hérouville-Saint-Clair si joignable, puis Ifs (11 937 habitants) ou Mondeville (10 331 habitants) ; à défaut, le classement passe au département suivant hors PACA, Nord, Haute-Garonne et Seine-Saint-Denis.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
