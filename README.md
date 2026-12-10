@@ -65232,3 +65232,27 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Le Nord n'est pas visé deux passes de suite, mais la descente est épuisée à Wasquehal sans source nouvelle. Passe suivante : descendre à Marcq-en-Barœul (40 184 habitants, sans fiche) en lisant d'abord l'office de tourisme ou l'annuaire des commerçants, son site officiel étant injoignable lors de la passe du 9 décembre ; à défaut, Cambrai.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 10 décembre 2026, passe de 07:44 (mode 2 : Haute-Garonne (31) visée, Tournefeuille sondée, aucune publication)
+
+**Backlog.** 0 demande « nouvelle » ; 1 demande « en_cours » inchangée (ajout de producteur dans le Var : doute sur une personne, rien publié).
+
+**Secteur, règles 41, 41.c, 93.** Métropole seule, 1 310 fiches comptées sur le code postal, total métropolitain 66,2 millions. La passe précédente visait le Nord (Hauts-de-France) : la région est fermée (règle 41.c). Classement hors Hauts-de-France : Haute-Garonne (31, Occitanie) 5,13 en tête, puis Seine-Saint-Denis (93) 4,74, Yvelines (78) 4,40, Hérault (34) 4,36. Retenu : Haute-Garonne.
+
+**Commune, règle 41.d.** Colomiers a été éprouvée lors d'une passe précédente (quatre fiches solides, non publiées). Commune suivante par population sans fiche : **Tournefeuille** (30 168 habitants).
+
+**Ce qui a été lu.**
+- Une recherche web sur Tournefeuille : pistes sans horaires vérifiés (magasin de producteurs « Côte Ferme » et « Le Local » selon Que Choisir ; points de vente en ligne avec retrait relevés sur un annuaire de marché) ; un marché de Noël ponctuel les 12 et 13 décembre 2026.
+- Site officiel de la commune : non joignable depuis cet environnement pendant cette passe ; les pages « Marchés » de la Ville n'ont pas été lues.
+- Registre Agence Bio du 31 : accessible, non relu page par page pour Tournefeuille cette passe.
+
+**Pourquoi rien n'est publié.** Aucune fiche de Tournefeuille n'a d'horaires confirmés par une source du commerce ou de la Ville, et il manque plusieurs commerces vérifiables pour un groupe de cinq sur une même commune (règles 2, 5 et 6).
+
+**Pistes non publiées (Haute-Garonne).**
+- Tournefeuille, magasin de producteurs « Côte Ferme » : **déblocage** = horaires et adresse publiés par le magasin lui-même, avec une source indépendante.
+- Tournefeuille, magasin de produits locaux « Le Local » : **déblocage** = horaires publiés par l'enseigne ; la fiche Que Choisir seule ne suffit pas.
+- Tournefeuille, points de vente en ligne avec retrait : hors périmètre tant qu'il n'y a pas de lieu de vente physique.
+
+**Point d'arrêt.** Passe suivante : ne pas reprendre la Haute-Garonne deux passes de suite (règle 41.c). Lire le site officiel de Tournefeuille quand il est joignable, puis Blagnac (27 604 habitants) si Tournefeuille ne rend pas cinq fiches.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
