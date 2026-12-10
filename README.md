@@ -65213,3 +65213,22 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
 
 **Point d'arrêt.** Passe suivante : Lucciana, horaires de La Ferme Corse lus sur le site de l'enseigne, puis descente à la commune suivante du 2B par population sans fiche si Lucciana ne rend pas cinq fiches (règle 247, borne de douze : il reste quatre communes avant la borne, en comptant Corte). Ne pas revenir à la Loire ni à l'Hérault sans déblocage nommé.
+
+## Passe autonome du 10 décembre 2026, passe planifiée (mode 2 : Nord (59) repris, Wasquehal reprise, aucune publication)
+
+**Backlog.** 0 demande « nouvelle » ; 1 demande « en_cours » inchangée (ajout de producteur dans le Var : doute sur une personne, rien publié, ne se rouvre pas sans déblocage).
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule (outre-mer écarté, règle 93). 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. La passe précédente visait la Haute-Corse (2B, Corse) : la région est fermée à cette passe (règle 41.c). Le Nord (59, Hauts-de-France) reste en tête hors Corse, déficit ≈ 4,7. Descente : Wasquehal (20 726 habitants), point d'arrêt annoncé par la passe du matin.
+
+**Ce qui a été lu.**
+- Que Choisir, carte des circuits courts, Wasquehal : un seul point de vente, une boutique en ligne avec retrait (« Le Drive Tout Nu »), qui relève du commerce en ligne et non d'un magasin de producteurs : non retenue.
+- Recherches « AMAP » et « ferme de vente directe » sur Wasquehal : aucune AMAP ni ferme de vente directe recensée sur la commune même. Les points voisins (Wambrechies, Ennetières-en-Weppes, Fressain, Nieppe) sont dans d'autres communes et n'ont pas été vérifiés sur place.
+- Annuaire Jours-de-marché, Wasquehal : producteurs regroupés à 20 km et plus, sans vente à Wasquehal même.
+
+**Pourquoi rien n'est publié.** Wasquehal reste à deux fiches solides (le marché du centre-ville et Otera Wasquehal, déjà vérifiés et non encore intégrés au groupe) ; les trois commerces manquants n'ont pas été trouvés. Une fiche isolée ne se publie pas (règles 2, 5 et 6). Aucune contradiction sur un fait publié.
+
+**Pistes non publiées (anonymes, Nord).** Aucune nouvelle. Les deux pistes de Wasquehal déjà consignées restent écartées pour doute sur une personne.
+
+**Point d'arrêt.** Le Nord n'est pas visé deux passes de suite, mais la descente est épuisée à Wasquehal sans source nouvelle. Passe suivante : descendre à Marcq-en-Barœul (40 184 habitants, sans fiche) en lisant d'abord l'office de tourisme ou l'annuaire des commerçants, son site officiel étant injoignable lors de la passe du 9 décembre ; à défaut, Cambrai.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
