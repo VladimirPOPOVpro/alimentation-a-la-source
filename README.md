@@ -65279,3 +65279,27 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas viser le Nord (règle 41.c) ; viser l'Yvelines (78), la commune la plus peuplée sans fiche ; ou, si la Ville de Mons-en-Barœul publie sa liste des marchés, reprendre Mons-en-Barœul en premier.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 10 décembre 2026, passe de fin de session (mode 2 : Alpes-Maritimes (06) visées, Saint-Laurent-du-Var sondée, aucune publication)
+
+**Backlog.** 0 demande « nouvelle » ; 1 demande « en_cours » inchangée (ajout de producteur dans le Var : doute sur une personne, rien publié).
+
+**Secteur, règles 41, 41.c, 177, 247.** Métropole seule, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Classement : Nord (59) en tête (≈ 6,8), puis Haute-Garonne (≈ 5,1) et Seine-Saint-Denis (≈ 4,7), tous trois clos ou épuisés par les passes précédentes (règle 247). Les départements suivants déjà éprouvés ou clos sont écartés comme aux passes précédentes ; Haute-Corse, Haute-Marne, Corse-du-Sud, Alpes-de-Haute-Provence et Ariège restent en réserve. Retenu : **Alpes-Maritimes (06)**, déficit ≈ 3,3, non visé à la passe précédente (Hauts-de-France).
+
+**Commune, règle 41.d.** Les communes les plus peuplées du 06 sans fiche : Cagnes-sur-Mer (sondée en novembre, sans cinq commerces), puis **Saint-Laurent-du-Var** (32 172 habitants, zéro fiche). Retenue.
+
+**Ce qui a été lu.**
+- Recherche web, Saint-Laurent-du-Var : deux marchés recensés par un annuaire de marchés (un marché de produits du terroir le samedi, un marché général le dimanche, horaires contradictoires selon les pages) ; un annuaire de producteurs par code postal, sans fiche de point de vente vérifiée dans la commune ; aucune Biocoop ni magasin de producteurs identifié dans la commune (la Biocoop la plus proche est à Grasse, hors commune).
+- Une boulangerie bio relevée sur un annuaire participatif : hors catégories du site (boulangerie non retenue, `lib/types.ts`).
+- Site officiel de la Ville et office de tourisme : non lus en détail cette passe ; les pages publiées par les sources contradictoires n'ont pas été recoupées avec la Ville.
+
+**Pourquoi rien n'est publié.** Aucune fiche de Saint-Laurent-du-Var n'a d'horaires confirmés par une source du commerce ou de la Ville, et il n'y a pas cinq commerces vérifiables sur la commune (règles 2, 5 et 6).
+
+**Pistes non publiées (Saint-Laurent-du-Var).**
+- Marché de la gare (samedi matin) : **déblocage** = horaires publiés par la Ville ou par l'organisateur du marché, avec une source indépendante.
+- Marché général du dimanche : **déblocage** = horaires et liste des producteurs publiés par l'organisateur ; le marché généraliste ne se retient que si des producteurs y sont identifiés.
+- Points de vente directe de la commune : **déblocage** = adresse et horaires publiés par le commerce lui-même.
+
+**Point d'arrêt.** Passe suivante : Saint-Laurent-du-Var reprise en lisant le site de la Ville (rubrique marchés) et l'office de tourisme ; si rien ne se vérifie, Menton (30 604 habitants), puis Cagnes-sur-Mer une seule fois sur une source nouvelle. Ne pas revenir sur les Hauts-de-France ni l'Occitanie deux passes de suite (règle 41.c).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
