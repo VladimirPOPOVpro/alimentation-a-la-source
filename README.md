@@ -65556,3 +65556,25 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas revenir à Calvi sans déblocage nommé ci-dessus. Descente à L'Île-Rousse ou Ponte-Leccia selon la règle 41.d, en ouvrant d'abord le site de la commune et l'office de tourisme. Si le 2B n'aboutit pas après douze communes au total, le classement reprend hors Haute-Corse, Nord, Oise, Haute-Garonne, Calvados et Loire.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 10 décembre 2026, passe de fin de nuit (mode 2 : Nord (59) visé, Lambersart et Wattrelos relues sur les sites des villes, aucune publication)
+
+**Backlog.** 0 demande « nouvelle » ; 1 demande « en_cours » inchangée (doute sur une personne, rien publié, ne se rouvre pas).
+
+**Secteur, règles 41, 41.c.** Métropole seule. Déficit le plus élevé hors outre-mer : Nord (59, 4,7). La passe précédente visait la Haute-Corse (Corse) : pas de conflit de région. Le Nord (Hauts-de-France) est retenu.
+
+**Commune, règle 41.d.** Communes du 59 sans fiche, par population : Wattrelos (40 847), Marcq-en-Barœul (40 184), Cambrai (31 134), Maubeuge (28 767), Lambersart (27 090). Les cinq ont déjà été sondées dans les passes précédentes ; la descente reprend là où elle s'était arrêtée.
+
+**Ce qui a été lu.**
+- Site de Lambersart : seul le « Marché de Noël » du Colysée (12 et 13 décembre) y figure. Rien sur un marché hebdomadaire, ni sur des producteurs ou un commerce bio. Un événement ponctuel ne fait pas une fiche de marché.
+- Site de Wattrelos : aucune rubrique marchés ni commerces locaux trouvée sur la page d'accueil ; rien de nouveau depuis les passes précédentes.
+- Sites de Marcq-en-Barœul et d'Armentières : hors d'atteinte depuis cet environnement pendant cette passe (délai dépassé, aucune réponse).
+- Pas de nouveau relevé au registre Agence Bio pour le 59 : les lectures des passes précédentes restent valables.
+
+**Pourquoi rien n'est publié.** Aucune commune du 59 sans fiche ne rend cinq commerces vérifiables par deux sources indépendantes et actuelles (règles 6 et 28). Une fiche isolée ne se publie pas.
+
+**Pistes non publiées (59).** Inchangées : marchés de Wattrelos et de Marcq-en-Barœul (déblocage : jours et horaires publiés par la Ville, source officielle datée) ; producteur de Cambrai (déblocage : fiche officielle ou page de la Ville citant le lieu, avec horaire publié) ; entrées à personne physique écartées pour doute sur une personne, non nommées, ne se rouvrent pas.
+
+**Point d'arrêt.** Passe suivante : ne pas viser le Nord ni l'Occitanie (règle 41.c : pas deux passes de suite dans la même région que la précédente). Prendre le rang suivant du classement métropolitain hors Hauts-de-France, en commençant par la commune la plus peuplée sans fiche. Les communes du Nord restent à reprendre seulement quand un site de Ville répond.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
