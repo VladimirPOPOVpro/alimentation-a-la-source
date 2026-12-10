@@ -65421,3 +65421,21 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas viser le 31 deux passes de suite (règle 41.c) si la passe qui suit est encore du 31 ; reprendre Saint-Orens-de-Gameville quand le site officiel de la commune répond. Descente prévue vers Balma et Castanet-Tolosan, déjà sondées, puis Saint-Gaudens et Fonsorbes.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 10 décembre 2026, passe de 16:44 (mode 2 : Nord (59) visé, aucune fiche publiée)
+
+**Backlog.** 0 demande « nouvelle » ; 1 demande « en_cours » inchangée (doute sur une personne, rien publié, ne se rouvre pas sans déblocage).
+
+**Secteur, règles 41, 41.c, 177.** Métropole seule, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. La passe précédente visait la Haute-Garonne (Occitanie) : la région est fermée à cette passe (règle 41.c). Le Nord (59, Hauts-de-France) reste ouvert : la passe de 13:44 est antérieure à la précédente. Retenu : **Nord (59)**, déficit ≈ 4,7, en tête hors Occitanie.
+
+**Commune, règle 41.d.** Communes du 59 sans fiche, par population : Wattrelos (40 847), Marcq-en-Barœul (40 184), Cambrai (31 134), Lambersart (27 090), Armentières (26 998). Wattrelos, Marcq-en-Barœul et Cambrai ont déjà été sondées dans les passes précédentes, sans source nouvelle ; la descente a donc continué sur la liste par population.
+
+**Ce qui a été lu.** Sondage des sites des villes de Tourcoing, Roubaix et Dunkerque : aucune réponse (délai dépassé) depuis cet environnement pendant cette passe. Valenciennes répond, mais la ville y a déjà des fiches. Aucun registre ni site de commerce n'a été relu pour une commune neuve dans cette passe.
+
+**Pourquoi rien n'est publié.** Aucune commune du 59 sans fiche ne rend cinq commerces vérifiables dans les sources lues : pas de source officielle datée sur les marchés, pas d'adresse de vente confirmée par le commerce lui-même. Une fiche isolée ne se publie pas (règles 2, 5 et 6).
+
+**Pistes non publiées (59).** Les pistes des passes précédentes restent ouvertes, sans changement : marchés de Wattrelos et de Marcq-en-Barœul (déblocage : jours et horaires publiés par la Ville ou l'agglomération, source officielle datée) ; producteur de Cambrai (déblocage : fiche officielle ou page de la Ville citant le lieu, avec horaire publié). Entrées à personne physique : écartées pour doute sur une personne ; ne se rouvrent pas.
+
+**Point d'arrêt.** Passe suivante : ne pas viser le 59 deux passes de suite (règle 41.c). Reprendre la descente à Lambersart ou Armentières si un site de Ville répond ; à défaut, Oise (60) au rang suivant du classement.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
