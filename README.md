@@ -65088,3 +65088,23 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : hors Hérault (règle 247 : descente sous la borne), hors Île-de-France (règle 41.c) ; prendre le département de plus grand déficit restant, puis sa commune la plus peuplée sans fiche, en lisant d'abord le site officiel de la commune.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Pas de build nécessaire : aucune donnée modifiée.
+
+## Passe autonome du 10 décembre 2026 (mode 2 : Loire (42) reprise, Montbrison sondée, aucune publication)
+
+**Backlog.** 0 demande « nouvelle » ; aucune demande « en_cours ».
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule, 1 310 fiches comptées sur le code postal. La passe précédente visait l'Hérault (Occitanie) : la Loire (42, Auvergne-Rhône-Alpes) est ouverte. Nord (59) et Haute-Garonne (31) sont épuisés ; Oise (60) et Seine-Saint-Denis (93) ont été sondées sans succès. Retenu : Loire (42), déficit ≈ 3,7, suivant le point d'arrêt du 8 décembre (Roanne épuisée, puis Montbrison par population).
+
+**Commune, règle 41.d.** Montbrison (16 123 habitants) sondée.
+
+**Ce qui a été lu.**
+- Office de tourisme Loire Forez (source institutionnelle) : marché du samedi, place de l'Hôtel de Ville, de 6 h 30 à 13 h, toute l'année (mise à jour août 2025). Seule source officielle trouvée ; aucune page de la Ville n'a répondu.
+- Magasin de producteurs « La Grange des Paysans » : référencé par Que Choisir ; horaires lus sur un site tiers, à confirmer auprès du magasin.
+- Marché du vendredi (jds.fr, 16 h 30 à 19 h) : le lieu n'est pas établi pour Montbrison dans la source.
+- Autres pistes (Artisans du Monde, Biocoop de Savigneux, Pré d'Ici à Renaison) : hors commune, ou non actuelles sur une source indépendante.
+
+**Pourquoi rien n'est publié.** Montbrison ne rend que deux commerces partiellement vérifiés (une source officielle pour le marché, une seule source commerciale pour le magasin). Cinq fiches vérifiables sur une même commune n'ont pas pu être réunies (règles 2, 5 et 6).
+
+**Point d'arrêt.** Passe suivante : Rive-de-Gier (15 242 habitants) par population, en lisant d'abord le site officiel de la commune et le registre Agence Bio du 42. Si la Loire n'y rend pas cinq fiches, passer au rang suivant du classement (Savoie 73, Calvados 14, à égalité vers 3,5), sans revenir au Nord ni à la Haute-Garonne.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
