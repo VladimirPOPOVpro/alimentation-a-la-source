@@ -65531,3 +65531,28 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Calvi (5 788 habitants), commune suivante du 2B sans fiche par population, dans la borne de douze communes de la règle 247. Ouvrir d'abord le site officiel de la Ville de Calvi et l'office de tourisme. Ne pas revenir à la Loire ni à l'Hérault sans déblocage nommé.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 10 décembre 2026, passe de 22:45 (mode 2 : Calvi (2B) visée, aucune publication)
+
+**Mode.** Backlog vide (0 demande « nouvelle » ; 1 demande « en_cours » inchangée, doute sur une personne, rien publié). Mode 2.
+
+**Secteur, règles 41, 41.d et 247.** Métropole seule, populations `geo.api.gouv.fr` (34 969 communes), 1 310 fiches comptées sur le code postal. Haute-Corse (2B) reprise : la passe précédente en a tiré Lucciana, sans suite. Commune retenue : **Calvi** (5 788 habitants), point d'arrêt de la passe du soir, quatrième commune éprouvée du 2B après Borgo, Biguglia et Corte (Lucciana épuisée).
+
+**Ce qui a été lu.**
+- Site de la Ville de Calvi (`ville-calvi.corsica`) : aucune rubrique marchés ni producteurs sur la page d'accueil ni sur les démarches.
+- Office de tourisme Calvi Balagne : site injoignable pendant cette passe.
+- Agenda local cité par une recherche : un marché de producteurs sous le marché couvert, prévu jusqu'au 31/10/2026, donc périmé à la date de la passe. Aucune source officielle ne le confirme.
+- Registre Agence Bio, 2B, filtré sur Calvi : trois opérateurs. Un est une entreprise individuelle portant un nom patronymique (vente aux particuliers) ; un autre est une brasserie-restaurant, exclue ; le troisième est un grossiste, exclu.
+- Registre des entreprises : Clos Calvese (route nationale, 20260 Calvi) est actif, un établissement. Le site officiel est injoignable, le téléphone n'est confirmé par aucune source.
+- Que Choisir, carte circuit court : Clos Calvese, « magasin de la ferme », ouvert le seul vendredi 15 h–19 h, fruits et légumes, viandes, sans téléphone vérifié.
+
+**Pourquoi rien n'est publié.** Calvi ne rend qu'une fiche solide sur le plan du registre, et une seule source pour ses horaires, qui ne sont confirmés par aucun site officiel joignable. Le marché de producteurs repose sur un agenda périmé. Cinq fiches groupées sur une même commune ne sont pas réunies (règles 2, 5 et 6). Une fiche isolée ne se publie pas.
+
+**Pistes non publiées (Haute-Corse, anonymes).**
+- Calvi : une entreprise individuelle de vente directe aux particuliers, enregistrée sous le nom patronymique de son exploitant. **Écartée pour doute sur une personne** ; elle ne se rouvre pas.
+- Calvi : Clos Calvese, magasin de la ferme. **Déblocage** = site officiel ou téléphone confirmé par l'exploitant, et horaires publiés par lui ; sinon, deux sources indépendantes qui concordent sur les jours d'ouverture.
+- Calvi : marché de producteurs sous le marché couvert. **Déblocage** = confirmation de la Ville ou de l'office de tourisme de la période en cours.
+
+**Point d'arrêt.** Passe suivante : ne pas revenir à Calvi sans déblocage nommé ci-dessus. Descente à L'Île-Rousse ou Ponte-Leccia selon la règle 41.d, en ouvrant d'abord le site de la commune et l'office de tourisme. Si le 2B n'aboutit pas après douze communes au total, le classement reprend hors Haute-Corse, Nord, Oise, Haute-Garonne, Calvados et Loire.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
