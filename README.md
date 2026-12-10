@@ -65379,3 +65379,27 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas viser le 31 deux passes de suite (règle 41.c) ; ne pas revenir sur Muret (sans source à jour). Saint-Orens-de-Gameville à reprendre une fois le site officiel de la commune trouvé, sinon descente à Balma et Castanet-Tolosan, déjà sondées, puis Saint-Gaudens et Fonsorbes.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 10 décembre 2026, passe de 13:44 (mode 2 : Nord (59) visé, Wattrelos sondée au registre, aucune publication)
+
+**Mode.** Backlog vide (0 demande « nouvelle », 6 intégrées, 6 refusées, 1 en cours inchangée). Mode 2.
+
+**Classement, règle 41.** Outre-mer exclu (règle 177). Occitanie exclue : passe précédente (12:44, Haute-Garonne). Retenu : Nord (59), déficit 4,69 sur les 1 310 fiches comptées sur le code postal, métropole seule. Les Hauts-de-France ne sont pas exclus : la passe de 11:45 est antérieure à la dernière, et la garde ne porte que sur deux passes de suite.
+
+**Commune, règle 41.d.** Communes du 59 par population, sans fiche : Wattrelos (40 847) est la plus peuplée sans aucune fiche, sondée à plusieurs passes précédentes, non reprise sans source nouvelle.
+
+**Sources lues.**
+- Registre Agence Bio, département 59 : 1 804 opérateurs lus (dix-neuf pages de cent), filtrés sur Wattrelos, Marcq-en-Barœul, Cambrai, Lambersart, Armentières et Mons-en-Barœul. Sur ces communes, très peu d'entrées ouvrent à la vente aux particuliers, et la plupart sont des établissements de fabrication, de logistique ou des personnes physiques (écartées, règle de personnes, non nommées).
+- Aucune source officielle de marché ou de commerce n'a pu être relue pour Wattrelos dans cette passe : la piste reste celle des passes précédentes.
+
+**Pourquoi rien n'est publié.** Aucune commune du 59 ne rend cinq commerces vérifiables dans ces sources : les entrées du registre qui ouvrent à la vente sont peu nombreuses, sans adresse publique vérifiée ni horaires, et plusieurs ne sont pas des commerces de détail au sens du site (règles 2, 5 et 6). Une fiche isolée ne se publie pas.
+
+**Pistes non publiées (59).**
+- Producteur en vente directe, Marcq-en-Barœul : **déblocage** = site ou page de vente du producteur avec adresse, horaires et téléphone confirmés par lui-même.
+- Production bio avec vente aux particuliers, Cambrai : **déblocage** = fiche officielle ou page de la Ville ou de l'office de tourisme qui la cite, avec un horaire publié.
+- Association avec point de vente bio, Wattrelos : **déblocage** = source officielle datée et intitulé de l'établissement confirmé ; catégorie à trancher selon la règle 73.
+- Entrées à personne physique, toutes communes du 59 : écartées pour doute sur une personne ; ne se rouvrent pas.
+
+**Point d'arrêt.** Passe suivante : ne pas viser le 59 deux passes de suite (règle 41.c). Ne pas reprendre Wattrelos sans source nouvelle. Descente prévue vers Lille, Villeneuve-d'Ascq et Douai, déjà pourvues, donc à comparer par déficit : Oise (60) au rang suivant.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
