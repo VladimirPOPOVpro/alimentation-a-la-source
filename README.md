@@ -65578,3 +65578,29 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas viser le Nord ni l'Occitanie (règle 41.c : pas deux passes de suite dans la même région que la précédente). Prendre le rang suivant du classement métropolitain hors Hauts-de-France, en commençant par la commune la plus peuplée sans fiche. Les communes du Nord restent à reprendre seulement quand un site de Ville répond.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 11 décembre 2026 (mode 2 : Ille-et-Vilaine (35) reprise, Vitré sondée, Schiltigheim relue, aucune publication)
+
+**Backlog.** 0 demande « nouvelle » ; 1 demande « en_cours » inchangée (doute sur une personne, rien publié, ne se rouvre pas).
+
+**Secteur, règles 41, 41.c, 93, 177 et 247.** Métropole seule (outre-mer écarté, règle 177). Fiches comptées sur le code postal, Corse ventilée en 2A et 2B. Réserve 41.c : la passe précédente visait le Nord (Hauts-de-France), région exclue. Écartés comme clos ou épuisés par les notes : Nord (59), Oise (60), Loire (42), Savoie (73), Haute-Corse (2B), Calvados (14), Hérault (34), Haute-Garonne (31), Seine-Saint-Denis (93), Val-de-Marne (94), Yvelines (78), Seine-et-Marne (77). Le classement restant place en tête l'Ille-et-Vilaine (35), déficit ≈ 4,0, dont la descente est engagée (Fougères sondée le 6 décembre, règle 247).
+
+**Commune, règle 41.d.** Vitré (19 365 habitants) : commune la plus peuplée de 35 sans fiche après Fougères, éprouvée ; elle suit Fougères dans la descente, sans refaire le criblage.
+
+**Ce qui a été lu.**
+- Recherche web sur le marché de Vitré : une source donne un marché un jour de la semaine sans horaires précis ; les notes précédentes relèvent un horaire intercommunal (lundi et samedi, 8 h à 12 h) et un autre (samedi, 8 h 30 à 13 h). Aucune source municipale lisible pendant cette passe : contradiction de fait consignée (règle 5), rien ne se publie sur les horaires.
+- Recherche web sur les AMAP et magasins de producteurs : aucun point de vente de producteurs identifié à Vitré même. La seule fiche trouvée, Panier des Prés (Que Choisir), est une boutique en ligne avec points de retrait : hors périmètre tant que la catégorie n'est pas tranchée (règle 4).
+- Registre Agence Bio, 35 : première page lue (100 opérateurs sur 2 516), aucun opérateur à Vitré.
+- Producteurs cités par des annuaires à 17 km et plus, hors de la commune : hors périmètre de la fiche.
+
+**Pourquoi rien n'est publié.** Vitré ne rend aucune fiche de producteur vérifiable par une source indépendante et actuelle, et le marché n'a pas d'horaires confirmés (règles 2, 5 et 6). Une fiche isolée ne se publie pas.
+
+**Pistes non publiées (anonymes).**
+- Vitré, marché hebdomadaire : **déblocage** = jours et horaires publiés par la Ville ou l'office de tourisme du pays de Vitré.
+- Vitré, Panier des Prés : boutique en ligne à points de retrait, catégorie à trancher : **hors périmètre** en l'état.
+- Schiltigheim (67), Halles et marché du centre : horaires divergents entre la Ville, un guide régional et un annuaire participatif : **déblocage** = page marchés du site de la Ville ou de l'Eurométropole, datée.
+- Demande en_cours : doute sur une personne, écartée, ne se rouvre pas.
+
+**Point d'arrêt.** Passe suivante : Cesson-Sévigné (18 761 habitants), commune suivante du 35 sans fiche par population, en ouvrant d'abord le site de la commune. Ne pas revenir à Vitré sans déblocage nommé ci-dessus. Si l'Ille-et-Vilaine n'aboutit pas après douze communes au total, le classement reprend hors Bretagne et hors Hauts-de-France.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
