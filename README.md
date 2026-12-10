@@ -65403,3 +65403,21 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas viser le 59 deux passes de suite (règle 41.c). Ne pas reprendre Wattrelos sans source nouvelle. Descente prévue vers Lille, Villeneuve-d'Ascq et Douai, déjà pourvues, donc à comparer par déficit : Oise (60) au rang suivant.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 10 décembre 2026, passe planifiée (mode 2 : Haute-Garonne (31) visée, Saint-Orens-de-Gameville sondée, aucune publication)
+
+**Backlog.** 0 demande « nouvelle » ; 1 demande « en_cours » inchangée (ajout de producteur dans le Var : doute sur une personne, rien publié).
+
+**Secteur, règles 41, 41.c.** Métropole seule. Classement par déficit, Hauts-de-France exclus par la passe de 13:44 : Haute-Garonne (31) en tête à 5,13, puis Seine-Saint-Denis (93) à 4,74. Retenu : Haute-Garonne.
+
+**Commune, règle 41.d.** Toulouse, Colomiers, Tournefeuille, Blagnac et Cugnaux ont déjà des fiches. Muret, Plaisance-du-Touch, Balma, Castanet-Tolosan et Ramonville-Saint-Agne sont sondées dans les notes précédentes sans publication. Retenue : **Saint-Orens-de-Gameville (14 646 habitants)**, reprise selon le point d'arrêt de la passe de 12:44.
+
+**Ce qui a été lu.**
+- Site officiel de la commune : non joignable depuis cet environnement pendant cette passe (pas de réponse).
+- Registre Agence Bio du 31, première page de cent opérateurs : aucune entrée de Saint-Orens-de-Gameville. Les pages suivantes n'ont pas été relues dans cette passe.
+
+**Pourquoi rien n'est publié.** Aucune source officielle ou de commerce n'est lue pour Saint-Orens-de-Gameville, donc aucune fiche ne peut être vérifiée (règles 2, 5 et 6).
+
+**Point d'arrêt.** Passe suivante : ne pas viser le 31 deux passes de suite (règle 41.c) si la passe qui suit est encore du 31 ; reprendre Saint-Orens-de-Gameville quand le site officiel de la commune répond. Descente prévue vers Balma et Castanet-Tolosan, déjà sondées, puis Saint-Gaudens et Fonsorbes.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
