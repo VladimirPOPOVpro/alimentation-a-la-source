@@ -65711,3 +65711,30 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas revenir au Finistère (règle 41.c). Ouvrir d'abord la carte de l'Eurométropole et la rubrique marchés du site de la Ville de Schiltigheim, une fois, avec une adresse de site qui n'est pas un domaine commercial. Si rien : Illkirch-Graffenstaden est la commune suivante sans fiche (règle 247), à éprouver sur les deux pistes ci-dessus avant toute publication.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 11 décembre 2026, passe planifiée (mode 2 : Ariège (09) visée, Pamiers et Foix sondées : aucune publication)
+
+**Backlog.** Aucune demande « nouvelle ». Une demande reste `en_cours` (n° 13, producteur, Var) : doute sur une personne, rien n'est publié, aucune réponse n'est envoyée.
+
+**Secteur, règles 41, 41.c, 177 et 247.** Métropole seule, outre-mer exclu (règle 177). 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr` (34 969 communes). Réserve 41.c : la passe précédente visait le Bas-Rhin (Grand Est), région exclue. Clos ou épuisés, écartés comme aux passes précédentes : Nord, Haute-Garonne, Oise, Loire, Isère, Savoie, Hérault, Calvados, Seine-Saint-Denis, Val-de-Marne, Yvelines, Vienne, Haute-Marne, Corse, Alpes-de-Haute-Provence, Eure-et-Loir, Landes, Ille-et-Vilaine, Seine-Maritime, Charente-Maritime, Loiret, Bas-Rhin, Seine-et-Marne, Dordogne, Pas-de-Calais, Somme. Premier département ouvert : **Ariège (09, Occitanie, déficit ≈ 2,96, 0 fiche)**, descente déjà ouverte (Pamiers puis Foix). Commune : **Pamiers** (16 473 habitants), la plus peuplée du 09 sans fiche.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, Ariège, première page (100 opérateurs) : la plupart des entrées sont des personnes physiques en nom propre, écartées pour doute sur une personne (règle absolue). Dans Pamiers, seules deux entrées vendant aux particuliers sont des noms de personnes : non reprises. Une entreprise de Saverdun porte une enseigne de boutique bio (vente aux particuliers) : piste non vérifiée.
+- Recherche web sur les marchés de Pamiers : le marché du samedi matin (place de la République) est annoncé par l'office de tourisme pour 2026, mais sans liste de producteurs datée ; un annuaire de circuits courts cite un magasin de produits locaux avec horaires d'un annuaire participatif, non confirmés par le commerce.
+- Recherche web sur Foix et Pamiers : enseignes bio référencées par des annuaires (dont Biocoop Foix et Biocoop Pamiers), mais aucune page d'enseigne lue cette passe ; une liste de producteurs des halles de Pamiers date de 2020 ; une boutique associative de produits ariégeois à Foix n'a pas de fiche de producteur vérifiée.
+
+**Contradictions consignées (règle 5).** Horaires du marché de Pamiers : l'office de tourisme donne le samedi 6h-13h, une page catalane 00h13, lecture retenue : 13h, à confirmer par la Ville. Rien ne se publie sur les horaires.
+
+**Pourquoi rien n'est publié.** Pamiers ne rend pas cinq commerces vérifiés par une source indépendante et actuelle, dont au moins trois en enseigne ou en exploitation non personnelle (règles 2, 5 et 6, et règle 52 : pas de zone partielle). Les pistes restantes ont un doute de personne ou une source non datée.
+
+**Pistes non publiées (anonymes, Ariège).**
+- Saverdun, boutique bio d'enseigne en vente aux particuliers : **déblocage** = site de l'enseigne ou page de la Ville, horaires et adresse confirmés, établissement actif au registre.
+- Pamiers, magasin de produits locaux (annuaire de circuits courts) : **déblocage** = horaires confirmés par le commerce, page du commerce.
+- Pamiers, marché du samedi : **déblocage** = liste des producteurs présents publiée par la Ville ou l'office de tourisme, datée 2026.
+- Pamiers, Biocoop : **déblocage** = horaires et adresse lus sur le site de l'enseigne (passe suivante).
+- Pamiers, halles fermières : **déblocage** = liste de producteurs datée de 2026.
+- Deux entrées du registre à Pamiers et Mirepoix, noms de personnes : écartées pour doute sur une personne, ne se rouvrent pas.
+
+**Point d'arrêt.** Passe suivante : Foix (9 934 habitants), commune suivante de la descente, après avoir ouvert le site de la Ville de Pamiers (marché) et celui de l'enseigne bio. Si Foix ne rend pas cinq fiches vérifiées, la borne de la règle 247 est atteinte pour l'Ariège et le classement reprend hors Occitanie.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
