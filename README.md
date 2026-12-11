@@ -65912,3 +65912,28 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Aurillac et Saint-Flour éprouvées sans cinq fiches. Passe suivante : rester dans le Cantal (descente de la règle 247, quatre communes éprouvées sur douze) en reprenant par la commune suivante par population sans fiche, **Arpajon-sur-Cère** (6 361 habitants), puis Ytrac et Mauriac ; ne pas reprendre Aurillac sans un des déblocages ci-dessus.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 11 décembre 2026, passe de 13 h 44 (mode 2 : Cantal (15) reprise, Arpajon-sur-Cère et Mauriac sondées, aucune publication)
+
+**Backlog.** Aucune demande « nouvelle ». Compteurs : 1 en_cours (n° 13, Var, Villecroze, doute sur une personne : inchangée), 6 intégrées, 6 refusées.
+
+**Secteur.** Cantal (15) repris, conformément au point d'arrêt de la passe de 13 h. Commune suivante par population sans fiche : **Arpajon-sur-Cère** (6 361 habitants), puis Mauriac.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, département 15, 100 opérateurs : à Arpajon-sur-Cère, Ytrac et Mauriac, les entrées à vente aux particuliers désignent des personnes physiques : **écartées pour doute sur une personne**, non nommées, ne se rouvrent pas. Les autres entrées de ces communes sont des grossistes ou du stockage.
+- Recherche web, Arpajon-sur-Cère : marché traditionnel du dimanche matin, place de la République (horaire repris d'une source d'agenda, confirmé sans source officielle) ; aucun magasin de producteurs trouvé dans les annuaires consultés. Les horaires des magasins viennent de sites participatifs et ne sont pas publiés par les commerces : rien d'inscrit.
+- Recherche web, Mauriac : marché hebdomadaire du samedi matin, place Georges-Pompidou (calendrier d'agenda, non officiel). Aucun magasin de producteurs à Mauriac avec horaires à jour. L'annuaire des fournisseurs de produits locaux du secteur de Mauriac (Chambre d'agriculture, daté de décembre 2023) n'a pas été ouvert en détail : piste à relire.
+
+**Pourquoi rien n'est publié.** Ni Arpajon-sur-Cère ni Mauriac ne rend cinq commerces vérifiables, groupés sur une commune, avec une source indépendante et un téléphone ou des horaires publiés par le commerce lui-même (règles 2, 5, 6 et 16). Les marchés sont sourcés uniquement par des agendas. Une fiche de marché isolée ne forme pas le groupe de cinq.
+
+**Pistes non publiées (anonymes).**
+- Arpajon-sur-Cère (15), marché du dimanche : **déblocage** = page de la Ville ou de la mairie confirmant jour et horaires.
+- Arpajon-sur-Cère (15), magasins des annuaires participatifs : **déblocage** = horaires et téléphone publiés par chaque commerce.
+- Arpajon-sur-Cère (15), Gaec installé sur la commune, vente directe signalée par un guide bio 2025 : **déblocage** = fiche du producteur ou de la Chambre d'agriculture, avec adresse de vente et horaires.
+- Mauriac (15), marché du samedi : **déblocage** = page de la Ville confirmant le marché.
+- Mauriac (15), annuaire des fournisseurs de produits locaux (Chambre d'agriculture, 2023) : **déblocage** = relecture de l'annuaire et recoupement de chaque entrée avec une source 2026.
+- Entrées du registre Agence Bio à Arpajon-sur-Cère, Ytrac et Mauriac désignant des personnes physiques : **écartées** pour doute sur une personne ; ne se rouvrent pas.
+
+**Point d'arrêt.** Cantal : Aurillac, Saint-Flour, Arpajon-sur-Cère et Mauriac éprouvées sans cinq fiches. Passe suivante : Ytrac (15130, grossistes au registre, aucune source de vente aux particuliers vérifiée) puis Saint-Cernin ou Murat selon le classement population ; ne pas reprendre Arpajon-sur-Cère sans un des déblocages ci-dessus.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
