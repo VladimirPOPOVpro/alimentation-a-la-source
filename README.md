@@ -50062,7 +50062,7 @@ Cambrai (31 134 habitants, zéro fiche) est sondée ensuite : deux magasins de p
 
 **Fiches écartées pour doute sur une personne.** Quatre cette passe (Forcalquier), nombre seulement.
 
-**Points d'arrêt.** La descente 04 compte quatre communes éprouvées sur douze (règle 247). Passe suivante : Château-Arnoux-Saint-Auban (sondée sur le registre : une seule structure associative sans vente aux particuliers, rien à publier en l'état). La passe suivante ne revient pas en PACA (règle 41.c). Le site de la Ville de Forcalquier reste à lire quand l'accès sera rétabli.
+**Points d'arrêt.** La descente 04 compte deux communes éprouvées sur douze (règle 247). Passe suivante : Château-Arnoux-Saint-Auban (sondée sur le registre : une seule structure associative sans vente aux particuliers, rien à publier en l'état). La passe suivante ne revient pas en PACA (règle 41.c). Le site de la Ville de Forcalquier reste à lire quand l'accès sera rétabli.
 
 **Publication.** Seule cette note a été ajoutée au README. `data/`, les images et le code ne sont pas touchés. Total inchangé : 1 304 fiches.
 
@@ -65880,5 +65880,35 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 - Entrées du registre désignant une personne physique dans la commune : **écartées** pour doute sur une personne ; ne se rouvrent pas.
 
 **Point d'arrêt.** Vernouillet est éprouvée sans fiche. Passe suivante : hors Centre-Val de Loire (règle 41.c). La descente de l'Eure-et-Loir reprend à la commune suivante par population sans fiche, sans refaire ce criblage, et seulement avec un déblocage nommé ci-dessus.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 11 décembre 2026, passe de 13 h (mode 2 : Cantal (15) visé, Aurillac et Saint-Flour sondées, aucune publication)
+
+**Backlog.** Aucune demande « nouvelle ». Compteurs : 1 en_cours, 6 intégrées, 6 refusées.
+
+**Secteur, règles 41, 41.c, 93 et 247.** Métropole seule (règle 93), 1 310 fiches comptées sur le code postal, population au dénominateur de 34 969 communes. Réserve 41.c : la passe précédente visait l'Eure-et-Loir (Centre-Val de Loire), région exclue. Clos ou épuisés par les notes et écartés, comme aux passes précédentes : Nord, Haute-Garonne, Oise, Loire, Isère, Savoie, Hérault, Calvados, Seine-Saint-Denis, Val-de-Marne, Yvelines, Seine-et-Marne, Vienne, Haute-Marne, Haute-Corse, Corse-du-Sud, Alpes-de-Haute-Provence, Ille-et-Vilaine, Landes, Seine-Maritime, Charente-Maritime, Loiret, Bas-Rhin, Dordogne, Gironde, Pas-de-Calais, Somme, Finistère, Ariège. Premier département ouvert du classement recalculé : **Cantal (15, Auvergne-Rhône-Alpes), déficit ≈ 2,74**, 0 fiche publiée. Commune : **Aurillac** (26 214 habitants), la plus peuplée du 15 sans fiche.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, département 15 (100 opérateurs lus, filtrés sur Aurillac) : deux entrées à vente aux particuliers désignent des personnes physiques : **écartées pour doute sur une personne**, non nommées, ne se rouvrent pas. Les autres sont des grossistes, de la distribution ou du stockage.
+- Registre des entreprises : **Les Fermiers du Cantal** (établissement actif, 47.11B, 26 rue du 139e RI) et **L'Écho Paysan** (établissement actif, 47.78C, 15 allée Georges Pompidou) sont actifs. **La Ferme de chez Nous** (146 avenue du Général Leclerc) ne figure pas au registre sous ce nom : règle 6, non publiée.
+- Adresses géocodées par la BAN (score ≥ 0,70) : rue du 139e RI, avenue du Général Leclerc, allée Georges Pompidou, rue de la Coste.
+- Halle couverte, 14 rue de la Coste : une seule source hors annuaires (article Chalair en anglais, sans date de mise à jour), mercredi et samedi 6 h 30 – 12 h 30 ; une autre source ne donne qu'un jour de marché. Contradiction non tranchée (règle 5).
+- Marché traditionnel (JDS) : « plus de 80 producteurs », sans jour ni horaire publié, aucune source officielle de la Ville retrouvée.
+- Téléphone et horaires des Fermiers du Cantal : seulement dans un blog de 2024 et une fiche Que Choisir, pas publiés par le commerce ; le site cité par le blog n'est pas confirmé comme officiel. Téléphone de L'Écho Paysan : seulement dans un annuaire touristique, horaires « tous les jours » sans détail.
+
+**Saint-Flour (15), commune suivante par population, éprouvée.** Fromagerie de la Coop' de Saint-Flour (producteur, fiche de l'office de tourisme mise à jour le 13 mai 2026, site du producteur présent) : une seule piste, sans horaires confirmés. Aucun marché de Saint-Flour n'a de jour vérifié.
+
+**Pourquoi rien n'est publié.** Aurillac rend deux commerces à adresse vérifiée, mais leurs horaires et leurs coordonnées publiés par eux-mêmes ne sont pas confirmés ; Saint-Flour rend une piste. Il n'existe pas cinq commerces vérifiables groupés sur une commune (règles 2, 5, 6 et 16). Une fiche isolée ou partielle ne forme pas le groupe de cinq.
+
+**Pistes non publiées (anonymes).**
+- Aurillac (15), Les Fermiers du Cantal (magasin de producteurs, registre actif) : **déblocage** = horaires et téléphone publiés par le magasin lui-même ou une page du site de l'enseigne datée 2026.
+- Aurillac (15), L'Écho Paysan (magasin de produits locaux, registre actif) : **déblocage** = horaires détaillés et téléphone publiés par l'enseigne.
+- Aurillac (15), La Ferme de chez Nous : **déblocage** = inscription au registre sous le nom de l'enseigne, ou adresse et activité confirmées par le registre (la Ferme de Labouygues cite une autre adresse avenue du Général Leclerc : ne pas confondre).
+- Aurillac (15), halle couverte, rue de la Coste : **déblocage** = jours et horaires publiés par la Ville d'Aurillac.
+- Aurillac (15), entrées du registre désignant une personne physique : **écartées** pour doute sur une personne ; ne se rouvrent pas.
+- Saint-Flour (15), Fromagerie de la Coop' : **déblocage** = horaires publiés par le producteur ou l'office de tourisme, datés 2026.
+
+**Point d'arrêt.** Aurillac et Saint-Flour éprouvées sans cinq fiches. Passe suivante : rester dans le Cantal (descente de la règle 247, quatre communes éprouvées sur douze) en reprenant par la commune suivante par population sans fiche, **Arpajon-sur-Cère** (6 361 habitants), puis Ytrac et Mauriac ; ne pas reprendre Aurillac sans un des déblocages ci-dessus.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
