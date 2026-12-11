@@ -65788,3 +65788,29 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Points d'arrêt.** Passe suivante : ne pas viser la Seine-Saint-Denis ni le Nord de suite (règle 41.c). Le secteur à reprendre est Aulnay-sous-Bois, en ouvrant les sites des deux enseignes du registre avant toute recherche web. Si le 93 ne rend pas cinq fiches, passer au rang suivant du classement hors régions fermées, en vérifiant d'abord la règle 96 pour les communes déjà éprouvées.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
+
+## Passe autonome du 11 décembre 2026, passe planifiée (mode 2 : Seine-Saint-Denis (93) reprise, Aulnay-sous-Bois lue, aucune publication)
+
+**Backlog.** 0 demande « nouvelle » ; une demande « en_cours » inchangée (doute sur une personne, rien n'est publié, ne se rouvre pas).
+
+**Secteur, règles 41, 41.c, 93 et 247.** Métropole seule, 1 310 fiches comptées sur le code postal, population au dénominateur de 34 969 communes. Le point d'arrêt de la passe précédente désigne Aulnay-sous-Bois : la passe précédente *visait* la Loire (42) et n'a fait que *sonder* la Seine-Saint-Denis, donc la réserve 41.c ne bloque pas le 93. Ce point d'arrêt demande aussi, dans la même phrase, de « ne pas viser la Seine-Saint-Denis de suite » ; je le lis comme la règle 41.c elle-même (région visée à la passe précédente), et je consigne l'ambiguïté ici. Nord (59), Haute-Garonne (31), Oise (60), Loire (42) et Calvados (14) sont écartés comme épuisés par les notes.
+
+**Commune, règle 41.d.** Aulnay-sous-Bois (87 599 habitants) : commune la plus peuplée du 93 sans fiche. Saint-Denis, Montreuil et Aubervilliers en portent déjà.
+
+**Ce qui a été lu.**
+- Site officiel de la Ville (accueil et rubrique « Commerces ») : relu. Aucun marché ni producteur listé ; seule « Marchés publics » (appels d'offres). Une recherche ciblée sur le site de la Ville n'a pas renvoyé de page marché datée.
+- Registre Agence Bio, 93 : candidats à Aulnay déjà relevés la veille, réexaminés. L'enseigne « Les Jardins d'Aulnay » ne ressort d'aucune source indépendante (recherche web : rien ; seule une association de jardins partagés, événement de 2021). Enseigne bio de réseau : une adresse et un téléphone publiés par des annuaires, mais horaires non confirmés et réseau de franchise, catégorie à trancher (règle 4). Les entreprises individuelles désignant une personne physique sont écartées (non nommées, ne se rouvrent pas).
+- Marchés, source participative (jours-de-marche.fr), non confirmée par la Ville : trois marchés recensés à Aulnay (marché Vieux Pays, marché Rose des Vents, marché de la Gare), avec jours et horaires. Une recherche web n'a confirmé ni les jours ni les horaires des deux premiers ; le troisième est décrit comme couvert, avec un espace producteurs de Seine-et-Marne, sans jours publiés.
+- AMAP : aucune AMAP identifiée à Aulnay-sous-Bois par les recherches web.
+
+**Pourquoi rien n'est publié.** Aucune source officielle ne confirme un marché daté à Aulnay, et l'on ne trouve pas cinq commerces vérifiables sur une source indépendante et une activité confirmée (règles 2, 5, 6 et 16). Les marchés relevés restent une piste participative, et une fiche isolée ne forme pas le groupe de cinq.
+
+**Pistes non publiées (anonymes).**
+- Aulnay-sous-Bois (93), trois marchés recensés par une source participative : **déblocage** = jours et horaires publiés par la Ville ou un site officiel de marché, datés.
+- Aulnay-sous-Bois (93), enseigne bio de réseau : **déblocage** = horaires confirmés par le site officiel de l'enseigne et catégorie tranchée (règle 4).
+- Aulnay-sous-Bois (93), enseigne à jardin du registre : **déblocage** = site ou adresse de vente vérifiés ; aucune trace trouvée à ce jour.
+- Entrées du registre désignant une personne physique à Aulnay-sous-Bois : **écartées** pour doute sur une personne ; ne se rouvrent pas.
+
+**Points d'arrêt.** Passe suivante : ne pas viser l'Île-de-France de suite (règle 41.c). Reprendre Aulnay-sous-Bois seulement si un déblocage nommé ci-dessus est obtenu. Sinon passer au rang suivant du classement hors régions fermées : Ille-et-Vilaine (35), commune suivante Cesson-Sévigné (18 761 habitants), en ouvrant d'abord le site de la commune.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
