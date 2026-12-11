@@ -65985,3 +65985,25 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Cagnes-sur-Mer éprouvée une seconde fois sans cinq fiches. Passe suivante : hors PACA (règle 41.c). Reclasser la Corse (2A et 2B) avant de la retenir, en tranchant une fois pour toutes si elle est en réserve ou écartée.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 11 décembre 2026, passe planifiée (mode 2 : Calvados (14) visé, Lisieux sondée, aucune publication)
+
+**Backlog.** 0 demande « nouvelle ». Compteurs inchangés : 1 en_cours (doute sur une personne, rien publié), 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur, règles 41, 41.c, 93, 177 et 247.** Métropole seule, outre-mer exclu (règles 93 et 177). 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Réserve 41.c : la passe précédente visait la Haute-Garonne (31), mais la note de 15 h 44 la donne aussi comme visée à reprendre. La Haute-Garonne est donc reprise par la règle 247 : ses communes ont été éprouvées à de nombreuses passes, et le département change. PACA (passe de 15 h 44) et Hauts-de-France (passe de 14 h 44) restent fermés. Retenu : **Calvados (14, région 28)**. Commune : **Lisieux**, deuxième commune du département sans fiche après Hérouville-Saint-Clair (sondée à plusieurs passes), Caen et Vire ayant déjà des fiches.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, page 1 du Calvados (100 opérateurs) : quatre opérateurs domiciliés à Lisieux. Deux sont en distribution sans vente aux particuliers, un est une personne physique (écarté, doute sur une personne, non nommé), un seul est une entreprise avec vente au détail, à adresse et activité à confirmer.
+- Site officiel de la ville : seule trace d'un marché du centre-ville, dans une actualité de mai 2020. Aucun jour ni horaire de marché actuel publié.
+- Agenda et annuaire de l'office de tourisme : aucun marché alimentaire ni producteur en vente directe à Lisieux à ce jour (le marché de Noël du Domaine des Déserts est une animation de décembre, à Marolles).
+
+**Pourquoi rien n'est publié.** Lisieux ne rend aucun commerce vérifié : pas de marché à jour, pas de producteur localisé en ville, et le seul candidat du registre n'a pas d'activité de vente au public confirmée. Aucune fiche, aucune photo, aucun géocodage BAN.
+
+**Pistes non publiées (anonymes, Lisieux, 14).**
+- Marché du centre-ville : mentionné par la ville en 2020, jour et horaires actuels non publiés. **Déblocage** = jour et horaires publiés par la ville ou l'office, plus au moins quatre autres commerces vérifiés dans la commune.
+- Opérateur de distribution au registre avec vente au détail : **déblocage** = adresse de vente et activité confirmées par le site de l'opérateur.
+- Opérateur en personne physique : **écarté pour doute sur une personne**, ne se rouvre pas.
+
+**Point d'arrêt.** Lisieux éprouvée sans cinq fiches. Passe suivante : Calvados, commune suivante par population (Honfleur, Bayeux, Ouistreham ou Mondeville selon le classement), en dehors des régions 06, 32 et 28 ; à défaut, reprendre la descente de la règle 247.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
