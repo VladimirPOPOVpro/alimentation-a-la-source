@@ -66065,3 +66065,19 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : si la rubrique marchés du site de la Ville redevient joignable, la lire et appliquer la règle 9 aux trois marchés. Sinon, Marcq-en-Barœul (déjà sondée sans source) puis Cambrai (producteur sondé, en attente d'une fiche officielle). Une fois le Nord rendu ou déclaré épuisé, la Haute-Garonne redevient candidate.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 11 décembre 2026, passe de 21 h 44 (mode 2 : Nord (59) relu, Wattrelos relue sur le site de la Ville, aucune publication)
+
+**Backlog.** 0 demande « nouvelle ». Compteurs inchangés : 1 en_cours (doute sur une personne, rien publié, ne se rouvre pas), 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur, règles 41 et 41.c.** Métropole seule (outre-mer écarté, règle 177). 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Réserve 41.c : la passe de 20 h 48 visait le Nord (région 32), donc le Nord est exclu pour cette passe. Pas de commune publiée ici.
+
+**Commune.** Wattrelos (59, 40 847 habitants). La page « Les marchés » du site de la Ville, lue cette passe (HTTP 200), atteste quatre marchés non sédentaires : Beaulieu le mercredi après-midi (esplanade au cœur du quartier), le centre-ville le jeudi matin, la Mousserie le vendredi matin (rue Frédéric-Chopin), le Laboureur le dimanche matin (place de la République, rue Carnot). La page ne donne ni heures de début ou de fin, ni produits vendus. La BAN localise Beaulieu seulement à la rue (score 0,63) : point à caler.
+
+**Pourquoi rien n'est publié.** Deux blocages, sur ce que la Ville publie elle-même : (1) aucun produit n'est attesté, et une fiche « marché » sans produits vérifiés ne tient pas la règle 2 ; (2) la seule photographie de la page « Les marchés » est protégée par les mentions légales de la Ville (reproduction interdite sans accord écrit) et montre des personnes reconnaissables : elle est écartée, et aucune autre photo libre n'a été trouvée. Aucune enseigne nouvelle n'a été relevée au registre pour Wattrelos.
+
+**Pistes non publiées.** Wattrelos (59), quatre marchés municipaux : jours et lieux attestés par la Ville ; bloqués par l'absence de produits attestés et d'une photo utilisable.
+
+**Point d'arrêt.** Quatre fiches « marche » sont prêtes à être rédigées dès qu'une source donne les produits et qu'une photo libre et sans personne reconnaissable est trouvée (la règle 2 suffit au reste). Wattrelos ne se reprend pas à la passe suivante si celle-ci vise le Nord (règle 41.c) ; à reprendre à la première passe hors Hauts-de-France.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
