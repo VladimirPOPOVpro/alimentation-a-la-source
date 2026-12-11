@@ -66035,3 +66035,19 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ouvrir la rubrique marchés du site de la Ville de Wattrelos ; si elle confirme les trois marchés avec jours et horaires, publier les trois marchés comme fiches « marche » avec `a_confirmer: true` et une description factuelle. Sinon, descente à Marcq-en-Barœul (marchés à confirmer sur le site de la Ville), puis Cambrai. Ne pas viser la Haute-Garonne avant que le Nord ait rendu cinq fiches ou été déclaré épuisé.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 11 décembre 2026, passe de 19 h 45 (mode 2 : Haute-Garonne, Ille-et-Vilaine et Vienne closes, aucune publication)
+
+**Backlog.** 0 demande « nouvelle ». Compteurs inchangés : 1 en_cours (doute sur une personne, rien publié, ne se rouvre pas), 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule (outre-mer écarté, règle 177). 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Réserve 41.c : la passe de 18 h 44 visait le Nord, donc l'Oise (même région) est exclue. Départements déjà consignés comme clos ou épuisés : Haute-Garonne (31), Ille-et-Vilaine (35, borne de la règle 247), Vienne (86, Châtellerault et Montmorillon relues sans fiche), Loire (42), Haute-Corse (2B), Calvados (14), Hérault (34), Savoie (73), Seine-Saint-Denis (93), Val-de-Marne (94), Yvelines (78), Seine-et-Marne (77).
+
+**Ce qui a été lu.** Aucune source nouvelle n'a été ouverte cette passe. Registre Agence Bio du 31 relu sur quatre pages de cent : aucun point de vente public nouveau à Muret ni à Seysses ; les entrées à vente aux particuliers y désignent des exploitations sous un nom de personne physique, écartées (règle 6), rien n'est consigné par nom.
+
+**Pourquoi rien n'est publié.** Aucune fiche ne réunit deux sources indépendantes, un horaire confirmé et une entité active au registre (règles 2, 5 et 6). Le groupe de cinq n'est atteint dans aucune commune du classement ouvert, et la lecture du classement n'a pas été menée au-delà de la Vienne.
+
+**Pistes non publiées.** Aucune piste nouvelle.
+
+**Point d'arrêt.** Constat, sans trancher : les règles 41 et 247 épuisent les départements du haut du classement les uns après les autres, et chaque passe retombe sur des zones déjà parcourues sans fiche. Cette passe ne modifie pas la règle 41 ; le responsable du site peut la relire. Passe suivante : reprendre le classement au-delà de la Vienne, hors départements visés depuis le 9 décembre, et vérifier d'abord le Bas-Rhin (67), visé à 4 h et sans fiche publiée.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
