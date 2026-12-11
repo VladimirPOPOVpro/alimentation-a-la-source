@@ -65760,3 +65760,31 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Guipavas est éprouvée sans succès. La descente du Finistère passe à la commune suivante par population sans fiche dans l'agglomération de Brest (Plouzané, 13 567 habitants, à éprouver sur le registre et sur le site de la commune avant toute publication). Si la Gironde (33) reste à ≈ 3,47, elle est la candidate de repli, avec la réserve 41.c.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 11 décembre 2026 (mode 2 : Loire (42) reprise, Rive-de-Gier épuisée, Seine-Saint-Denis (93) sondée, aucune publication)
+
+**Backlog.** 0 demande « nouvelle » ; une demande « en_cours » inchangée (doute sur une personne, rien n'est publié). Compteurs : 1 en_cours, 6 intégrées, 6 refusées.
+
+**Secteur, règles 41, 41.c, 96 et 247.** Métropole seule, 1 310 fiches comptées sur le code postal, population au dénominateur de 34 969 communes. Classement : Nord (59) 6,98 et Haute-Garonne (31) 5,24 écartés (zones épuisées) ; Seine-Saint-Denis (93) 4,87 ; Yvelines (78) 4,52 écartée (Mantes-la-Jolie n'a pas rendu cinq fiches, règle 96) ; Loire (42) 4,39, retenue par le point d'arrêt du 10 décembre. Ille-et-Vilaine (35) n'est pas retenue : la passe du matin visait la Bretagne (règle 41.c). Sur la Loire, la commune retenue est Rive-de-Gier (15 242 habitants), prochaine par la descente annoncée.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, Loire (42) : 800 opérateurs lus sur 1 413 (huit pages de cent). À Rive-de-Gier, huit entrées. Quatre désignent une personne physique (écartées, non nommées, ne se rouvrent pas). Deux sont des grandes surfaces ou un grossiste (écartés). Une boulangerie n'entre dans aucune catégorie de `lib/types.ts` (écartée, règle 4). Reste une association à enseigne de jardin, déclarée « vente aux consommateurs », sans source indépendante ni adresse de vente vérifiée : piste.
+- Conclusion Rive-de-Gier : **une seule piste**, loin des cinq fiches exigées. Commune épuisée pour cette passe.
+- Secteur suivant par le classement : Seine-Saint-Denis (93), déficit 4,87, région (Île-de-France) non visée à la passe précédente, sauf la passe du 9 décembre (non consécutive).
+- Commune la plus peuplée du 93 sans fiche : Aulnay-sous-Bois (87 599 habitants). Saint-Denis, Montreuil et Aubervilliers en portent déjà.
+- Site officiel de la Ville d'Aulnay-sous-Bois (aulnay-sous-bois.fr, accueil et rubrique « Commerces ») : lu. La rubrique « Commerces » ne liste ni marché ni producteur ; seule « Marchés publics » (appels d'offres) apparaît. Aucun jour ni horaire de marché publié par la Ville.
+- Registre Agence Bio, Seine-Saint-Denis (452 opérateurs lus, cinq pages) filtré sur Aulnay-sous-Bois et Noisy-le-Grand. Candidats à vérifier : à Aulnay, une enseigne « Les Jardins d'Aulnay » (fruits et légumes frais, statut artisan-commerçant) et une enseigne bio de réseau « La Vie Claire » ; à Noisy-le-Grand, « Le Grand Panier Bio » (fruits et légumes, œufs, magasin spécialisé) et « Simplement Vrac » (vente aux consommateurs, produits en vrac). Une entreprise individuelle à Aulnay et une à Noisy-le-Grand désignent une personne physique : écartées (règle sur les données personnelles, sans nom). Les grandes surfaces, boulangeries et grossistes sont écartés.
+- Hors secteur retenu, vérification : registre Agence Bio du Calvados (14), 800 opérateurs lus. Hérouville-Saint-Clair (23 470 habitants, sans fiche) n'y rend aucun producteur de vente aux particuliers : une coopérative bio (rue Louis-Pasteur), un hypermarché et un centre commercial, écartés.
+
+**Pourquoi rien n'est publié.** Aucune commune n'atteint cinq commerces vérifiables sur une source indépendante et une activité confirmée (règles 2, 6 et 16). Rive-de-Gier et Hérouville n'ont qu'une ou deux pistes. Aulnay et Noisy-le-Grand ont des candidats au registre, mais aucun producteur ni marché daté n'est établi sur une source officielle, et les sites des enseignes n'ont pas été ouverts cette passe. Une fiche isolée ne forme pas le groupe de cinq.
+
+**Pistes non publiées (anonymes).**
+- Rive-de-Gier (Loire) : une association à enseigne de jardin, vente aux consommateurs : déblocage = adresse de vente et source indépendante.
+- Aulnay-sous-Bois (93) : deux enseignes du registre (fruits et légumes, réseau bio) ; déblocage = source propre à la commune (rubrique marché, horaires, produits) et ouverture des sites des enseignes.
+- Noisy-le-Grand (93) : deux enseignes du registre (bio fruits et légumes et vrac) ; déblocage = même chose.
+- Hérouville-Saint-Clair (14) : une coopérative bio à double adresse ; déblocage = adresse de vente confirmée.
+- Entrées du registre désignant une personne physique (Loire, Seine-Saint-Denis, Calvados) : **écartées** pour doute sur une personne ; ne se rouvrent pas.
+
+**Points d'arrêt.** Passe suivante : ne pas viser la Seine-Saint-Denis ni le Nord de suite (règle 41.c). Le secteur à reprendre est Aulnay-sous-Bois, en ouvrant les sites des deux enseignes du registre avant toute recherche web. Si le 93 ne rend pas cinq fiches, passer au rang suivant du classement hors régions fermées, en vérifiant d'abord la règle 96 pour les communes déjà éprouvées.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches.
