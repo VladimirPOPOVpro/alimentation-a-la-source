@@ -65959,3 +65959,29 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas viser la région 32 (Nord et Oise, règle 41.c). Candidats par déficit : Haute-Garonne (31, région 76), puis Calvados (14, région 28). Le comptage de cette passe ne sépare pas la Corse (2A et 2B, codes postaux en 20) : à corriger avant de la classer. Wattrelos et Marcq-en-Barœul restent sans source nouvelle.
 
 **Publication.** Seul ce README est modifié ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 11 décembre 2026, passe de 15 h 44 (mode 2 : Alpes-Maritimes (06) reprise, Cagnes-sur-Mer sondée une seconde fois, aucune publication)
+
+**Backlog.** 0 demande « nouvelle ». Compteurs : 1 en_cours (inchangée, doute sur une personne, rien publié), 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur, règles 41, 41.c, 93 et 247.** Métropole seule (règle 93), 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr` (34 969 communes). Réserve 41.c : la passe de 14 h 44 visait le Nord (Hauts-de-France), région exclue ; PACA est donc ouverte. La Corse (2A et 2B regroupées, déficit ≈ 4,0) reste en tête du classement brut, mais elle n'a pas été reclassée proprement : les notes la donnent tantôt en réserve, tantôt écartée. Non retenue cette passe. Retenu : **Alpes-Maritimes (06)**, déficit ≈ 3,3, 19 fiches. Commune : **Cagnes-sur-Mer** (53 354 habitants), reprise au point d'arrêt du 5 décembre, sans changer de commune (règle 247).
+
+**Ce qui a été lu.**
+- Recherche web, Biocoop de l'avenue Auguste-Renoir : adresse 9-11 donnée par deux annuaires, 7-9 par une fiche de franchise ; aucun horaire publié par le magasin ni par l'enseigne dans les résultats. Non tranché.
+- Recherche web, épicerie bio d'enseigne à prénom (Que Choisir) : doute sur une personne. **Écartée**, ni nommée, ne se rouvre pas.
+- Coopérative agricole de l'avenue de la Gare, citée par l'office de tourisme : commerce généraliste hors circuit court, non retenue.
+- Marché des producteurs : agenda Explore Nice Côte d'Azur (dimanche, 8 h à 12 h 30) contre une fiche d'annuaire (vendredi à dimanche) ; horaires municipaux du 5 décembre (mardi à dimanche, 8 h à 12 h 30). Contradictions consignées (règle 5), source municipale retenue.
+- Fermes en vente directe : seulement à une dizaine de kilomètres, ou sans adresse confirmée dans la commune. Non retenues.
+- Réseau Agribio 06 : annuaire non ouvert en détail cette passe.
+
+**Pourquoi rien n'est publié.** Cagnes-sur-Mer rend toujours un seul point vérifiable (le marché, dont les horaires sont levés mais ne forment pas une zone), un magasin dont l'adresse et les horaires restent contradictoires, et des fermes non localisées. Il n'existe pas cinq commerces vérifiables groupés sur la commune (règles 2, 5, 6, 16 et 52). Aucune fiche, aucune photo, aucun géocodage BAN.
+
+**Pistes non publiées (anonymes, Cagnes-sur-Mer, 06).**
+- Marché des producteurs : horaires levés par la Ville, à publier avec la zone ; **déblocage** = quatre autres commerces vérifiés dans la commune.
+- Biocoop de l'avenue Auguste-Renoir : **déblocage** = adresse tranchée (9-11 ou 7-9) et horaires publiés par le magasin ou par l'enseigne.
+- Fermes en vente directe et réseau Agribio 06 : **déblocage** = adresse de vente publiée par le producteur, dans la commune.
+- Épicerie bio d'enseigne à prénom : **écartée pour doute sur une personne** ; ne se rouvre pas.
+
+**Point d'arrêt.** Cagnes-sur-Mer éprouvée une seconde fois sans cinq fiches. Passe suivante : hors PACA (règle 41.c). Reclasser la Corse (2A et 2B) avant de la retenir, en tranchant une fois pour toutes si elle est en réserve ou écartée.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
