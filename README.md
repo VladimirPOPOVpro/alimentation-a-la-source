@@ -65654,3 +65654,33 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 - Montmorillon, marché de la place du Maréchal-Leclerc : **déblocage** = jour et horaires sur le site de la mairie ou de la Chambre d'agriculture de la Vienne.
 
 **Point d'arrêt.** Passe suivante : reprendre Châtellerault ou Montmorillon ; si aucune ne rend cinq fiches vérifiées, la passe change de département (classement ci-dessus, Bretagne exclue).
+
+## Passe autonome du 11 décembre 2026, passe de nuit (mode 2 : Finistère (29) reprise, Concarneau relue sur les sources publiques, aucune publication)
+
+**Secteur, règles 41, 41.c, 177 et 247.** Métropole seule (outre-mer écarté, règle 177). 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. La passe précédente visait la Vienne (86, Nouvelle-Aquitaine) : la région est fermée à cette passe (règle 41.c). Écartés comme clos ou épuisés par les notes : Nord, Oise, Haute-Garonne, Loire, Savoie, Calvados, Hérault, Seine-Saint-Denis, Val-de-Marne, Yvelines, Seine-et-Marne, Haute-Corse, Ille-et-Vilaine, Haute-Marne, Eure-et-Loir, Loiret, Vienne, Corse, Alpes-de-Haute-Provence, Ariège, Isère, Gironde et Dordogne (Nouvelle-Aquitaine, région fermée). Premier département ouvert du classement recalculé : **Finistère (29, Bretagne)**, déficit ≈ 3,5, descente déjà ouverte (Quimper, Concarneau, Landerneau éprouvées).
+
+**Commune, règle 247.** Concarneau est reprise, sur les sources publiques, à partir de la descente déjà engagée. La descente du Finistère compte trois communes éprouvées (Quimper, Concarneau, Landerneau) : elle reste sous la borne de douze communes de la règle 247.
+
+**Ce qui a été lu.**
+- Office de tourisme de Concarneau - Pont-Aven, rubrique marchés : marché du parvis des Halles annoncé toute l'année, du lundi au vendredi le matin, avec un créneau d'été le jeudi en fin d'après-midi ; ce créneau n'est pas daté par l'office.
+- Recherche web sur le marché de producteurs de la zone de Colguen : un marché mensuel de producteurs locaux, le soir, à la brasserie de la zone, selon l'agenda de l'office de tourisme et deux agendas d'événements ; les dates 2026 sont publiées, mais la liste des producteurs présents ne l'est pas.
+- Recherche web sur la vente directe à Concarneau : deux pistes (un exploitant de fruits rouges en bio, sans adresse précise ; une ferme de La Forêt-Fouesnant qui vend pommes, poires, kiwis et miel au marché de Colguen), toutes deux sans adresse ni horaires vérifiés.
+- Registre Agence Bio du Finistère, lu en pagination complète pour Concarneau : plusieurs opérateurs domiciliés à Concarneau déclarent la vente aux particuliers, dont un producteur de légumes, d'aromates et de fruits en vente directe.
+
+**Contradictions consignées (règle 5).** Horaires du parvis des Halles : l'office de tourisme annonce un marché quotidien du lundi au vendredi le matin, un autre annuaire un créneau 8h30 – 13h, non confirmé. Rien ne se publie sur les horaires.
+
+**Pourquoi rien n'est publié.** Concarneau ne rend pas cinq commerces vérifiés par une source indépendante et actuelle : les marchés ont des horaires en contradiction ou non datés, le producteur de fruits rouges n'a pas d'adresse, et le producteur du registre n'a ni site ni point de vente publié. Une passe ne publie pas une zone partielle (règle 52).
+
+**Pistes non publiées (anonymes, Finistère).**
+- Concarneau, parvis des Halles (marché du matin, du lundi au vendredi) : **déblocage** = horaires confirmés par la Ville ou par l'office de tourisme, avec créneau d'été daté.
+- Concarneau, marché mensuel de producteurs de la zone de Colguen : **déblocage** = liste des producteurs présents publiée par l'organisateur.
+- Concarneau, producteur de fruits rouges en bio en vente directe : **déblocage** = adresse de vente publiée par le producteur, avec une source indépendante.
+- Concarneau, producteur de légumes et de fruits en vente directe (registre Agence Bio) : **déblocage** = site ou point de vente publié par le producteur, avec une source indépendante.
+- Concarneau, Biocoop : **déblocage** = horaires publiés par l'enseigne (voir passes précédentes).
+- La Forêt-Fouesnant, ferme vendant pommes, poires, kiwis et miel : hors commune retenue, à reprendre seulement si Concarneau ne rend pas cinq fiches.
+
+**Point d'arrêt.** Passe suivante : Concarneau reste la commune de référence du Finistère (règle 247). Si les horaires du parvis ne sont pas confirmés par la Ville ou l'office de tourisme, ou si aucun point de vente public n'apparaît, la descente passe à la commune suivante par population non encore éprouvée, et le compte des communes éprouvées est mis à jour pour la borne de la règle 247.
+
+**Backlog.** Aucune demande « nouvelle ». Une demande reste `en_cours` (n° 13, producteur, Var) : doute sur une personne, rien n'est publié, aucune réponse n'est envoyée.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
