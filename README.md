@@ -65632,3 +65632,25 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Ille-et-Vilaine (35) reste ouverte ; Cesson-Sévigné ne se reprend que si le site de la Ville ou celui de l'enseigne répond. Sinon, commune suivante du 35 sans fiche par population, non encore éprouvée, et compte des communes éprouvées pour la borne de la règle 247.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 11 décembre 2026, passe planifiée (mode 2 : Vienne (86) reprise, Châtellerault et Montmorillon relues, aucune publication)
+
+**Secteur, règles 41, 41.c, 177 et 247.** Métropole seule (outre-mer écarté, règle 177). 1 310 fiches comptées sur le code postal. La passe précédente visait l'Ille-et-Vilaine (35, Bretagne) : la région est fermée à cette passe (règle 41.c). Écartés comme clos ou épuisés par les notes : Nord (59), Oise (60), Loire (42), Savoie (73), Haute-Corse (2B), Calvados (14), Hérault (34), Haute-Garonne (31), Seine-Saint-Denis (93), Val-de-Marne (94), Yvelines (78), Seine-et-Marne (77), Ille-et-Vilaine (35). Le classement restant place en tête la Vienne (86), déficit ≈ 3,4, dont la descente est déjà entamée (Montmorillon sondée le 3 décembre, dix communes éprouvées ou fichées).
+
+**Commune, règles 41.d et 247.** Aucune commune de 86 de plus de 10 000 habitants n'est restée sans fiche hors Poitiers (déjà fichée) : la descente reprend Châtellerault, puis Montmorillon. Borne de la règle 247 : douze communes éprouvées ou fichées au plus ; la descente en est à onze.
+
+**Ce qui a été lu.**
+- Recherche web sur les marchés de Châtellerault : le site de Grand Châtellerault liste trois marchés hebdomadaires (mercredi, jeudi, samedi), sans date de mise à jour visible, et ne précise pas quels producteurs y tiennent un étal. Aucun marché de producteurs confirmé pour 2026 (la seule édition trouvée est celle de 2025). Contradiction de fait consignée (règle 5) : rien ne se publie sur les horaires.
+- Recherche web sur Montmorillon : un magasin de producteurs du centre-ville est répertorié par un annuaire de circuits courts, sans horaires vérifiés ; un magasin bio du centre figure sans horaires. Les horaires trouvés (08h00 – 20h00) concernent un magasin de Poitiers, pas Montmorillon.
+- Bienvenue à la Ferme (Vienne) : pas de liste de fermes accessibles dans les résultats ; une ferme de Haute-Vienne (87) signalée à tort comme vienne n'est pas retenue.
+- Chambre d'agriculture et portrait d'exploitation : une EARL de Nouaillé-Maupertuis vend à la ferme et en AMAP, mais sans lien vérifié avec un point de vente public sur la commune retenue ; hors périmètre de la fiche.
+
+**Pourquoi rien n'est publié.** Aucune fiche de la Vienne ne réunit une source indépendante, un horaire confirmé et une entité active au registre (règles 2, 5 et 6). Une fiche isolée ne se publie pas, et la commune la plus ancienne de la descente ne rend pas cinq commerces.
+
+**Pistes non publiées (anonymes).**
+- Châtellerault, marchés hebdomadaires (mercredi, jeudi, samedi) : **déblocage** = jours et horaires publiés par la Ville ou Grand Châtellerault, et liste des producteurs présents.
+- Montmorillon, magasin de producteurs du centre-ville : **déblocage** = statut associatif ou non tranché, horaires confirmés par le commerce ou par téléphone, et page du commerce.
+- Montmorillon, magasin bio du centre : **déblocage** = source d'enseigne ouverte avec horaires et téléphone.
+- Montmorillon, marché de la place du Maréchal-Leclerc : **déblocage** = jour et horaires sur le site de la mairie ou de la Chambre d'agriculture de la Vienne.
+
+**Point d'arrêt.** Passe suivante : reprendre Châtellerault ou Montmorillon ; si aucune ne rend cinq fiches vérifiées, la passe change de département (classement ci-dessus, Bretagne exclue).
