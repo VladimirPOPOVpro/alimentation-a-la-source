@@ -65604,3 +65604,31 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Cesson-Sévigné (18 761 habitants), commune suivante du 35 sans fiche par population, en ouvrant d'abord le site de la commune. Ne pas revenir à Vitré sans déblocage nommé ci-dessus. Si l'Ille-et-Vilaine n'aboutit pas après douze communes au total, le classement reprend hors Bretagne et hors Hauts-de-France.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 11 décembre 2026, passe de fin de journée (mode 2 : Ille-et-Vilaine (35) reprise, Cesson-Sévigné resondée, aucune publication)
+
+**Backlog.** 0 demande « nouvelle » ; 1 demande « en_cours » inchangée (doute sur une personne, rien publié, ne se rouvre pas).
+
+**Secteur, règles 41, 41.c, 93 et 177.** Métropole seule. Ille-et-Vilaine (35) reprise : la passe précédente visait le Nord, région exclue par la réserve 41.c ne visait pas le 35, et le 35 reste le premier département ouvert hors Hauts-de-France et hors Occitanie.
+
+**Commune, règles 41.d et 247.** Cesson-Sévigné (18 761 habitants) reprise, comme prévu par le point d'arrêt de la passe de la veille. Au registre des entreprises, la commune est active (19 établissements ouverts sur 27 déclarés, dont des établissements publics, donc sans lien avec la vente).
+
+**Ce qui a été lu.**
+- Recherche web sur les points de vente en circuit court de Cesson-Sévigné : aucune source à jour ne donne une liste de producteurs ou de marchés datée. Le guide des producteurs de Rennes Métropole (2026-27) cite la commune sans adresse exploitable dans les extraits lus.
+- Marché de la place de l'Église : seuls les agrégateurs (jours-de-marche.fr, Petit Futé) le citent, sans jour ni horaire confirmés. Le site de la Ville n'a pas été lu avec succès.
+- Biocoop : l'adresse diverge selon les sources (avenue des Peupliers, numéros 8 ou 12) et les horaires se contredisent entre les annuaires participatifs. Le site de l'enseigne n'a pas été relu cette passe.
+- AMAP « Le Panier Cessonnais » : mention d'un guide ancien, non revérifiée, donc écartée.
+- Point de retrait en ligne (Panier des Prés) : boutique en ligne, hors périmètre tant que la catégorie n'est pas tranchée.
+- Registre Agence Bio, 35 : aucun producteur à vente aux particuliers identifié à Cesson-Sévigné hors l'enseigne déjà consignée.
+
+**Pourquoi rien n'est publié.** Aucune fiche de Cesson-Sévigné ne réunit une source officielle lisible et des horaires concordants (règles 2, 5 et 6) ; le groupe de cinq n'est pas atteint.
+
+**Pistes non publiées (anonymes, inchangées).**
+- Cesson-Sévigné (35), marché de la place de l'Église : déblocage = jour et horaires publiés par la Ville.
+- Cesson-Sévigné (35), magasin bio d'enseigne : déblocage = adresse et horaires lus sur le site de l'enseigne, avec contradiction consignée.
+- Cesson-Sévigné (35), enseigne en vente aux particuliers : déblocage = établissement actif au registre et horaires donnés par le commerçant.
+- Cesson-Sévigné (35), point de retrait circuit court : déblocage = adresse et horaires confirmés par le point lui-même.
+
+**Point d'arrêt.** Passe suivante : Ille-et-Vilaine (35) reste ouverte ; Cesson-Sévigné ne se reprend que si le site de la Ville ou celui de l'enseigne répond. Sinon, commune suivante du 35 sans fiche par population, non encore éprouvée, et compte des communes éprouvées pour la borne de la règle 247.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
