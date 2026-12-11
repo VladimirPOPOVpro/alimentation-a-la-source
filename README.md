@@ -66021,3 +66021,17 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Roanne, relue au registre Agence Bio et sur le site de la Ville (déblocage des pistes de Roanne) ; si cinq commerces vérifiables ne s'y trouvent pas, descente à Montbrison, déjà éprouvée. Les communes de la Loire ne se rouvrent qu'avec un déblocage nommé.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 11 décembre 2026, passe de 18 h 44 (mode 2 : Nord (59) repris, Wattrelos et Marcq-en-Barœul relues, aucune publication)
+
+**Backlog.** 0 demande « nouvelle ». Compteurs inchangés : 1 en_cours (doute sur une personne, rien publié), 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur, règle 41.** Métropole seule, 1 310 fiches comptées sur le code postal, population `geo.api.gouv.fr` (34 969 communes). Réserve 41.c : la passe de 17 h 44 visait la Loire (42), donc le Nord est de nouveau autorisé. Déficit le plus élevé : Nord (59, 4,7), puis Haute-Garonne (31, 4,0).
+
+**Commune.** Wattrelos (40 847 habitants) reste la plus peuplée sans fiche. Registre Agence Bio du 59 relu (400 opérateurs) : aucun point de vente en circuit court nouveau et vérifiable à Wattrelos ni à Marcq-en-Barœul. Une recherche web donne pour Wattrelos trois marchés hebdomadaires (Beaulieu le mercredi après-midi, Centre le jeudi matin, Mousserie le vendredi matin), mais la seule source trouvée est une page touristique ancienne et en anglais : **non publiable** sans rubrique officielle de la Ville confirmant jours et horaires.
+
+**Pourquoi rien n'est publié.** Aucune fiche de commerce ne tient les règles 2, 5 et 6 à Wattrelos ni à Marcq-en-Barœul sur les sources ouvertes cette passe. Une enseigne bio relevée au registre à Marcq-en-Barœul n'a aucune source web indépendante ; elle n'est pas publiée.
+
+**Point d'arrêt.** Passe suivante : ouvrir la rubrique marchés du site de la Ville de Wattrelos ; si elle confirme les trois marchés avec jours et horaires, publier les trois marchés comme fiches « marche » avec `a_confirmer: true` et une description factuelle. Sinon, descente à Marcq-en-Barœul (marchés à confirmer sur le site de la Ville), puis Cambrai. Ne pas viser la Haute-Garonne avant que le Nord ait rendu cinq fiches ou été déclaré épuisé.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
