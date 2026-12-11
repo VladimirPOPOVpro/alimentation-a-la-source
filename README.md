@@ -65684,3 +65684,30 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Backlog.** Aucune demande « nouvelle ». Une demande reste `en_cours` (n° 13, producteur, Var) : doute sur une personne, rien n'est publié, aucune réponse n'est envoyée.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 11 décembre 2026, passe de 4 h (mode 2 : Bas-Rhin (67) visé, Schiltigheim sondée sans source, Illkirch-Graffenstaden ouverte, aucune publication)
+
+**Backlog.** Aucune demande « nouvelle ». Une demande reste `en_cours` (n° 13, producteur, Var) : doute sur une personne, rien n'est publié, aucune réponse n'est envoyée.
+
+**Secteur, règles 41, 41.c et 177.** Métropole seule (outre-mer exclu, règle 177). 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr` (34 969 communes). La passe précédente visait le Finistère (Bretagne) : la région est fermée à cette passe (règle 41.c). Le classement recalculé place en tête le Nord, la Haute-Garonne, la Seine-Saint-Denis, l'Oise et les Yvelines, tous écartés comme clos ou épuisés par les notes. Premier département ouvert : **Bas-Rhin (67, Grand Est), déficit ≈ 4,0**.
+
+**Commune, règle 41.d.** La plus peuplée du 67 sans fiche reste **Schiltigheim (67300)**, point d'arrêt des passes précédentes. Strasbourg, Haguenau, Obernai et Erstein ont déjà des fiches.
+
+**Ce qui a été lu.**
+- Le jeu open data « vente à la ferme » de l'Eurométropole de Strasbourg (`data.strasbourg.eu`, API Opendatasoft v2.1, sans clé) : 48 points de vente, avec adresse, horaires et produits. **Aucun point n'est à Schiltigheim.** Il fournit en revanche des sources pour Strasbourg, Illkirch-Graffenstaden, Lingolsheim et plusieurs communes voisines. Ce jeu est la source à citer en premier pour le 67 ; sa date de mise à jour n'est pas affichée et ses horaires sont à reconfirmer.
+- Le domaine `schiltigheim.fr` est un site commercial privé, sans lien avec la Ville (rappel de la note du 2 décembre). Le site de la Ville n'a pas été retrouvé dans cette passe.
+- Recherche web sur les marchés et les producteurs de Schiltigheim : rien de daté ni de vérifiable.
+
+**Contradictions consignées (règle 5).** Aucune cette passe.
+
+**Pourquoi rien n'est publié.** Schiltigheim ne rend aucune fiche vérifiée par une source indépendante et actuelle, et la règle 52 interdit une publication partielle. Les pistes de la commune voisine ci-dessous n'ont pas été éprouvées (adresse, activité au registre, horaires) : elles restent en pistes.
+
+**Pistes non publiées (anonymes, Bas-Rhin).**
+- Illkirch-Graffenstaden (27 872 habitants), apiculture en vente sur appel, figurant au jeu open data : **déblocage** = adresse et horaires confirmés par le site du producteur, et entité active au registre (règle 6).
+- Illkirch-Graffenstaden, boucherie-producteur figurant au jeu open data : **déblocage** = nom d'enseigne confirmé ; à traiter avec prudence, le nom affiché pourrait être un patronyme (doute sur une personne : fiche écartée si c'est le cas).
+- Lingolsheim (20 826 habitants), distributeur automatique de produits fermiers bio, figurant au jeu open data : **déblocage** = horaires confirmés par le site de l'exploitant.
+- Schiltigheim : aucune piste exploitable à ce jour, hors deux annuaires non vérifiés (magasin bio coopératif, halle couverte), à reprendre sur les sites de la Ville et de l'Eurométropole.
+
+**Point d'arrêt.** Passe suivante : ne pas revenir au Finistère (règle 41.c). Ouvrir d'abord la carte de l'Eurométropole et la rubrique marchés du site de la Ville de Schiltigheim, une fois, avec une adresse de site qui n'est pas un domaine commercial. Si rien : Illkirch-Graffenstaden est la commune suivante sans fiche (règle 247), à éprouver sur les deux pistes ci-dessus avant toute publication.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
