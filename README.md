@@ -65937,3 +65937,25 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Cantal : Aurillac, Saint-Flour, Arpajon-sur-Cère et Mauriac éprouvées sans cinq fiches. Passe suivante : Ytrac (15130, grossistes au registre, aucune source de vente aux particuliers vérifiée) puis Saint-Cernin ou Murat selon le classement population ; ne pas reprendre Arpajon-sur-Cère sans un des déblocages ci-dessus.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 11 décembre 2026, passe de 14 h 44 (mode 2 : Nord (59) visé, Cambrai sondée, aucune publication)
+
+**Backlog.** Aucune demande « nouvelle ». Compteurs : 1 en_cours (n° 13, inchangée, doute sur une personne), 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur, règle 41.** Calcul refait sur geo.api.gouv.fr (34 969 communes) et sur les 1 310 fiches. Les départements d'outre-mer (971 à 988) sont hors métropole, donc hors du champ de validation. Cantal (15, région 84) écarté : les deux passes de 13 h et 13 h 44 y étaient déjà. Rang suivant : Nord (59, déficit 4,7, région 32). Commune la plus peuplée sans fiche : Wattrelos, puis Marcq-en-Barœul, toutes deux déjà sondées sans source nouvelle. Descente sur **Cambrai** (31 134 habitants).
+
+**Ce qui a été lu (Cambrai).**
+- Recherche web : un magasin de la ferme maraîcher, référencé par un comparateur de circuit court, sans horaires publiés par le commerce dans les résultats consultés. Une coopérative agricole de grande surface est hors périmètre (commerce généraliste).
+- Aucun marché de producteurs confirmé par la Ville ni par l'agglomération. L'annuaire participatif indique un jour de marché sans jour précis ni horaires.
+- L'avis de marché de l'agglomération porte sur des animations, pas sur un marché régulier.
+
+**Pourquoi rien n'est publié.** Au mieux un commerce vérifiable à Cambrai, sans source du commerce ni de l'administration pour les horaires. Le groupe de cinq n'est pas atteint (règles 2, 5, 6 et 41). La fiche n'a pas été ouverte ni géocodée : inutile tant que le groupe n'existe pas.
+
+**Pistes non publiées (anonymes).**
+- Cambrai (59), magasin de la ferme maraîcher : **déblocage** = site ou fiche du commerce avec horaires, puis contrôle au registre.
+- Cambrai (59), marché : **déblocage** = page de la Ville ou de l'agglomération avec jour et horaires.
+- Cambrai (59), coopérative agricole : écartée, commerce généraliste.
+
+**Point d'arrêt.** Passe suivante : ne pas viser la région 32 (Nord et Oise, règle 41.c). Candidats par déficit : Haute-Garonne (31, région 76), puis Calvados (14, région 28). Le comptage de cette passe ne sépare pas la Corse (2A et 2B, codes postaux en 20) : à corriger avant de la classer. Wattrelos et Marcq-en-Barœul restent sans source nouvelle.
+
+**Publication.** Seul ce README est modifié ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
