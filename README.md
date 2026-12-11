@@ -65834,3 +65834,26 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Points d'arrêt.** Passe suivante : ne pas reprendre Ille-et-Vilaine de suite (règle 41.c). Le déblocage le plus utile est la commune de Rennes, la plus peuplée du classement hors régions épuisées, avec ouverture préalable du site de la Ville (rubrique marchés) et des sites des établissements vendant aux particuliers.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 11 décembre 2026, passe automatisée (mode 2 : Ariège (09) reprise, Foix sondée, aucune publication)
+
+**Backlog.** Aucune demande « nouvelle ». Une demande reste `en_cours` (doute sur une personne, rien n'est publié).
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule. Réserve 41.c : la passe précédente visait déjà l'Ariège, on la reprend sans changer de département. Commune : **Foix** (9 934 habitants), commune suivante de la descente annoncée par la passe précédente, après Pamiers.
+
+**Ce qui a été lu.**
+- Office de tourisme de Foix (page « À table ») : une liste de restaurants, sans producteur ni commerce de vente en circuit court à retenir cette passe.
+- Recherche web sur les marchés de Foix : marché du mardi (Halle aux Grains, 7h30-13h30, alimentaire) et grand marché du vendredi (7h30-13h) annoncés par l'office de tourisme, sans liste de producteurs datée de 2026. Les marchés d'été « Made in Ariège » sont des marchés artisanaux, hors périmètre.
+- Registre des entreprises : un commerce de caviste du centre-ville, établissement siège actif, mais la fiche n'a ni site vérifié ni liste de produits en circuit court ; non retenu cette passe.
+- Un marché de produits frais de l'avenue de Roquefixade apparaît sur un annuaire, sans horaires ni source officielle confirmés ; non retenu.
+
+**Pourquoi rien n'est publié.** Foix ne rend pas cinq commerces vérifiables par une source indépendante et actuelle (règles 2, 6 et 52 : pas de zone partielle). Une seule piste solide, le marché du mardi, a besoin d'une liste de producteurs datée de 2026 pour devenir une fiche.
+
+**Pistes non publiées (anonymes, Foix, 09).**
+- Marché du mardi et du vendredi, Halle aux Grains : **déblocage** = liste des producteurs présents publiée par la Ville ou l'office de tourisme, datée 2026.
+- Caviste du centre-ville (registre actif) : **déblocage** = site ou page de l'enseigne, horaires et produits confirmés.
+- Marché de produits frais, avenue de Roquefixade : **déblocage** = horaires et source officielle.
+
+**Point d'arrêt.** La borne de la règle 247 est proche pour l'Ariège (Pamiers puis Foix, sans cinq fiches). Passe suivante : ouvrir le site de la Ville de Foix (rubrique marchés) avant de décider ; si rien ne sort, le classement reprend hors Occitanie, avec la réserve de la règle 41.c.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
