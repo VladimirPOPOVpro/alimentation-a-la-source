@@ -66051,3 +66051,17 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Constat, sans trancher : les règles 41 et 247 épuisent les départements du haut du classement les uns après les autres, et chaque passe retombe sur des zones déjà parcourues sans fiche. Cette passe ne modifie pas la règle 41 ; le responsable du site peut la relire. Passe suivante : reprendre le classement au-delà de la Vienne, hors départements visés depuis le 9 décembre, et vérifier d'abord le Bas-Rhin (67), visé à 4 h et sans fiche publiée.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 11 décembre 2026, passe de 20 h 48 (mode 2 : Nord (59) repris, Wattrelos relue, aucune publication)
+
+**Backlog.** 0 demande « nouvelle ». 1 en_cours (doute sur une personne, rien publié, ne se rouvre pas), 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur, règles 41 et 41.c.** Calcul refait sur geo.api.gouv.fr (34 969 communes) et sur les 1 310 fiches, outre-mer écarté (règle 177). Réserve 41.c : la passe de 19 h 45 visait Haute-Garonne, Ille-et-Vilaine et Vienne (régions 76, 53, 75) ; le Nord (59, région 32) est donc autorisé. Déficit le plus élevé : Nord (59, 4,7), puis Haute-Garonne (31, 4,0), déjà sur la liste des départements clos.
+
+**Commune.** Wattrelos (40 847 habitants) reste la plus peuplée sans fiche, et la passe de 18 h 44 avait posé le point d'arrêt : ouvrir la rubrique marchés du site de la Ville. Le site de la Ville n'a pas répondu depuis cet environnement (délai dépassé sur les trois adresses de la commune) et la recherche web ne remonte aucune page officielle de la Ville sur les marchés. Deux annuaires indépendants (france-voyage et jours-de-marche) s'accordent sur un marché le jeudi au parking des Basanos et sur un marché le vendredi rue Frédéric-Chopin, mais aucun ne donne de confirmation communale, et seul france-voyage cite un troisième marché (Beaulieu, mercredi). Règles 9 et 16 : la commune doit attester le marché, et à défaut deux annuaires ne suffisent pas à publier. **Non publié.** Les trois marchés restent en « Pistes non publiées ».
+
+**Pourquoi rien n'est publié.** Aucune fiche de Wattrelos ne satisfait les règles 9, 16 et 2 sur les sources accessibles cette passe. Aucune enseigne nouvelle n'a été relevée au registre pour cette commune.
+
+**Point d'arrêt.** Passe suivante : si la rubrique marchés du site de la Ville redevient joignable, la lire et appliquer la règle 9 aux trois marchés. Sinon, Marcq-en-Barœul (déjà sondée sans source) puis Cambrai (producteur sondé, en attente d'une fiche officielle). Une fois le Nord rendu ou déclaré épuisé, la Haute-Garonne redevient candidate.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
