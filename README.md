@@ -65814,3 +65814,23 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Points d'arrêt.** Passe suivante : ne pas viser l'Île-de-France de suite (règle 41.c). Reprendre Aulnay-sous-Bois seulement si un déblocage nommé ci-dessus est obtenu. Sinon passer au rang suivant du classement hors régions fermées : Ille-et-Vilaine (35), commune suivante Cesson-Sévigné (18 761 habitants), en ouvrant d'abord le site de la commune.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 11 décembre 2026, passe automatisée (mode 2 : aucune publication)
+
+**Backlog.** 0 demande « nouvelle » ; une demande « en_cours » inchangée (doute sur une personne, rien n'est publié). Compteurs : 1 en_cours, 6 intégrées, 6 refusées.
+
+**Secteur, règles 41 et 41.c.** Métropole seule (les départements d'outre-mer sont hors du périmètre de validation de `lib/validateMerchants.ts`). 1 310 fiches comptées sur le code postal, population au dénominateur de 34 969 communes. Classement de déficit : Nord (59) 6,79 ; Haute-Garonne (31) 5,13 ; Seine-Saint-Denis (93) 4,74 ; Oise (60) 4,43 ; Yvelines (78) 4,40 ; Hérault (34) 4,36 ; Loire (42) 4,33 ; Val-de-Marne (94) 4,25 ; Ille-et-Vilaine (35) 4,19. Nord et Haute-Garonne sont écartés, leurs notes les donnent épuisés. Seine-Saint-Denis reste en pistes ouvertes (Aulnay-sous-Bois, déblocage non obtenu). Ille-et-Vilaine (35) est retenue, en reprise de la passe du matin.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, Ille-et-Vilaine (35) : 100 opérateurs lus en première page, filtrés sur Rennes, Cesson-Sévigné et Vitré. La plupart sont des grossistes, restaurateurs, sièges ou entreprises sans vente aux particuliers. Plusieurs entrées désignent une personne physique : écartées, non nommées, ne se rouvrent pas. Un seul établissement à Cesson-Sévigné déclare la vente aux particuliers ; il n'a pas été ouvert ni recoupé avec une source indépendante, donc non retenu.
+- Aucune recherche web ni ouverture de site officiel n'a été conduite sur les candidats de cette passe : le registre seul ne suffit pas à établir un commerce (règle 2).
+
+**Pourquoi rien n'est publié.** Aucune commune ne rend cinq commerces vérifiables sur une source indépendante et une activité confirmée (règles 2, 6 et 16). Une fiche isolée ne forme pas le groupe de cinq.
+
+**Pistes non publiées (anonymes).**
+- Cesson-Sévigné (35) : un établissement du registre déclarant la vente aux particuliers ; déblocage = adresse de vente et source indépendante.
+- Entrées du registre désignant une personne physique (Ille-et-Vilaine) : **écartées** pour doute sur une personne ; ne se rouvrent pas.
+
+**Points d'arrêt.** Passe suivante : ne pas reprendre Ille-et-Vilaine de suite (règle 41.c). Le déblocage le plus utile est la commune de Rennes, la plus peuplée du classement hors régions épuisées, avec ouverture préalable du site de la Ville (rubrique marchés) et des sites des établissements vendant aux particuliers.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
