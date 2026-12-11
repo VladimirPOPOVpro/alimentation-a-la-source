@@ -65738,3 +65738,25 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Foix (9 934 habitants), commune suivante de la descente, après avoir ouvert le site de la Ville de Pamiers (marché) et celui de l'enseigne bio. Si Foix ne rend pas cinq fiches vérifiées, la borne de la règle 247 est atteinte pour l'Ariège et le classement reprend hors Occitanie.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 11 décembre 2026, passe planifiée (mode 2 : Finistère (29) reprise, Guipavas sondée au registre, aucune publication)
+
+**Backlog.** Aucune demande « nouvelle ». Une demande reste `en_cours` (n° 13, producteur, Var) : doute sur une personne, rien n'est publié, aucune réponse n'est envoyée.
+
+**Secteur, règles 41, 41.c, 93, 177 et 247.** Métropole seule, outre-mer exclu (règles 93 et 177). 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr` (34 969 communes). Réserve 41.c : la passe précédente visait l'Ariège (Occitanie), région exclue. Clos ou épuisés, écartés : Nord, Haute-Garonne, Oise, Loire, Isère, Savoie, Hérault, Calvados, Seine-Saint-Denis, Val-de-Marne, Yvelines, Vienne, Haute-Marne, Haute-Corse, Corse-du-Sud, Alpes-de-Haute-Provence, Eure-et-Loir, Landes, Ille-et-Vilaine, Seine-Maritime, Charente-Maritime, Loiret, Bas-Rhin, Seine-et-Marne, Dordogne, Pas-de-Calais, Somme, Ariège. Premier département ouvert : **Finistère (29, Bretagne, déficit ≈ 3,48)**, devant la Gironde (≈ 3,47). La descente du Finistère reste ouverte : trois communes éprouvées (Quimper, Concarneau, Landerneau), quatre avec Guipavas, sous la borne de douze communes de la règle 247.
+
+**Commune, règle 41.d.** La plus peuplée du 29 sans fiche est **Guipavas (29490, 15 538 habitants)**. Brest, Morlaix, Douarnenez et Quimper ont déjà des fiches ; Guipavas est dans l'agglomération de Brest.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, Finistère, pagination complète (600 opérateurs, six pages de cent) : quatre entrées à Guipavas. Une association de préparation déclare la vente aux particuliers, mais ce n'est pas un point de vente de producteur et aucune adresse de vente publique n'est vérifiée ; une association de production et de distribution n'autorise pas la vente aux particuliers ; une entreprise de préparation et une entreprise de distribution ne déclarent aucune vente aux particuliers. Aucune n'est un commerce de vente directe localisable.
+- Pas de marché ni de producteur à Guipavas dans les sources lues cette passe : le site de la Ville et l'office de tourisme de Brest n'ont pas été ouverts une seconde fois, faute de source de vente vérifiée à en tirer.
+
+**Contradictions consignées (règle 5).** Aucune cette passe.
+
+**Pourquoi rien n'est publié.** Guipavas ne rend aucune fiche vérifiée par une source indépendante et actuelle ; la règle 52 interdit une publication partielle. Les entrées du registre à Guipavas ne sont pas des points de vente en circuit court vérifiables.
+
+**Pistes non publiées (anonymes, Finistère).** Aucune nouvelle piste exploitable. Les pistes de Concarneau et de Quimper consignées aux passes précédentes restent en attente de leur déblocage.
+
+**Point d'arrêt.** Passe suivante : Guipavas est éprouvée sans succès. La descente du Finistère passe à la commune suivante par population sans fiche dans l'agglomération de Brest (Plouzané, 13 567 habitants, à éprouver sur le registre et sur le site de la commune avant toute publication). Si la Gironde (33) reste à ≈ 3,47, elle est la candidate de repli, avec la réserve 41.c.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
