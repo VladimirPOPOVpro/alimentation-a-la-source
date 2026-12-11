@@ -66081,3 +66081,26 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Quatre fiches « marche » sont prêtes à être rédigées dès qu'une source donne les produits et qu'une photo libre et sans personne reconnaissable est trouvée (la règle 2 suffit au reste). Wattrelos ne se reprend pas à la passe suivante si celle-ci vise le Nord (règle 41.c) ; à reprendre à la première passe hors Hauts-de-France.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 11 décembre 2026, passe de 22 h 45 (mode 2 : aucune publication, Saint-Maur-des-Fossés (94) sondée hors formule)
+
+**Backlog.** 0 demande « nouvelle ». Compteurs inchangés : 1 en_cours (doute sur une personne, rien publié, ne se rouvre pas), 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur, règles 41 et 41.c.** Métropole seule, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Hauts-de-France exclus : la passe de 21 h 44 visait le Nord (région 32). Tête du classement hors région exclue : Haute-Garonne (31), close dans la passe de 19 h 45, puis Seine-Saint-Denis (93), dont la descente est en cours. La formule désigne donc le 93.
+
+**Ce qui a été fait.** La descente du 93 n'a pas été reprise cette passe : Bondy, commune suivante par population, figure déjà à plusieurs reprises dans ce README et n'a pas été relue. Une exploration hors formule a porté sur Saint-Maur-des-Fossés (94, 76 572 habitants), commune sans fiche et jamais sondée au README ; elle est consignée ici pour ne pas être refaite, sans valeur de sélection.
+
+**Saint-Maur-des-Fossés, ce qui a été lu.**
+- Site de la Ville (`saint-maur.com`, HTTP 200) : la page d'accueil renvoie à une rubrique « Les marchés de Saint-Maur » ; son URL n'a pas pu être atteinte en deux essais.
+- Rapport 2023 de la délégation de service public : quatre marchés, Le Parc (mardi et vendredi, 8 h à 13 h), Les Mûriers (mêmes jours), Vieux Saint-Maur (mercredi et samedi), La Varenne (couvert, jeudi et dimanche, 8 h à 13 h).
+- Règlement intérieur des marchés : marché couvert d'Adamville, mercredi et samedi.
+- Annuaire des mairies (site non officiel, mis à jour en juillet 2026) : marchés le mardi, le mercredi et le dimanche, sans horaires précis.
+- Communiqué de la Ville : réouverture de la halle de La Varenne, 30 avril 2026, après rénovation.
+
+**Pourquoi rien n'est publié.** Trois blocages. (1) Contradiction de jours entre le rapport 2023 et l'annuaire non officiel, consignée ici selon la règle 5 ; la page officielle n'a pas pu être lue. (2) Aucun produit ni aucun producteur n'est attesté par la Ville : une fiche « marché » sans produits vérifiés ne tient pas la règle 2. (3) Aucune photo libre n'a été relevée. Une fiche de commerce de l'enseigne bio de La Varenne n'a pas été vérifiée non plus : aucune page du site de l'enseigne n'a été lue cette passe.
+
+**Pistes non publiées** (anonymes) : Saint-Maur-des-Fossés (94), marchés municipaux (quatre ou cinq), jours en contradiction, produits non attestés. Déblocage : page des marchés du site de la Ville ou liste publique des producteurs par marché.
+
+**Point d'arrêt.** Passe suivante : reprendre la descente du 93 à Bondy après relecture de ses sources, Saint-Maur-des-Fossés se reprend seulement si la page des marchés de la Ville devient lisible.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
