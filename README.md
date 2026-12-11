@@ -65857,3 +65857,28 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** La borne de la règle 247 est proche pour l'Ariège (Pamiers puis Foix, sans cinq fiches). Passe suivante : ouvrir le site de la Ville de Foix (rubrique marchés) avant de décider ; si rien ne sort, le classement reprend hors Occitanie, avec la réserve de la règle 41.c.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 11 décembre 2026, passe automatisée (mode 2 : Eure-et-Loir (28) reprise, Vernouillet sondée : aucune fiche publiée)
+
+**Backlog.** Aucune demande « nouvelle ». Compteurs : 1 en_cours, 6 intégrées, 6 refusées.
+
+**Secteur, règles 41, 41.c, 93 et 247.** Métropole seule (règle 93), 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr` (34 969 communes). Réserve 41.c : la passe précédente visait l'Ariège (Occitanie), région exclue. Écartés comme clos, épuisés ou hors règle, selon les notes : Nord, Oise, Loire, Savoie, Haute-Corse, Calvados, Hérault, Isère, Vienne, Haute-Marne, Corse-du-Sud, Alpes-de-Haute-Provence, Seine-Saint-Denis, Ille-et-Vilaine (descente bornée par la règle 247), Haute-Garonne. Retenu : **Eure-et-Loir (28, Centre-Val de Loire)**, premier département ouvert du classement (déficit ≈ 3,2). Commune : la descente de la passe du 3 décembre annonçait **Vernouillet** (28404, 12 310 habitants) après Châteaudun ; elle est reprise ici.
+
+**Ce qui a été lu.**
+- Site officiel de la Mairie, rubrique « Commerces » : aucun marché ni producteur listé ; la page ne renvoie qu'aux deux centres commerciaux de la commune (hors circuit court).
+- Jours-de-marché.fr (site participatif) : un marché de centre-ville, « toute l'année le dimanche de 8h à 13h ». Une recherche web a relevé en revanche un marché le samedi matin, avenue Marc Chappey, 8h-13h, sans source officielle. Contradiction consignée (règle 5), non tranchée.
+- Registre des entreprises : une entité au nom de marché, code 47.11D (commerce d'alimentation générale), active ; non retenue, c'est un commerce généraliste.
+- Recherche web sur les producteurs et les magasins bio : un magasin bio de réseau sur la route de Chartres, et un primeur rue de Rome, tous deux visibles seulement dans des annuaires ; horaires et sites non confirmés.
+- Les fermes citées par les annuaires pour le 28500 se trouvent dans d'autres communes (Marville-Moutiers-Brûlé, Mézières-en-Drouais, Vert-en-Drouais) : non retenues pour Vernouillet. Les résultats « Vernouillet » des Yvelines (78) sont une autre commune et ont été écartés.
+
+**Pourquoi rien n'est publié.** Aucun commerce de Vernouillet n'a deux sources indépendantes et des horaires vérifiés ; le marché a une contradiction de jour non tranchée ; il n'existe pas cinq commerces vérifiables dans la commune (règles 2, 5, 6 et 16). Une fiche isolée ne forme pas le groupe de cinq.
+
+**Pistes non publiées (anonymes).**
+- Vernouillet (28), marché de centre-ville : jour contradictoire (dimanche d'après un site participatif, samedi d'après une autre source) ; **déblocage** = jour et horaires publiés par la Ville ou l'office de tourisme.
+- Vernouillet (28), magasin bio de réseau, route de Chartres : **déblocage** = horaires et site de l'enseigne confirmés, catégorie tranchée (règle 4).
+- Vernouillet (28), primeur, rue de Rome : **déblocage** = page ou site du commerce montrant la provenance des produits, et téléphone publié par lui-même.
+- Entrées du registre désignant une personne physique dans la commune : **écartées** pour doute sur une personne ; ne se rouvrent pas.
+
+**Point d'arrêt.** Vernouillet est éprouvée sans fiche. Passe suivante : hors Centre-Val de Loire (règle 41.c). La descente de l'Eure-et-Loir reprend à la commune suivante par population sans fiche, sans refaire ce criblage, et seulement avec un déblocage nommé ci-dessus.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
