@@ -66007,3 +66007,17 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Lisieux éprouvée sans cinq fiches. Passe suivante : Calvados, commune suivante par population (Honfleur, Bayeux, Ouistreham ou Mondeville selon le classement), en dehors des régions 06, 32 et 28 ; à défaut, reprendre la descente de la règle 247.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 11 décembre 2026, passe de 17 h 44 (mode 2 : Loire (42) visée, Saint-Étienne déjà pourvue, aucune publication)
+
+**Backlog.** 0 demande « nouvelle ». Compteurs inchangés : 1 en_cours (doute sur une personne, rien publié), 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur, règles 41, 41.c, 93 et 247.** Métropole seule. 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr` (34 969 communes). Réserve 41.c : la passe précédente visait le Calvados (28), et la note de 16 h 44 écarte aussi 06 et 32. Le classement donne alors la Haute-Garonne (31) en tête, mais ses communes ont été éprouvées à de nombreuses passes (règle 247). Retenu : **Loire (42)**, déficit ≈ 3,7, 11 fiches.
+
+**Commune.** Saint-Étienne (173 136 habitants) a déjà cinq fiches : elle est pourvue. La descente passe à la commune suivante par population sans fiche, **Roanne** (35 409 habitants), déjà éprouvée lors de passes précédentes et sans déblocage nommé à ce jour. Saint-Chamond compte une fiche. Roanne n'a pas été relue en détail cette passe.
+
+**Pourquoi rien n'est publié.** Aucune source n'a été ouverte cette passe : le choix du département et de la commune a été contrôlé par le calcul, mais la recherche de commerces vérifiables n'a pas été menée à terme. Aucune fiche, aucune photo, aucun géocodage BAN.
+
+**Point d'arrêt.** Passe suivante : Roanne, relue au registre Agence Bio et sur le site de la Ville (déblocage des pistes de Roanne) ; si cinq commerces vérifiables ne s'y trouvent pas, descente à Montbrison, déjà éprouvée. Les communes de la Loire ne se rouvrent qu'avec un déblocage nommé.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
