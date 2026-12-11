@@ -66126,3 +66126,23 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : lire le carnet MEL 2024 (producteurs Wattrelos) ou la rubrique marchés du site de la Ville. Sans l'un ou l'autre, Wattrelos reste bloquée et la formule ne change pas.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 12 décembre 2026, passe de 00 h 44 (mode 2 : Haute-Garonne (31) visée, Saint-Orens-de-Gameville sondée, aucune publication)
+
+**Backlog.** 0 demande « nouvelle ». Compteurs inchangés : 1 en_cours (doute sur une personne, rien publié, ne se rouvre pas), 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur, règles 41 et 41.c.** Métropole seule (outre-mer écarté, règle 177), 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Réserve 41.c : la passe de 23 h 45 visait le Nord (région 32), donc le Nord est exclu. Déficit en tête hors Nord : Haute-Garonne (31), 5,13, devant Seine-Saint-Denis (93), 4,74.
+
+**Commune, règle 41.d.** Communes du 31 sans fiche, par population : Muret, Plaisance-du-Touch, Balma, Castanet-Tolosan, Ramonville-Saint-Agne sont sondées dans les notes précédentes sans source nouvelle. Retenue : **Saint-Orens-de-Gameville (14 646 habitants)**, première commune sans fiche non épuisée.
+
+**Ce qui a été lu cette passe.**
+- Registre Agence Bio du 31, pages 1 à 4 de cent : un seul opérateur rattaché à Saint-Orens-de-Gameville, une boulangerie certifiée bio. Hors catégories du schéma (`ferme`, `marche`, `magasin-bio`, `amap`, `producteur`, `poissonnerie`) et sans producteur : non publiée.
+- Site officiel de la commune (`saint-orens31.fr`, racine et rubrique marchés) : échec de résolution du nom (DNS) en deux essais. Aucune autre source officielle lue.
+
+**Pourquoi rien n'est publié.** Aucune fiche de Saint-Orens-de-Gameville ne réunit une source officielle lisible, des horaires confirmés et une entité active avec produits attestés (règles 2, 5 et 6). La piste « marché du samedi » reste sans jours confirmés. Le classement n'a pas été descendu au-delà de Haute-Garonne cette passe.
+
+**Pistes non publiées.** Saint-Orens-de-Gameville (31) : marché du samedi (jours et horaires non attestés par une source officielle) ; boulangerie certifiée bio inscrite au registre, catégorie hors schéma, non publiée.
+
+**Point d'arrêt.** Passe suivante : ne pas viser le 31 deux passes de suite (règle 41.c) ; reprendre Saint-Orens-de-Gameville seulement si le site de la commune redevient joignable. La catégorie « boulangerie » n'existe pas dans `lib/types.ts` : toute fiche de ce type demande une décision de code, hors périmètre de cette passe.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
