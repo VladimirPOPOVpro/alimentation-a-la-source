@@ -50062,7 +50062,7 @@ Cambrai (31 134 habitants, zéro fiche) est sondée ensuite : deux magasins de p
 
 **Fiches écartées pour doute sur une personne.** Quatre cette passe (Forcalquier), nombre seulement.
 
-**Points d'arrêt.** La descente 04 compte deux communes éprouvées sur douze (règle 247). Passe suivante : Château-Arnoux-Saint-Auban (sondée sur le registre : une seule structure associative sans vente aux particuliers, rien à publier en l'état). La passe suivante ne revient pas en PACA (règle 41.c). Le site de la Ville de Forcalquier reste à lire quand l'accès sera rétabli.
+**Points d'arrêt.** La descente 04 compte quatre communes éprouvées sur douze (règle 247). Passe suivante : Château-Arnoux-Saint-Auban (sondée sur le registre : une seule structure associative sans vente aux particuliers, rien à publier en l'état). La passe suivante ne revient pas en PACA (règle 41.c). Le site de la Ville de Forcalquier reste à lire quand l'accès sera rétabli.
 
 **Publication.** Seule cette note a été ajoutée au README. `data/`, les images et le code ne sont pas touchés. Total inchangé : 1 304 fiches.
 
