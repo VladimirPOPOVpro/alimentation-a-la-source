@@ -66104,3 +66104,25 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : reprendre la descente du 93 à Bondy après relecture de ses sources, Saint-Maur-des-Fossés se reprend seulement si la page des marchés de la Ville devient lisible.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 11 décembre 2026, passe de 23 h 45 (mode 2 : Nord (59) visé, Wattrelos sondée sur annuaires et registre, aucune publication)
+
+**Backlog.** 0 demande « nouvelle ». Compteurs inchangés : 1 en_cours (doute sur une personne, rien publié, ne se rouvre pas), 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur, règle 41.** Métropole seule, 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. La passe de 22 h 45 visait la région Île-de-France, donc le Nord (Hauts-de-France) est permis. Déficit en tête : Nord (59), 4,69, devant Haute-Garonne (31) 3,96. La commune la plus peuplée du Nord sans aucune fiche est **Wattrelos** (40 847 habitants).
+
+**Registre Agence Bio, Nord.** 1 200 opérateurs lus sur 1 806 (pages 1 à 12). Deux seulement sont rattachés à Wattrelos :
+- une entreprise individuelle de vente de produits de santé naturelle, dont le nom porte un patronyme : **écartée pour doute sur une personne** (règle 5 de `AGENT.md`, rien publié, non nommée ici) ;
+- un établissement d'aide par le travail (ESAT) : hors sujet, ce n'est pas un point de vente de producteurs.
+
+**Annuaire jours-de-marché.fr.** Aucun producteur localisé à Wattrelos même ; les producteurs listés sont dans d'autres communes, à plusieurs kilomètres. Trois marchés sont indiqués à Wattrelos (place de la République, rue Frédéric-Chopin, parking des Basanos), jours et horaires divergeant selon les annuaires. Aucun produit n'est attesté par la Ville pour ces marchés.
+
+**Carnet des producteurs 2024 de la Métropole européenne de Lille.** Téléchargé, mais non lisible ici : aucun outil d'extraction PDF n'est installé sur cet environnement. C'est la source à lire en priorité à la passe suivante.
+
+**Pourquoi rien n'est publié.** Aucun commerce ni producteur de Wattrelos n'est attesté par une source indépendante et actuelle (règles 2, 5, 9 et 16 de `MODERATION.md` et des « Règles de décision »). Les marchés restent sans produits attestés.
+
+**Pistes non publiées** (anonymes) : Wattrelos (59), trois marchés municipaux selon les annuaires, jours en divergence, produits non attestés. Une entreprise individuelle de Wattrelos écartée pour doute sur une personne (ne se rouvre pas).
+
+**Point d'arrêt.** Passe suivante : lire le carnet MEL 2024 (producteurs Wattrelos) ou la rubrique marchés du site de la Ville. Sans l'un ou l'autre, Wattrelos reste bloquée et la formule ne change pas.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
