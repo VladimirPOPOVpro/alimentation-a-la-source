@@ -66689,3 +66689,34 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** L'Union reste la commune visée pour la passe suivante. Il faut la rubrique marchés de la Mairie de L'Union et le site de la Ferme des Violettes. Si la passe suivante ne rend pas cinq commerces vérifiables, la descente de la règle 41.d passe à Castelginest (11 271 habitants), première commune sans fiche après L'Union.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Lint et build non relancés : aucun fichier de données ou de code n'a changé.
+
+---
+
+## Passe autonome du 12 décembre 2026, passe de 21 h 44 (mode 2 : Oise (60) reprise, Senlis toujours sous le seuil, aucune publication)
+
+**Backlog.** 0 demande « nouvelle ». Compteurs inchangés : 1 en_cours (doute sur une personne, rien publié, ne se rouvre pas), 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur, règles 41, 41.c et 41.d.** Métropole seule (le validateur refuse l'outre-mer), 1 311 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Classement : Haute-Garonne (31) 4,0 ; Oise (60) 3,8 ; Nord (59) 3,7. Le 31 est écarté par la règle 41.c, car c'est la passe de 20 h 45. L'Oise est retenue.
+
+**Commune, règle 41.d.** Nogent-sur-Oise (21 907 habitants) reste sans marché vérifié ; Senlis (15 157 habitants) reste la commune visée, comme à la passe de 16 h 44.
+
+**Ce qui a été lu.**
+- Registre de l'Agence Bio, Oise (300 opérateurs lus, trois pages). Senlis y compte une brasserie (vente aux particuliers déclarée) et une boulangerie. Aucune autre entrée de vente aux particuliers à Senlis ou à Nogent-sur-Oise dans ces pages.
+- Brasserie de Senlis : registre actif, site officiel inscrit au registre. Le site, consulté à cette passe, ne renvoie aucun contenu exploitable (page quasi vide) ; horaires de vente non lus. Fait non publié.
+- Une boulangerie de Senlis (pain frais, vente aux particuliers, registre actif) : aucun site, aucun téléphone, aucun horaire. Hors périmètre du site (boulangerie généraliste, non recensée par les catégories de `lib/types.ts`). Écartée.
+- Registre des entreprises : établissements de Senlis concernés actifs (état « A »).
+
+**Pourquoi rien n'est publié.** Senlis n'a toujours qu'un marché vérifié (voir la passe de 16 h 44). La règle 6 exige cinq commerces vérifiables sur la même commune ; ils ne sont pas atteints. Aucun fait n'a été forcé.
+
+**Contradictions.** Aucune nouvelle. Horaires de la Biocoop de Chamant : toujours non tranchés.
+
+**Fiches écartées pour doute sur une personne** : aucune nouvelle à cette passe (une entrée de l'Oise déjà consignée plus haut, non reprise).
+
+**Pistes non publiées (Oise) : lignes anonymes**
+- Senlis, marché de plein vent (mardi et vendredi, 8 h - 12 h, office de tourisme) : vérifié, toujours prêt. **Déblocage** : quatre autres fiches vérifiées dans la même commune.
+- Senlis, brasserie : existence et vente au public au registre, site inexploitable à cette passe. **Déblocage** : page de vente ou horaires publiés par la brasserie.
+- Nogent-sur-Oise, marché : jours et horaires toujours introuvables. **Déblocage** : page de la Ville de Nogent-sur-Oise.
+
+**Point d'arrêt.** Senlis reste la commune visée. Pour la passe suivante, il faut trouver des commerces vérifiables supplémentaires à Senlis, ou décider que la descente de la règle 41.d passe à la commune suivante sans fiche.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Lint et build non relancés : aucun fichier de données ou de code n'a changé.
