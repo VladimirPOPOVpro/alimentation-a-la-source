@@ -66211,3 +66211,29 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas viser le 67 deux passes de suite (règle 41.c). Reprendre le classement au premier ouvert après le Bas-Rhin : Pas-de-Calais (62), dont la descente s'était arrêtée à huit communes éprouvées sur douze (règle 247). Si une image libre et attribuable, ou une photo autorisée par la Ville, arrive, Schiltigheim est prête : marché du jeudi (8 h–12 h, `a_confirmer: true`) et Halles du Scilt (horaires des Halles). Illkirch-Graffenstaden reste la commune suivante du 67, non éprouvée cette passe.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 12 décembre 2026, passe de 3 h 45 (mode 2 : Pas-de-Calais (62) visé, Carvin sondée, aucune publication)
+
+**Secteur, règles 41, 41.c, 177 et 247.** Métropole seule, outre-mer exclu (règle 177), 1 311 fiches comptées sur le code postal, populations `geo.api.gouv.fr` (34 969 communes). Réserve 41.c : la passe de 2 h 44 visait le Bas-Rhin (Grand Est), donc les Hauts-de-France sont ouverts. Pas-de-Calais (62) repris au point d'arrêt, avec ses huit communes éprouvées sur douze (règle 247) : la descente peut avancer de quatre communes au plus.
+
+**Commune.** Carvin (17 909 habitants), commune la plus peuplée du 62 hors des communes déjà éprouvées (Lens, Béthune, Liévin, Arras, Calais, Boulogne-sur-Mer, Nœux-les-Mines ont déjà une fiche ou une piste).
+
+**Ce qui a été lu.**
+- Site officiel de la Ville (`carvin.fr`, page « Une tradition marchande ») : le marché se tient « tous les samedis matin » sur la Grand'place. Source officielle, jour confirmé, horaire non publié sur cette page.
+- Registre Agence Bio, département 62 (300 opérateurs lus, pages 1 à 3) : trois opérateurs à Carvin, aucun déclaré en vente aux particuliers. Un nom d'entreprise y est composé de deux prénoms : écarté pour doute sur une personne, non publié, ne se rouvre pas.
+- Recherche web : un point de vente de la ferme « Com' à la ferme » (rue Faidherbe) sans source officielle lisible ni adresse confirmée à Carvin ; trois annuaires contradictoires sur les horaires.
+- Registre des entreprises (recherche-entreprises) : aucun établissement actif trouvé pour « Com' à la ferme » à Carvin.
+
+**Pourquoi rien n'est publié.**
+- Le marché du samedi est vérifié (une source officielle), mais il lui manque une **photo** : aucune photo libre et sans personne reconnaissable n'a été trouvée sur le site de la Ville ou sur un site officiel ; Wikimedia impose une attribution que le site ne gère pas. Une fiche sans image ne se publie pas (`image_url` obligatoire).
+- Cinq commerces vérifiables ne sont pas atteints dans Carvin : un seul fait solide, donc pas de zone publiable groupée (règle groupement).
+- Pas de photo, pas de publication : la fiche du marché reste prête sur la base des seuls faits ci-dessus.
+
+**Pistes non publiées (anonymes, Carvin, 62).**
+- Marché du samedi matin, Grand'place : faits vérifiés par la Ville, horaire à confirmer (`a_confirmer: true`), photo en attente d'une image libre ou autorisée.
+- Magasin de producteurs de la rue Faidherbe : adresse et horaires non confirmés par une source officielle, registre muet.
+- Une entrée de l'Agence Bio au nom de deux prénoms : doute sur une personne, écartée, ne se rouvre pas.
+
+**Point d'arrêt.** Passe suivante : ne pas viser le 62 deux passes de suite (règle 41.c) ; Carvin se reprend seulement si une photo libre arrive ou si la Ville autorise une image. Ouvrir ensuite le site officiel d'Avion (17 435 habitants) : le registre Agence Bio y donne un seul opérateur, non vendeur aux particuliers. Sinon, le classement passe au premier département ouvert après le Pas-de-Calais.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Backlog : aucune demande « nouvelle » (une seule en cours, sans changement).
