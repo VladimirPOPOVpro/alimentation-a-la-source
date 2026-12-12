@@ -66237,3 +66237,29 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas viser le 62 deux passes de suite (règle 41.c) ; Carvin se reprend seulement si une photo libre arrive ou si la Ville autorise une image. Ouvrir ensuite le site officiel d'Avion (17 435 habitants) : le registre Agence Bio y donne un seul opérateur, non vendeur aux particuliers. Sinon, le classement passe au premier département ouvert après le Pas-de-Calais.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Backlog : aucune demande « nouvelle » (une seule en cours, sans changement).
+
+## Passe autonome du 12 décembre 2026, passe de 04 h 45 (mode 2 : Finistère (29) repris, Quimper sondée, aucune publication)
+
+**Backlog.** 0 demande « nouvelle ». Compteurs inchangés : 1 en_cours (doute sur une personne, rien publié, ne se rouvre pas), 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur, règles 41, 41.c, 93, 177 et 247.** Métropole seule (outre-mer écarté, règles 93 et 177), 1 311 fiches comptées sur le code postal, populations `geo.api.gouv.fr` (34 969 communes). Réserve 41.c : la passe de 3 h 45 visait le Pas-de-Calais (Hauts-de-France), donc le Nord, l'Oise et la Somme sont exclus. Clos ou épuisés selon les notes : Haute-Garonne, Seine-Saint-Denis, Yvelines, Hérault, Loire, Val-de-Marne, Ille-et-Vilaine, Seine-et-Marne, Bas-Rhin, Calvados, Seine-Maritime, Savoie, Isère, Loiret, Vienne, Eure-et-Loir, Haute-Corse, Corse-du-Sud, Ariège, Cantal, Gironde. Premier département ouvert hors région exclue : **Finistère (29, Bretagne, déficit ≈ 3,5)**, descente déjà engagée (Quimper, Concarneau, Landerneau, Guipavas éprouvées, sous la borne de douze communes de la règle 247).
+
+**Commune, règle 41.d.** Quimper (64 385 habitants), la plus peuplée du 29 sans fiche (Brest, déjà pourvue, est exclue par la règle).
+
+**Ce qui a été lu.**
+- Registre Agence Bio, Finistère, première page de cent opérateurs : à Quimper, trois entrées de vente aux particuliers ; deux portent un nom de personne physique (écartées pour doute sur une personne, non nommées, ne se rouvrent pas) ; une troisième n'est pas un point de vente. Aucune entrée de producteur à Quimper sur cette page. Les pages suivantes n'ont pas été relues cette passe.
+- Site de la Ville (`quimper.bzh`) et office de tourisme (`quimper-tourisme.bzh`) : répondent (HTTP 200). Les pages marchés trouvées par recherche donnent quatre marchés (Halles Saint-François, Grand Marché, Braden, marché bio de Kerfeunteun) et un marché de producteurs place du 19 Mars 1962 ; **aucun horaire officiel à jour n'a été lu**. La rénovation des Halles Saint-François est annoncée sans date sûre.
+- Que Choisir (carte circuit court, fiche « La Ferme de Locmaria », 29000) : horaires mardi et mercredi 15 h–19 h, vendredi 12 h–19 h, samedi 9 h–13 h. **Une seule source, comparateur, non datée.** Aucun site propre de la ferme ni fiche Bienvenue à la Ferme trouvés par recherche ; adresse non confirmée (la rue du Frugy de la recherche n'est pas attestée par une source de la ferme).
+- Géocodage BAN d'une adresse présumée (« rue du Frugy ») : score 0,98, mais l'adresse elle-même n'est pas attestée : pas de coordonnées retenues.
+- Registre des entreprises, « ferme de Locmaria » : aucun établissement trouvé.
+
+**Pourquoi rien n'est publié.** Aucun commerce de Quimper n'est attesté par deux sources indépendantes à jour (règles 2, 5 et 6) : les marchés n'ont pas d'horaires officiels lus, la ferme n'a qu'un comparateur non daté et une adresse non confirmée, et les entrées au registre sont des personnes physiques ou ne sont pas des points de vente. Aucune photo utilisable n'a été identifiée. Une fiche sans source solide ne se publie pas, et cinq fiches groupées ne sont pas atteintes.
+
+**Pistes non publiées (anonymes, Quimper, 29).**
+- Marchés municipaux (Halles Saint-François, Grand Marché, Braden, Kerfeunteun) : existence confirmée par la Ville ; horaires officiels à lire sur `quimper.bzh` ; photo à trouver.
+- Ferme de Locmaria (magasin de producteurs) : horaires d'un comparateur seulement ; à confirmer par le site de la ferme ou par Bienvenue à la Ferme ; adresse à confirmer.
+- Trois entrées du registre Agence Bio à Quimper, dont deux à nom de personne physique : doute sur une personne, écartées, ne se rouvrent pas.
+
+**Point d'arrêt.** Passe suivante : hors Hauts-de-France (règle 41.c) ; le Finistère reste ouvert pour la descente, Quimper est à reprendre sur `quimper.bzh` (horaires des marchés) et sur l'adresse de la ferme, puis Concarneau. Pour cette commune, la ligne de départ est la liste des pistes ci-dessus.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
