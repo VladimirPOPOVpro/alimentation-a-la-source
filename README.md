@@ -66749,3 +66749,29 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Senlis reste la commune visée. Pour la passe suivante, il faut trouver des commerces vérifiables supplémentaires à Senlis, ou décider que la descente de la règle 41.d passe à la commune suivante sans fiche.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Lint et build non relancés : aucun fichier de données ou de code n'a changé.
+
+## Passe autonome du 12 décembre 2026, passe de 23 h 44 (mode 2 : Oise (60) reprise, Senlis sondée au web, aucune publication)
+
+**Backlog.** 0 demande « nouvelle ». Compteurs inchangés : 1 en_cours (doute sur une personne, rien publié, ne se rouvre pas), 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur, règles 41, 41.c et 93.** Métropole seule (le validateur refuse l'outre-mer), 1 311 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Classement : Haute-Garonne (31) 4,00 ; Oise (60) 3,79 ; Nord (59) 3,77. Le 31 est écarté par la règle 41.c, car c'est la passe de 22 h 44. L'Oise est retenue.
+
+**Commune, règle 41.d.** Nogent-sur-Oise (21 907 habitants) reste sans marché vérifié ; descente vers **Senlis** (15 157 habitants), commune visée à la passe de 16 h 44 et à la passe de 21 h 44.
+
+**Ce qui a été lu cette passe.** Recherche web sur Senlis (producteurs, vente directe, circuit court) et sur Nogent-sur-Oise (marchés, horaires) : les résultats ne donnent aucune source à jour. Pour Senlis, l'annuaire Jours de Marché cite des producteurs dans un rayon de quelques dizaines de kilomètres, et le document du PNR Oise-Pays de France date de 2021 ; la fiche de la Ferme de Folemprise situe l'exploitation à Rousseloy, hors commune. Pour Nogent-sur-Oise, l'annuaire participatif indique deux marchés sans jours ni lieux lisibles, et une annonce de fin 2024 cite un marché couvert ponctuel pour un week-end de Noël : information ancienne, non retenue.
+
+**Pourquoi rien n'est publié.** Ni Senlis ni Nogent-sur-Oise n'atteignent cinq commerces vérifiables groupés sur une même commune (règles 2, 5 et 6). Aucun fait n'a été forcé.
+
+**Contradictions.** Aucune nouvelle.
+
+**Fiches écartées pour doute sur une personne** : aucune nouvelle à cette passe.
+
+**Pistes non publiées (Oise) : lignes anonymes**
+- Senlis, marché de plein vent (mardi et vendredi, 8 h - 12 h, office de tourisme) : vérifié, toujours prêt. **Déblocage** : quatre autres fiches vérifiées dans la même commune.
+- Senlis, brasserie : existence et vente au public au registre, site toujours sans horaires de vente. **Déblocage** : page de vente ou horaires publiés par la brasserie.
+- Chamant, magasin bio coopératif : existence vérifiée, horaires divergents. **Déblocage** : page du magasin sur le site de l'enseigne.
+- Nogent-sur-Oise, marchés : jours et lieux toujours introuvables. **Déblocage** : page de la Ville de Nogent-sur-Oise.
+
+**Point d'arrêt.** Senlis reste la commune visée. Pour atteindre cinq fiches, il manque au moins quatre commerces vérifiés à Senlis, ou la décision de descendre à la commune suivante sans fiche.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Lint et build non relancés : aucun fichier de données ou de code n'a changé.
