@@ -66283,3 +66283,36 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : lire le site de la Ville de Nogent-sur-Oise (rubrique marchés) et la liste complète du registre Agence Bio pour l'Oise (pages 2 et suivantes), puis, si Nogent reste vide, descendre à Montataire ou Senlis dans le même département, sans revenir en Bretagne ni dans les Hauts-de-France deux passes de suite.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 12 décembre 2026, passe de 06 h 45 (mode 2 : Finistère (29) visé, Quimper sondée, aucune publication)
+
+**Backlog.** 0 demande « nouvelle ». Une demande reste « en_cours » (non traitée cette passe : contact privé et doute sur une personne, rien n'est publié). Aucun email à envoyer.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule. Population `geo.api.gouv.fr` (34 969 communes), 1 311 fiches comptées sur le code postal. La passe précédente visait l'Oise (Hauts-de-France) : la réserve 41.c exclut les Hauts-de-France. Les départements clos ou épuisés dans les notes sont écartés. Premier département ouvert au classement : **Finistère (29, Bretagne, déficit ≈ 3,5)**, devant Haute-Marne et Alpes-de-Haute-Provence (≈ 3,2), qui n'ont aucune fiche mais un déficit plus faible.
+
+**Commune, règle 41.d.** Quimper (64 385 habitants), la plus peuplée du 29 sans fiche, Brest étant déjà pourvue.
+
+**Ce qui a été lu.**
+- Office de tourisme Quimper Cornouaille, page « Les marchés de Quimper Bretagne Occidentale » : Halles Saint-François (horaires saisonniers), marché bio de Kerfeunteun (vendredi 15 h–19 h), marché du Braden (dimanche 7 h–14 h), marché alimentaire du Grand Marché (samedi, 8 h–13 h 30) ; dans l'agglomération, marché de producteurs de Locronan, Pluguffan, Plomelin, Briec, Ergué-Gabéric.
+- Site de la Ville de Quimper (version anglaise, page commerces) : confirme le marché bio de Kerfeunteun (vendredis, 15 h–19 h, Place Théophile Bonnemaison) et le marché du Braden (dimanche matin, Place Victor Schoelcher). Confirme les Halles Saint-François comme seul marché couvert.
+- Annuaire Jours de Marché (Quimper et Pluguffan) : Pluguffan, « marché de producteurs », vendredi 16 h–19 h. Le même annuaire ne lit pas de marché mardi à Pluguffan.
+- Site de l'office de tourisme de Locronan : marché de producteurs place du 19 Mars 1962, chaque vendredi 16 h–19 h. L'office de Quimper cite en plus un créneau le mardi : contradiction notée ci-dessous.
+- Registre Agence Bio, Finistère : hors de cette passe, pages suivantes non lues.
+- Carte Que Choisir : « La Ferme de Locmaria » (rue du Frugy), horaires absents de la source lisible ; un seul comparateur, rien d'autre.
+
+**Pourquoi rien n'est publié.** Les marchés ont des horaires recoupés par deux sources, mais **aucune photo utilisable** n'a été trouvée : la photo de la Ville (Halles Saint-François) fait 388 px, sous le plancher de 600 px de la règle 59 ; la photo de l'office (1 200 px) montre des personnes, dont un enfant, au premier plan : au moindre doute sur la reconnaissance, elle n'est pas retenue. Les menus de l'office de Locronan sont en 675 px et ne montrent pas le marché. Une fiche sans photo ne se publie pas, et aucune photo thématique honnête n'a pu être trouvée sans attribution imposée. Cinq fiches groupées ne sont donc pas atteintes.
+
+**Contradiction consignée.** Pluguffan : l'office de Quimper cite « mardis et vendredis », l'annuaire Jours de Marché et la source de la commune n'en lisent qu'un, le vendredi. Aucune fiche de Pluguffan n'est publiée cette passe, donc aucun choix n'est à trancher : le mardi reste consigné ici, à vérifier auprès de la mairie.
+
+**Pistes non publiées (anonymes, Quimper et agglomération, 29).**
+- Marché bio de Kerfeunteun (Quimper, vendredi 15 h–19 h) : horaires confirmés par deux sources ; photo à trouver (au moins 600 px, sans personne reconnaissable).
+- Marché du Braden (Quimper, dimanche 7 h–14 h) : horaires de l'office, confirmés par la Ville pour le matin ; photo à trouver.
+- Halles Saint-François (Quimper, marché couvert) : horaires saisonniers de l'office ; la seule photo de la Ville est sous le seuil de 600 px.
+- Marché de producteurs de Locronan (vendredi 16 h–19 h, place du 19 Mars 1962) : source de la commune ; photo à trouver.
+- Marché de producteurs de Pluguffan (vendredi 16 h–19 h, place de l'Église) : deux sources concordantes ; photo à trouver.
+- La Ferme de Locmaria (Quimper) : horaires et adresse non confirmés par une source de la ferme.
+- Une demande en_cours (contact privé, doute sur une personne) : rien n'est publié, ne se rouvre pas.
+
+**Point d'arrêt.** Passe suivante : hors Hauts-de-France (règle 41.c, la passe de ce matin visait l'Oise ; le Finistère reste ouvert). Chercher une photo de marché à Kerfeunteun, au Braden ou à Pluguffan, sur le site de la commune ou de l'office, sans visage reconnaissable et à au moins 600 px ; à défaut, consigner la commune sans fiche. Ne pas revenir à Quimper sans photo.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
