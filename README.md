@@ -66519,3 +66519,23 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Saint-Orens-de-Gameville compte désormais six communes éprouvées dans le 31 (Muret, Plaisance-du-Touch, Balma, Castanet-Tolosan, Ramonville-Saint-Agne, Saint-Orens-de-Gameville) : la prochaine passe ne vise pas le 31 (règle 41.c). Pour revenir dans le 31, reprendre la descente à la commune suivante par population sans fiche, sans refaire le criblage (règle 247).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 12 décembre 2026, passe de 15 h 44 (mode 2 : Haute-Garonne (31) reprise, Saint-Gaudens sondée au registre, aucune publication)
+
+**Backlog.** 0 demande « nouvelle ». Compteurs inchangés : 1 en_cours (doute sur une personne, rien publié, ne se rouvre pas), 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur, règles 41, 41.c, 93, 177 et 247.** Métropole seule, 1 311 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Le déficit le plus fort est outre-mer (974, 971 à 988) : écarté par la règle 93. Classement métropolitain : Haute-Garonne (31) 3,98 ; Oise (60) 3,78, visée à 14 h 45, donc exclue ici (règle 41.c) ; Nord (59) 3,73. Le 31 est retenu.
+
+**Commune, règle 41.d.** Plus peuplée de la Haute-Garonne sans aucune fiche : Muret, Plaisance-du-Touch, Balma, Castanet-Tolosan, Ramonville-Saint-Agne et Saint-Orens-de-Gameville ont déjà été sondées sans publication. Saint-Gaudens (12 139 habitants) est la suivante sans fiche dans le 31.
+
+**Ce qui a été lu.**
+- Registre de l'Agence Bio, Haute-Garonne, première page (100 opérateurs) : une seule entrée à Saint-Gaudens, un abattoir (préparation, pas de vente au public). Les autres entrées de la page sont majoritairement grossistes ou industrielles, ou des entreprises individuelles dont le nom patronymique ne peut pas servir d'enseigne. Aucune fiche de commerce vérifiable n'en sort.
+- Autres communes de la page (Fonsorbes, Castelginest : aucune entrée) : rien à recouper dans cette passe.
+
+**Pourquoi rien n'est publié.** Aucune source indépendante n'a donné un commerce de vente au public à Saint-Gaudens, et aucune liste de marché de la Ville n'a été lue. Cinq fiches groupées ne sont donc pas atteintes (règles 2 et 6).
+
+**Pistes non publiées.** Aucune nouvelle piste anonyme dans cette passe.
+
+**Point d'arrêt.** Passe suivante : Haute-Garonne encore visée si la règle 41.c le permet (la passe de 14 h 45 visait l'Oise). Il faut lire le site de la Ville de Saint-Gaudens (rubrique marchés) et l'office de tourisme du Comminges ; sans cela, descendre à Fonsorbes (12 954 habitants, aucune entrée au registre) et le dire dans le compte rendu.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
