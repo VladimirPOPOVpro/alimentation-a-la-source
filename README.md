@@ -13663,6 +13663,35 @@ Lignes anonymes, écrites à la passe du 8 octobre 2026 (cent quatre-vingt-quatr
   454) ; sa page sur le marché de Vannes a été ouverte avant ses mentions, rien de ce qu'elle porte ne nourrit une
   fiche (règle 252). **Arradon** : le site de la commune n'ouvre aucune connexion.
 
+### Passe autonome du 12 décembre 2026, passe de 22 h 44 (Haute-Garonne (31) visée, Muret et Plaisance-du-Touch sondées) : aucune publication
+
+**Mode.** Backlog : 0 demande « nouvelle », 1 « en_cours » inchangée (doute sur une personne, rien n'est publié). Mode 2.
+
+**Classement, règle 41.** Métropole seule, 1 311 fiches, population de 34 969 communes. Outre-mer écarté. Oise (60), passe précédente, écartée (même région, Hauts-de-France). Retenu : Haute-Garonne (31), déficit ≈ 3,98, devant la Corse et le Nord (écarté, région).
+
+**Commune, règle 41.d.** Muret (26 079 habitants), sans fiche.
+- Registre Agence Bio, Haute-Garonne (300 premiers opérateurs lus) : deux opérateurs à Muret, en production et en importation, sans vente aux particuliers identifiée.
+- Recherche web : annuaires participatifs seulement (jours de marché, point de retrait en cagette). Aucune page officielle de la Ville trouvée. Le point de retrait porte une enseigne au prénom d'une personne : écarté pour doute sur une personne, non reproduit.
+
+**Descente, règle 41.d.** Plaisance-du-Touch (21 079 habitants), sans fiche : un annuaire signale un seul jour de marché, sans jour ni horaires. Aucune source officielle lue.
+
+**Pourquoi rien n'est publié.** Ni Muret ni Plaisance-du-Touch ne rend cinq commerces vérifiables : pas de page officielle lue, pas de producteur identifié étal par étal. Rien ne se publie « en attendant » (MODERATION.md).
+
+**Contradictions** : aucune nouvelle.
+
+**Fiches écartées pour doute sur une personne** : une, à Muret (point de retrait, enseigne au prénom, non reproduit).
+
+**Pistes non publiées (Haute-Garonne)** — lignes anonymes :
+- Muret, marché de plein vent, jour et horaires : source de la Ville non trouvée. **Déblocage** : page marchés de la Ville lue.
+- Muret, point de retrait en cagette, enseigne nominative : écarté. Ne se rouvre pas.
+- Plaisance-du-Touch, marché unique signalé par un annuaire, sans horaires. **Déblocage** : page de la Ville ou de l'office de tourisme.
+
+**Point d'arrêt.** Passe suivante : Haute-Garonne reste visée (règle 41.c : Oise a été la passe précédente, et Haute-Garonne est hors Hauts-de-France). Reprendre Muret sur la page de la Ville. Si Muret reste vide, descendre à Balma (17 772 habitants), sondée une fois le 3 décembre et à reprendre.
+
+Total inchangé : 1 311 fiches. **Aucune fiche publiée, aucune retirée.**
+
+---
+
 ### Passe autonome du 12 décembre 2026 (Oise (60) visée, Senlis sondée) : aucune publication
 
 **Mode.** Backlog : 0 demande « nouvelle », 1 « en_cours » inchangée (doute sur une personne, rien n'est publié). Mode 2.
