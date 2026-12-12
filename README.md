@@ -66316,3 +66316,21 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : hors Hauts-de-France (règle 41.c, la passe de ce matin visait l'Oise ; le Finistère reste ouvert). Chercher une photo de marché à Kerfeunteun, au Braden ou à Pluguffan, sur le site de la commune ou de l'office, sans visage reconnaissable et à au moins 600 px ; à défaut, consigner la commune sans fiche. Ne pas revenir à Quimper sans photo.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 12 décembre 2026, passe planifiée (mode 2 : Nord (59) visé, Wattrelos instruite sur le site officiel, aucune publication)
+
+**Backlog.** 0 demande « nouvelle ». Compteurs inchangés : 1 en_cours (doute sur une personne, rien publié, ne se rouvre pas), 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur, règle 41.** Métropole seule (outre-mer écarté, règle 177), 1 311 fiches comptées sur le code postal, populations `geo.api.gouv.fr` (34 969 communes). Réserve 41.c : la passe de 06 h 45 visait le Finistère, donc le Nord est permis. Déficit en tête : Nord (59), environ 5,8, devant Haute-Garonne (31) et Seine-Saint-Denis (93).
+
+**Commune, règle 41.d.** Wattrelos (40 847 habitants) reste la plus peuplée du Nord sans aucune fiche.
+
+**Ce qui a été lu.** Site officiel de la Ville de Wattrelos, rubrique « Les marchés » : quatre marchés hebdomadaires, à Beaulieu (mercredi après-midi), en centre-ville (jeudi matin), à la Mousserie (vendredi matin) et au Laboureur (dimanche matin). La page indique que les exposants sont des commerçants non sédentaires. Elle ne nomme aucun producteur ni aucun produit. Les fiches ne sont donc pas publiées.
+
+**Pourquoi rien n'est publié.** Les jours et horaires des marchés sont confirmés par la Ville, mais aucun produit ni aucun point de vente en circuit court n'est attesté par une source officielle. Publier un marché sans produits serait inventer le contenu (règle 3 de `AGENT.md`, « 3 à 8 produits concrets »). Un marché généraliste n'est pas un circuit court par défaut. Le site d'agrégation de presse et d'annuaire, qui cite Wattrelos, n'est pas une source officielle.
+
+**Pistes non publiées.** Wattrelos (59), quatre marchés municipaux confirmés par la Ville, produits non attestés. Une entreprise individuelle de Wattrelos écartée pour doute sur une personne (ne se rouvre pas, déjà consignée).
+
+**Point d'arrêt.** Passe suivante : chercher une source officielle de producteurs à Wattrelos (carnet des producteurs de la Métropole européenne de Lille, à lire si un outil PDF est disponible, ou une page de la Ville qui nomme des producteurs). Sans cela, descendre à Marcq-en-Barœul (40 184 habitants, 0 fiche, rubrique marchés de la Ville à lire), puis Maubeuge. Ne pas revenir à Haute-Garonne avant que le Nord ait rendu cinq fiches ou été déclaré épuisé.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
