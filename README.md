@@ -13663,6 +13663,38 @@ Lignes anonymes, écrites à la passe du 8 octobre 2026 (cent quatre-vingt-quatr
   454) ; sa page sur le marché de Vannes a été ouverte avant ses mentions, rien de ce qu'elle porte ne nourrit une
   fiche (règle 252). **Arradon** : le site de la commune n'ouvre aucune connexion.
 
+### Passe autonome du 12 décembre 2026 (Oise (60) visée, Senlis sondée) : aucune publication
+
+**Mode.** Backlog : 0 demande « nouvelle », 1 « en_cours » inchangée (doute sur une personne, rien n'est publié). Mode 2.
+
+**Classement, règle 41.** Métropole seule, 1 311 fiches, population de 34 969 communes. Outre-mer écarté (le validateur ne rend que la métropole ; réunion en tête du calcul brut, mais hors périmètre). Haute-Garonne (31) écartée : passe précédente, règle 41.c. Retenu : Oise (60), déficit ≈ 3,8, devant le Nord, la Loire et la Corse.
+
+**Commune, règle 41.d.** Nogent-sur-Oise (21 907 habitants) reste sans fiche, mais aucune source vérifiable n'y donne jours ni horaires de marché. Descente vers **Senlis** (15 157 habitants), sans fiche.
+
+**Ce qui a été lu.**
+- Registre de l'Agence Bio, Oise (200 premiers opérateurs lus) : quelques entrées à Senlis, dont une brasserie bio qui déclare la vente aux particuliers. Une entreprise de pain frais et une entrée à Crépy-en-Valois complètent la liste ; aucune n'est une fiche vérifiée.
+- Annuaire jours-de-marche.fr, Senlis : un marché de plein vent (mardi et vendredi, 9 h - 13 h) ; l'office de tourisme Chantilly-Senlis en donne un autre (mercredi et samedi, 8 h - 12 h). **Contradiction** sur le jour du marché : non tranchée, rien ne se publie sur ce fait (règle 5).
+- Brasserie de Senlis : adresse concordante entre le registre et un annuaire professionnel ; horaires lus sur un annuaire (mercredi au samedi, soir), sans source de la brasserie elle-même ; aucune trace d'une boutique ou d'une visite ouverte au public.
+- Ferme de Gascourt (vente de légumes et de fruits à la ferme) : listée par le Parc naturel Oise – Pays de France, sans horaires ; la commune exacte n'est pas confirmée (une autre annonce la place ailleurs).
+
+**Pourquoi rien n'est publié.** Aucune fiche n'atteint le seuil de vérification : les horaires de vente manquent pour les commerces qui vendent réellement au public, et les jours de marché se contredisent. Une fiche sans horaires envoie quelqu'un se déplacer pour rien.
+
+**Contradictions** : jour du marché de Senlis (mardi et vendredi contre mercredi et samedi). Non tranché, à relire sur la page de la Ville.
+
+**Fiches écartées pour doute sur une personne** : une, à Senlis (registre Agence Bio, nom non reproduit).
+
+**Pistes non publiées (Oise) : lignes anonymes**
+- Senlis, brasserie bio (catégorie producteur) : adresse confirmée, vente au public et horaires non confirmés. **Déblocage** : horaires ou jours de vente publiés par la brasserie elle-même.
+- Senlis, marché de plein vent : deux sources contradictoires sur le jour. **Déblocage** : page de la Ville de Senlis lue ou confirmée.
+- Commune de la ferme de vente à la ferme (Parc Oise – Pays de France) : horaires absents, commune à confirmer. **Déblocage** : horaires publiés par l'exploitant.
+- Nogent-sur-Oise, marché : jours et horaires introuvables dans les sources lues. **Déblocage** : page de la Ville de Nogent-sur-Oise.
+
+**Point d'arrêt.** Passe suivante : Oise reste visée (Senlis à reprendre sur la page de la Ville), puis Crépy-en-Valois et Montataire si Senlis reste sous cinq vérifiés.
+
+Total inchangé : 1 311 fiches. **Aucune fiche publiée, aucune retirée.**
+
+---
+
 ### Passe autonome du 10 décembre 2026 (Haute-Garonne (31) reprise, Saint-Lys sondée) : aucune publication
 
 **Mode.** Backlog : 0 demande « nouvelle », 1 « en_cours » inchangée (doute sur une personne, rien n'est publié). Mode 2.
