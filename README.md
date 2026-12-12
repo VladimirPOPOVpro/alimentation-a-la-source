@@ -66263,3 +66263,23 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : hors Hauts-de-France (règle 41.c) ; le Finistère reste ouvert pour la descente, Quimper est à reprendre sur `quimper.bzh` (horaires des marchés) et sur l'adresse de la ferme, puis Concarneau. Pour cette commune, la ligne de départ est la liste des pistes ci-dessus.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 12 décembre 2026, passe de 05 h 45 (mode 2 : Oise (60) visée, Nogent-sur-Oise sondée, aucune publication)
+
+**Backlog.** 0 demande « nouvelle ». Compteurs inchangés : 1 en_cours, 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule. Population `geo.api.gouv.fr` (34 969 communes), 1 311 fiches comptées sur le code postal. La passe précédente visait la Bretagne (Finistère) : la réserve 41.c exclut la Bretagne. Les départements déjà épuisés ou clos dans les notes sont écartés. Premier département ouvert au classement : **Oise (60, Hauts-de-France, déficit ≈ 3,78)**. La réserve de 04 h 45 excluait les Hauts-de-France ; elle ne joue plus à cette passe.
+
+**Commune, règle 41.d.** Dans l'Oise, Beauvais, Compiègne et Creil ont déjà des fiches. La commune la plus peuplée sans aucune fiche est **Nogent-sur-Oise** (21 907 habitants), dans l'agglomération creilloise.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, Oise, première page de cent opérateurs : aucune entrée de vente aux particuliers à Nogent-sur-Oise. Les pages suivantes n'ont pas été relues.
+- Recherches web (deux requêtes) : l'annuaire Jours de Marché indique deux marchés enregistrés à Nogent-sur-Oise, sans jour ni lieu lus. Aucun site de commune, office de tourisme ni producteur local de Nogent n'a été trouvé dans les résultats.
+- Une ferme voisine (Rousseloy, environ 5 km) correspond à une fiche déjà publiée : rien de neuf.
+- Une enseigne de produits locaux de Lamorlaye apparaît dans un comparateur, sans horaires lisibles : pas de source de l'enseigne elle-même.
+
+**Pourquoi rien n'est publié.** Aucun commerce de Nogent-sur-Oise n'est attesté par deux sources indépendantes à jour (règles 2, 5 et 6). Les marchés n'ont ni jour ni lieu lus à une source officielle. Cinq fiches groupées ne sont pas atteintes, donc rien n'est publié (règle groupement).
+
+**Point d'arrêt.** Passe suivante : lire le site de la Ville de Nogent-sur-Oise (rubrique marchés) et la liste complète du registre Agence Bio pour l'Oise (pages 2 et suivantes), puis, si Nogent reste vide, descendre à Montataire ou Senlis dans le même département, sans revenir en Bretagne ni dans les Hauts-de-France deux passes de suite.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
