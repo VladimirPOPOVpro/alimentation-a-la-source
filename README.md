@@ -66463,3 +66463,27 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Loire toujours ouverte, Roanne toujours visée. 1) Lire la page Facebook du magasin de Renaison : photo du lieu et horaires publiés par le commerce ; si l'image est honnête et les horaires concordent, publier la fiche sous Renaison (agglomération de Roanne). 2) Chercher la liste des marchés publiée par la Ville de Roanne. Sans cela, descendre à Montbrison (déjà éprouvée) et le dire dans le compte rendu.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 12 décembre 2026, passe de 13 h 45 (mode 2 : Haute-Garonne (31) reprise, Saint-Orens-de-Gameville sondée une seconde fois, aucune publication)
+
+**Backlog.** 0 demande « nouvelle ». Compteurs inchangés : 1 en_cours (doute sur une personne, rien publié, ne se rouvre pas), 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur, règles 41, 41.c, 93 et 177.** Métropole seule, 1 311 fiches comptées sur le code postal (Corse : 2A et 2B séparés), populations `geo.api.gouv.fr`. La passe précédente (12 h 45) visait la Loire (42) : elle est exclue ici. Classement métropolitain : Haute-Garonne (31) 3,98 ; Oise (60) 3,78 ; Nord (59) 3,73 ; Loire (42) 3,72, exclue. Le 31 est retenu : la dernière passe qui le visait date de 00 h 44, elle n'est pas la passe précédente.
+
+**Commune, règle 41.d.** Saint-Orens-de-Gameville reprise, puisque la note de 00 h 44 le prévoyait si le site de la commune redevenait joignable. Il ne l'est toujours pas : `saint-orens31.fr` ne répond ni en `curl` ni dans le navigateur de la passe (échec de résolution, trois essais). Aucune autre source officielle de la commune n'a pu être lue.
+
+**Ce qui a été lu.**
+- Toulouse Métropole, agenda : plusieurs événements organisés sur le marché de plein vent de la place de la Fraternité, à Saint-Orens-de-Gameville. La page confirme le lieu, sans horaires récurrents détaillés.
+- Jours-de-Marché.fr (annuaire participatif, à confirmer) : un marché de plein vent et un « marché biologique » annoncés le samedi de 8 h à 13 h, « centre ville ». Les deux entrées ne disent pas si elles désignent le même marché.
+- Le même annuaire liste des producteurs à 3,2 km, 5,2 km et 8,3 km : hors commune, non lus, non retenus.
+- Registre des entreprises : non relu cette passe. La boulangerie certifiée bio, relevée à 00 h 44, reste hors schéma (catégorie absente de `lib/types.ts`).
+
+**Pourquoi rien n'est publié.** Saint-Orens ne rend qu'un marché dont le lieu est attesté par l'agenda officiel, mais dont les horaires ne reposent que sur un annuaire participatif, sans site de la commune pour les confirmer. Aucune fiche de commerce vérifiable ne s'ajoute à ce marché dans la commune (règles 2, 5 et 6). Cinq fiches groupées ne sont donc pas atteintes. Une fiche de marché seule, sans horaires confirmés, ne passe pas le contrôle de cette passe.
+
+**Pistes non publiées (anonymes, Saint-Orens-de-Gameville, 31).**
+- Marché de plein vent, place de la Fraternité : lieu confirmé par l'agenda de la Métropole ; samedi matin selon un annuaire participatif, horaires à confirmer ; produits non lus.
+- « Marché biologique » du samedi, centre-ville : même créneau, rattachement au marché précédent non établi.
+
+**Point d'arrêt.** Saint-Orens-de-Gameville compte désormais six communes éprouvées dans le 31 (Muret, Plaisance-du-Touch, Balma, Castanet-Tolosan, Ramonville-Saint-Agne, Saint-Orens-de-Gameville) : la prochaine passe ne vise pas le 31 (règle 41.c). Pour revenir dans le 31, reprendre la descente à la commune suivante par population sans fiche, sans refaire le criblage (règle 247).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
