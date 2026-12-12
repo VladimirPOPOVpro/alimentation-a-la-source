@@ -66600,3 +66600,31 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Pour la passe suivante, Fonsorbes reste la commune d'entrée dans le 31 (règle 41.d). Il faut : le site de la Ville de Fonsorbes (rubrique marchés, commerces) et la fiche DirectFermiers31 des producteurs situés sur la commune. Sans cela, descendre à Saint-Gaudens (12 139) en lisant le site de la Ville de Saint-Gaudens et l'office de tourisme du Comminges, et le dire dans le compte rendu.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
+
+---
+
+## Passe autonome du 12 décembre 2026, passe de 18 h 44 (mode 2 : Nord (59) visé, Wattrelos sondée au registre, aucune publication)
+
+**Backlog.** 0 demande « nouvelle ». Compteurs inchangés : 1 en_cours (doute sur une personne, rien publié, ne se rouvre pas), 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur, règles 41, 41.c et 41.d.** Métropole seule (le validateur refuse l'outre-mer), 1 311 fiches comptées sur le code postal, populations `geo.api.gouv.fr`, Corse rattachée à 2A/2B. Classement : Nord (59) 5,8 ; Haute-Garonne (31) 5,2 ; Seine-Saint-Denis (93) 4,8. Le 31 est écarté : c'est la passe de 17 h 44. Le 59 est retenu.
+
+**Commune, règle 41.d.** Lille, Tourcoing, Roubaix, Dunkerque, Villeneuve-d'Ascq, Valenciennes et Douai ont déjà des fiches. La plus peuplée restante sans fiche est **Wattrelos** (40 847 habitants).
+
+**Ce qui a été lu.**
+- Registre de l'Agence Bio, Nord : les 1 800 opérateurs lus (pagination par cent). Wattrelos n'y apparaît que pour un établissement scolaire et des enseignes de grande distribution : aucun commerce de circuit court identifiable.
+- Marcq-en-Barœul (40 184 habitants, deuxième commune sans fiche) : les entrées du registre sont des grossistes, des grandes surfaces, des artisans ou des entrées au nom de particuliers. Une seule entrée « vente aux consommateurs » sans nom de personne a été relevée (association d'achat, adresse non vérifiée sur un site) : pas assez pour cinq fiches.
+
+**Pourquoi rien n'est publié.** Aucun commerce de Wattrelos n'est sourcé de façon indépendante et les registres ne donnent qu'un ou deux établissements exploitables pour Marcq-en-Barœul. La règle 2 et la règle 6 (cinq commerces vérifiables, groupés sur une même commune) ne sont pas atteintes.
+
+**Contradictions.** Aucune relevée.
+
+**Fiches écartées pour doute sur une personne** : deux entrées du registre dans la commune de Marcq-en-Barœul, dont le nom pourrait être celui de particuliers (non repris).
+
+**Pistes non publiées (Nord) : lignes anonymes**
+- Marcq-en-Barœul, vente aux consommateurs (registre) : nom à caractère possiblement personnel, écarté pour doute sur une personne. Rien ne se rouvre.
+- Wattrelos, marchés et commerces : aucune source locale lue dans cette passe. **Déblocage** : site officiel de la Ville de Wattrelos (rubrique marchés, commerces) et annuaire Bienvenue à la Ferme du Nord.
+
+**Point d'arrêt.** Wattrelos reste la commune visée pour la passe suivante. Il faut la rubrique marchés de la Ville et les producteurs du réseau Bienvenue à la Ferme ou de l'AMAP de la Métropole lilloise. Sans cela, descendre à Marcq-en-Barœul (sites des commerces et de la Ville).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Lint et build non relancés : aucun fichier de données ou de code n'a changé.
