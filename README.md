@@ -66360,3 +66360,27 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : reprendre Roanne en ouvrant la page des marchés et la liste des commerces du site de la Ville, puis le site de la franchise bio et celui de l'épicerie pour leurs horaires et leurs produits. Si cinq fiches vérifiables n'en sortent pas, descendre à Montbrison (déjà éprouvée) et le dire dans le compte rendu. Les communes de la Loire ne se rouvrent qu'avec un déblocage nommé.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 12 décembre 2026, passe de 10 h 45 (mode 2 : Oise (60) reprise, Nogent-sur-Oise et Senlis sondées, aucune publication)
+
+**Backlog.** 0 demande « nouvelle ». Compteurs inchangés : 1 en_cours (doute sur une personne, rien publié, ne se rouvre pas), 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur, règles 41, 41.c, 93, 177 et 247.** Métropole seule (outre-mer écarté, règles 93 et 177). 1 311 fiches comptées sur le code postal, populations `geo.api.gouv.fr` (34 969 communes). Réserve 41.c : la passe de 7 h 45 visait la Loire (Auvergne-Rhône-Alpes), donc la Loire est écartée. Les départements clos ou épuisés dans les notes sont écartés (dont Haute-Garonne, Savoie, Corse). Premier département ouvert au classement hors région exclue : **Oise (60, Hauts-de-France, déficit ≈ 3,78)**, devant Nord (59, ≈ 3,73), qui a déjà une piste à Wattrelos. La passe de 5 h 45 avait déjà visé l'Oise : c'est la reprise prévue à son point d'arrêt.
+
+**Commune, règle 41.d.** Nogent-sur-Oise (21 907 habitants), la plus peuplée de l'Oise sans fiche, reste la commune visée. Descente éventuelle : Senlis (sondée ici), puis Montataire.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, Oise, deuxième page de cent opérateurs (débuts de liste, « C » à « E ») : plusieurs entrées de vente aux particuliers, toutes au nom de personnes physiques (EARL ou exploitants individuels) ou sans vente au public. Rien n'en est repris (règle sur les personnes). Les pages suivantes n'ont pas été relues.
+- Recherche web sur Nogent-sur-Oise : aucune page marchés ni liste de producteurs sur le site de la Ville (nogentsuroise.fr) n'a pu être lue ; le magazine municipal de février 2026 ne cite qu'un marché de Noël. L'annuaire participatif Jours de Marché indique deux marchés, sans jour ni lieu lus. Un répertoire de producteurs y cite des exposants à plus de 70 km : hors sujet.
+- Recherche web sur Senlis : l'office de tourisme Chantilly-Senlis indique un marché le mercredi et le samedi matin (8 h–12 h, place Omer Vallon), **page sans date de mise à jour** ; l'annuaire Jours de Marché n'en donne qu'un jour, sans précision. Le marché de Noël (4 au 6 décembre 2026) n'est pas un marché de producteurs au quotidien.
+
+**Pourquoi rien n'est publié.** Aucune commune de l'Oise visée n'a de producteurs ou de commerce en circuit court attesté par deux sources indépendantes à jour (règles 2, 5 et 6). À Nogent, les marchés n'ont ni jour ni lieu lus à une source officielle. À Senlis, la seule source de marché est non datée et n'indique aucun produit. Un marché généraliste sans produits nommés ne se publie pas (règle 3 de `AGENT.md`). Cinq fiches groupées ne sont donc pas atteintes.
+
+**Pistes non publiées (anonymes, Oise, 60).**
+- Nogent-sur-Oise : deux marchés enregistrés (annuaire participatif) ; site de la Ville et producteurs locaux à lire ; rien de publié.
+- Senlis : marché du mercredi et du samedi (office de tourisme, non daté) ; confirmer à la mairie ou à l'office ; produits à nommer.
+- Plusieurs entrées du registre Agence Bio de l'Oise sont à nom de personne physique : doute sur une personne, écartées, ne se rouvrent pas.
+
+**Point d'arrêt.** Passe suivante : Oise encore ouverte (règle 41.c : la passe suivante ne doit pas viser la région Hauts-de-France deux fois de suite, donc elle doit viser autre chose que Nord ou Oise si cette passe a été l'Oise). Pour l'Oise, la descente reprend à Montataire (sans fiche) après lecture de la rubrique marchés du site de la Ville de Senlis, et de la liste complète du registre Agence Bio pour les communes autres que les personnes physiques. Une source de produits nommés est nécessaire avant toute fiche.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
