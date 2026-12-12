@@ -66436,3 +66436,30 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : toujours Roanne (règle 41.d). Il manque la liste des marchés publiée par la Ville ou l'agglomération (jours et lieux) et le site propre d'une des deux boutiques bio. Sans cela, descendre à Montbrison (déjà éprouvée) ou à Saint-Just-Saint-Rambert, et le dire.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 12 décembre 2026, passe de 12 h 45 (mode 2 : Loire (42) reprise, Roanne et Renaison sondées, aucune publication)
+
+**Backlog.** 0 demande « nouvelle ». Compteurs inchangés : 1 en_cours (doute sur une personne, rien publié, ne se rouvre pas), 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur, règles 41, 41.c, 93, 177 et 247.** Métropole seule. 1 311 fiches comptées sur le code postal, populations `geo.api.gouv.fr` (34 969 communes). Les trois passes du matin n'ont rien publié, donc la règle 41.c ne ferme pas la Loire. Commune visée : Roanne (35 409 habitants), toujours sans fiche. Le secteur de Renaison, qui fait partie de Roannais Agglomération, reste dans le même groupement.
+
+**Ce qui a été lu.**
+- Marchés de Roanne : toujours pas de liste officielle à jour de la Ville. Roannais Tourisme donne la place du Marché le mardi et le vendredi matin ; les guides de producteurs qui citent des fermes datent de 2024.
+- Que Choisir Ensemble, carte du circuit court : un magasin de producteurs à Renaison (route de Roanne, 42370). Horaires publiés : mercredi, jeudi et vendredi de 9 h à 12 h et de 15 h à 19 h ; samedi de 9 h à 12 h 30 ; fermé lundi, mardi et dimanche. Produits listés : fruits, légumes, viandes, produits laitiers, œufs, pains, épicerie, boissons.
+- Un document de l'agglomération daté de 2020 et une page de l'office de tourisme donnent d'autres horaires (mardi, mercredi et samedi le matin, jeudi et vendredi jusqu'à 19 h ; ou mercredi à samedi). Contradiction consignée, règle 5.
+- Registre des entreprises : l'enseigne Pré d'ici, à Renaison, est active (état A, activité 47.21Z). La règle 6 est satisfaite.
+- Aucun site officiel trouvé pour ce magasin. Que Choisir indique une page Facebook, non lue dans cette passe.
+- Registre : une société proche d'une enseigne bio de Renaison est à l'état cessé, avec zéro établissement ouvert. Écartée.
+- Image : aucune photo honnête exploitable. L'office de tourisme ne fournit qu'une photo de parapente (Lentigny), qui n'illustre ni un commerce ni un marché.
+
+**Pourquoi rien n'est publié.** Le magasin de Renaison est la piste la plus solide de la passe : enseigne active, adresse, produits et horaires publiés. Deux points la retiennent. Les horaires se contredisent entre sources, et aucune photo du lieu ni illustration honnête n'a été trouvée. Sans image la fiche ne passe pas le contrôle du build (`image_url` obligatoire). Aucune fiche n'est donc publiée ; Roanne ne rend toujours pas cinq fiches vérifiables.
+
+**Pistes non publiées (anonymes).**
+- Renaison (42, Roannais Agglomération) : magasin de producteurs, enseigne active au registre, horaires contradictoires entre sources, pas de site officiel, pas de photo. À reprendre par la page Facebook du magasin (photo du lieu, horaires publiés par le commerce lui-même).
+- Renaison (42) : une société de vente en circuit court proche, cessée au registre. Écartée, ne se rouvre pas sans élément nouveau.
+- Roanne, place du Marché : marché indiqué le mardi et le vendredi matin par l'office ; producteurs non nommés par une source officielle.
+- Roanne, boutiques bio du centre (une épicerie citée par un annuaire, rue Jean-Mermoz) : pas de site propre lu, horaires non vérifiés.
+
+**Point d'arrêt.** Passe suivante : Loire toujours ouverte, Roanne toujours visée. 1) Lire la page Facebook du magasin de Renaison : photo du lieu et horaires publiés par le commerce ; si l'image est honnête et les horaires concordent, publier la fiche sous Renaison (agglomération de Roanne). 2) Chercher la liste des marchés publiée par la Ville de Roanne. Sans cela, descendre à Montbrison (déjà éprouvée) et le dire dans le compte rendu.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
