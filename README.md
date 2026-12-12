@@ -66775,3 +66775,22 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Senlis reste la commune visée. Pour atteindre cinq fiches, il manque au moins quatre commerces vérifiés à Senlis, ou la décision de descendre à la commune suivante sans fiche.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Lint et build non relancés : aucun fichier de données ou de code n'a changé.
+
+## Passe autonome du 13 décembre 2026, passe de 00 h 45 (mode 2 : Nord (59) visé, Lambersart et Armentières sondées, aucune publication)
+
+**Secteur, règles 41, 41.c et 41.d.** Métropole seule (outre-mer écarté, règles 93 et 177). Déficit recalculé sur 1 311 fiches et la population `geo.api.gouv.fr` : Nord (59) en tête (+5,8), puis Haute-Garonne (31) et Seine-Saint-Denis (93). Le Nord est retenu : la passe précédente visait l'Oise, la règle 41.c ne bloque donc pas. Communes du 59 sans fiche, par population : Wattrelos (bloquée, voir passes précédentes), Marcq-en-Barœul (bloquée), **Lambersart** (27 090 habitants), **Armentières** (26 998).
+
+**Ce qui a été lu.**
+- Registre de l'Agence Bio, Nord (1 803 opérateurs lus, pagination par cent), filtré sur les quinze plus grandes communes sans fiche : à Lambersart et à Armentières, les seules entrées sont des grandes surfaces, des grossistes, des boulangeries sans produit local attesté, et des personnes physiques (écartées, doute sur une personne, ne se rouvrent pas).
+- Jours-de-Marché, producteurs « à Lambersart » et « à Armentières » : toutes les entrées sont à 4 km ou plus, dans d'autres communes. Aucun producteur localisé dans l'une ou l'autre commune.
+- Recherche web : la liste de Jardin de Cocagne à Lambersart est une convention réservée aux bénéficiaires d'une aide sociale, pas un point de vente ouvert ; aucun marché hebdomadaire de Lambersart n'a été attesté.
+- Carte circuit court de Que Choisir : **Ferm'Entières** (magasin de producteurs, horaires et téléphone publiés) est située à La Chapelle-d'Armentières (59930), commune distincte d'Armentières. Une seule fiche vérifiée, donc non publiée : la règle 6 demande cinq commerces groupés sur une même commune ou agglomération.
+- Le carnet des producteurs 2024 de la Métropole européenne de Lille n'a pas pu être lu : l'URL publiée renvoie une page HTML, pas le PDF.
+
+**Pourquoi rien n'est publié.** Lambersart : zéro commerce de circuit court localisé et sourcé de façon indépendante. Armentières : zéro dans la commune, un seul en commune voisine. La règle 2 et la règle 6 ne sont pas atteintes. Aucun fait n'a été forcé.
+
+**Pistes non publiées** (anonymes) : Lambersart (59), aucun commerce de circuit court localisé ; Armentières (59), aucun commerce de circuit court localisé ; une entreprise individuelle de Lambersart à nom patronymique écartée pour doute sur une personne (ne se rouvre pas) ; une fiche de magasin de producteurs à La Chapelle-d'Armentières (59), une seule vérifiée, en attente de complément.
+
+**Point d'arrêt.** Le secteur Nord est épuisé pour les communes de plus de 20 000 habitants sans fiche, à l'exception de Wattrelos et de Marcq-en-Barœul, déjà bloquées. Pour sortir de la boucle, la passe suivante peut descendre à Mons-en-Barœul, Coudekerque-Branche, Wasquehal ou Halluin (toutes sans fiche, moins de 22 000 habitants), ou accepter qu'une commune sans fiche reste hors carte tant que le registre ne la couvre pas. Ce choix de règle revient au responsable du site ; il n'a pas été tranché dans cette passe.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Lint et build non relancés : aucun fichier de données ou de code n'a changé.
