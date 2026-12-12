@@ -66181,3 +66181,33 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas viser le 59 (règle 41.c). Région suivante par déficit : Haute-Garonne (31) ou Oise (60) ; compléter Cambrai (photo de la devanture, liste de produits nommés) seulement si une source du magasin le permet.
 
 **Publication.** `data/marchands.json` : une fiche ajoutée (total 1 311) ; une image ajoutée ; code non touché. Aucune fiche retirée.
+
+## Passe autonome du 12 décembre 2026, passe de 2 h 44 (mode 2 : Bas-Rhin (67) visé, Schiltigheim instruite, aucune publication)
+
+**Backlog.** 0 demande « nouvelle ». Compteurs inchangés : 1 en_cours (doute sur une personne, rien publié, ne se rouvre pas), 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur, règles 41, 41.c, 177, 247 et 410.** Métropole seule (outre-mer écarté, règle 177), 1 311 fiches comptées sur le code postal, populations `geo.api.gouv.fr` (34 969 communes), Corse ventilée en 2A et 2B. Réserve 41.c : la passe de 1 h 44 visait le Nord (région 32), donc les Hauts-de-France sont exclus. Déjà consignés clos ou épuisés, donc sautés : Nord (59), Haute-Garonne (31), Seine-Saint-Denis (93), Oise (60, même région que le Nord), Loire (42), Yvelines (78), Hérault (34), Val-de-Marne (94), Ille-et-Vilaine (35), Calvados (14), Savoie (73), Vienne (86), Haute-Corse (2B). Premier département ouvert du classement : **Bas-Rhin (67, Grand Est), déficit ≈ 3,9**, point d'arrêt de la passe de 4 h.
+
+**Commune, règle 41.d.** Schiltigheim (67300), la plus peuplée du 67 sans fiche (Strasbourg, Haguenau, Obernai et Erstein sont déjà pourvues).
+
+**Ce qui a été lu.**
+- Site officiel de la Ville (`ville-schiltigheim.fr`, pages « Commerces et marchés » et « Marchés et paniers de produits locaux ») : marché du centre-ville, tous les jeudis de 8 h à 12 h, place de l'Hôtel-de-Ville (Alfred-Müller), déplacé parfois place de l'Église lors d'événements ; Halles du Scilt, 15 b rue Principale, marché couvert.
+- Site des Halles du Scilt (`hallesduscilt.net`) : « Halles gourmandes » du mercredi au vendredi 9 h–13 h et 16 h 30–19 h, samedi 9 h–18 h, dimanche 9 h–13 h ; téléphone 03 88 83 84 09 ; commerces permanents d'épicerie fine, fromagerie, vins, fruits et légumes, artisans invités le week-end.
+- Jeu open data « marchés de l'Eurométropole » : un marché à Schiltigheim, tous les jeudis, 7 h–12 h, place de l'Hôtel-de-Ville.
+- Jeu open data « livraison de paniers » : trois points de distribution à Schiltigheim, mais dont les données sont datées du 11 juin 2021. L'association de maraîchage qui figure dans ce jeu n'affiche aucun point à Schiltigheim sur son site actuel (horaires boutique à Koenigshoffen) : non confirmé, non publié.
+
+**Contradictions consignées (règle 5).**
+- *Horaire du marché.* Ville : 8 h–12 h le jeudi ; jeu open data : 7 h–12 h. **Tranché** : la source officielle de la Ville, avec `a_confirmer` si une fiche se publie.
+- *Jours des Halles.* Ville : « ouvertes du mardi au dimanche » ; site des Halles : du mercredi au dimanche. **Tranché** : les horaires publiés par les Halles elles-mêmes.
+
+**Pourquoi rien n'est publié.** Les deux fiches solides de Schiltigheim (marché du centre-ville, Halles du Scilt) ont leurs faits vérifiés par deux sources indépendantes, mais **aucune photo n'est utilisable**. Les mentions légales de la Ville disent que « les contenus présents sur le site sont la propriété de la Ville » et que toute reproduction est conditionnée à son accord : ses photos et celles des Halles (pied de page « ©2021 par Ville de Schiltigheim ») ne se reprennent pas (règles 231 et 246). La campagne « consommer local » de la Ville montre des commerçants nommés en portrait : écartée (personnes). Pixabay répond en 403 depuis cet environnement. Une fiche sans image ne se publie pas (`image_url` obligatoire). Cinq commerces vérifiables ne sont pas atteints : la descente vers la commune suivante n'a pas été faite.
+
+**Pistes non publiées (anonymes, Schiltigheim, 67).**
+- Marché du centre-ville (jeudi matin) : faits vérifiés, photo en attente d'une image libre ou autorisée.
+- Halles du Scilt (marché couvert) : horaires vérifiés sur le site des Halles, photo en attente de la même condition.
+- Trois points de distribution de paniers, données de 2021, non confirmés : à reprendre sur les sites des producteurs.
+- Deux paniers à nom de personne ou à prénom, et une ferme à nom patronymique : doute sur une personne, écartés, ne se rouvrent pas.
+
+**Point d'arrêt.** Passe suivante : ne pas viser le 67 deux passes de suite (règle 41.c). Reprendre le classement au premier ouvert après le Bas-Rhin : Pas-de-Calais (62), dont la descente s'était arrêtée à huit communes éprouvées sur douze (règle 247). Si une image libre et attribuable, ou une photo autorisée par la Ville, arrive, Schiltigheim est prête : marché du jeudi (8 h–12 h, `a_confirmer: true`) et Halles du Scilt (horaires des Halles). Illkirch-Graffenstaden reste la commune suivante du 67, non éprouvée cette passe.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
