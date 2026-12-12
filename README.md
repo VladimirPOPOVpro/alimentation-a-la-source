@@ -66657,3 +66657,35 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 - Wattrelos : aucune piste locale restante hors des annuaires déjà lus. **Déblocage** : rubrique marchés de la Ville, ou un producteur qui déclare une adresse à Wattrelos.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Lint et build non relancés : aucun fichier de données ou de code n'a changé.
+
+## Passe autonome du 12 décembre 2026, passe de 20 h 45 (mode 2 : Haute-Garonne (31) visée, L'Union sondée, aucune publication)
+
+**Backlog.** 0 demande « nouvelle ». Compteurs inchangés : 1 en_cours (doute sur une personne, rien publié, ne se rouvre pas), 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur, règles 41, 41.c et 41.d.** Métropole seule, 1 311 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Classement : Nord (59) 5,8 ; Haute-Garonne (31) 5,2 ; Seine-Saint-Denis (93) 4,8. Le 59 est écarté par la règle 41.c : c'est la passe de 19 h 45, qui visait déjà les Hauts-de-France. Le 31 est retenu.
+
+**Commune, règle 41.d.** Correction d'une erreur de classement des passes précédentes : L'Union (12 638 habitants) précède Saint-Gaudens (12 139) et n'avait pas été sondée. Parmi les communes plus peuplées de la Haute-Garonne, Blagnac a déjà une fiche, Colomiers, Tournefeuille, Cugnaux et Pibrac aussi, les autres ont été sondées. L'Union est donc la commune retenue.
+
+**Ce qui a été lu.**
+- Registre des entreprises : Biocoop Montredon (2 rue d'Ariane, 31240) et La Ferme des Violettes (4 chemin de la Violette, 31240) sont actifs (établissement « A »).
+- Registre de l'Agence Bio, Haute-Garonne (2 100 opérateurs lus) : les entrées de L'Union sont pour la plupart des grossistes, transformateurs, grandes surfaces ou entrées au nom de particuliers, non repris ; une marque de produits sans point de vente vérifié.
+- Biocoop Montredon : adresse confirmée (registre, OpenStreetMap, annuaires). Horaires contradictoires selon les sources (09 h 30 ou 10 h 00 pour l'ouverture, 19 h 30 pour la fermeture) : fait non publié, à confirmer sur le site du magasin.
+- La Ferme des Violettes : magasin de producteurs selon Que Choisir ; un annuaire de boulangeries le classe autrement et donne d'autres horaires. Aucun site officiel trouvé. Fait non publié.
+- Marché de L'Union : deux marchés sur un site participatif (jours-de-marche.fr), un « Halles & Marchés » sans horaires (Bottin), aucune confirmation par le site de la Mairie. Non publié.
+- Biomonde (route de Bessières) : cité par des annuaires, non retrouvé au registre des entreprises ; non publié.
+
+**Pourquoi rien n'est publié.** Deux commerces avec activité confirmée, dont un sans horaires vérifiés et un sans site officiel, et aucun marché confirmé par la Ville : cinq commerces vérifiables ne sont pas atteints (règle 41.d). Aucun fait n'a été forcé.
+
+**Contradictions.** Horaires de Biocoop Montredon (trois sources, trois versions) ; catégorie de La Ferme des Violettes (magasin de producteurs contre boulangerie). Consignées ici, non tranchées.
+
+**Fiches écartées pour doute sur une personne** : une entrée du registre Agence Bio à L'Union, au nom patronymique d'un particulier. Non reprise.
+
+**Pistes non publiées (Haute-Garonne) : lignes anonymes**
+- L'Union, magasin bio (Biocoop Montredon) : adresse et activité vérifiées, horaires contradictoires. **Déblocage** : horaires lus sur le site du magasin ou confirmés par lui.
+- L'Union, magasin de producteurs (La Ferme des Violettes) : activité vérifiée, horaires et site absents. **Déblocage** : site ou page officielle de la ferme.
+- L'Union, marchés : deux marchés relevés sur une seule source participative. **Déblocage** : page de la Mairie de L'Union ou confirmation des horaires par la Mairie.
+- L'Union, Biomonde : non vérifié au registre. **Déblocage** : numéro SIREN ou établissement actif.
+
+**Point d'arrêt.** L'Union reste la commune visée pour la passe suivante. Il faut la rubrique marchés de la Mairie de L'Union et le site de la Ferme des Violettes. Si la passe suivante ne rend pas cinq commerces vérifiables, la descente de la règle 41.d passe à Castelginest (11 271 habitants), première commune sans fiche après L'Union.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Lint et build non relancés : aucun fichier de données ou de code n'a changé.
