@@ -66575,3 +66575,28 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
 
 ---
+
+## Passe autonome du 12 décembre 2026, passe de 17 h 44 (mode 2 : Haute-Garonne (31) reprise, Fonsorbes sondée, aucune publication)
+
+**Backlog.** 0 demande « nouvelle ». Compteurs inchangés : 1 en_cours (doute sur une personne, rien publié, ne se rouvre pas), 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur, règles 41, 41.c et 41.d.** Métropole seule, 1 311 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Classement : Haute-Garonne (31) 4,0 ; Oise (60) 3,8 ; Nord (59) 3,7. Le 31 est retenu : la passe de 16 h 44 visait l'Oise, la règle 41.c n'exclut donc que la passe qui précède immédiatement.
+
+**Correction de la passe de 15 h 44.** Elle désignait Saint-Gaudens comme commune suivante sans fiche. Par population, Fonsorbes (12 954 habitants) la précède (Saint-Gaudens : 12 139). Ordre corrigé ci-dessous.
+
+**Commune, règle 41.d.** Muret (26 079), Plaisance-du-Touch, Balma, Castanet-Tolosan, Ramonville-Saint-Agne et Saint-Orens-de-Gameville ont déjà été sondées sans publication. Fonsorbes est donc la plus peuplée restante sans fiche.
+
+**Ce qui a été lu.**
+- Jours-de-marché.fr (site participatif, source secondaire) : un marché à Fonsorbes, le samedi de 8 h à 13 h. Non confirmé par la Ville : la mairie n'a pas été trouvée dans les résultats. Pas de jour ni d'horaire vérifiés.
+- Recherche web : un magasin bio à Fonsorbes (enseigne So.bio, allée de Gascogne, horaires lus sur un agrégateur). Une seule enseigne, sans page de la boutique sur le site de l'enseigne : pas de fiche (règle 2, source indépendante manquante).
+- Annuaire producteurs de jours-de-marché.fr pour Fonsorbes : les entrées lues sont situées dans d'autres communes (Pujaudran, Lacroix-Falgarde, Toulouse). Aucun producteur de Fonsorbes vérifié.
+- Vente directe : DirectFermiers31 annonce plus de 350 producteurs en Haute-Garonne. Annuaire non consulté à la fiche : pas de liste exploitable pour la commune.
+- Registre de l'Agence Bio : Fonsorbes déjà lu lors de la passe de 15 h 44 (aucune entrée).
+
+**Pourquoi rien n'est publié.** Une seule enseigne bio et un marché non confirmé par la commune ne font pas cinq commerces vérifiés (règles 2 et 6). Un marché sans horaires confirmés par la Ville ne se publie pas (règle sur les faits incertains).
+
+**Pistes non publiées.** Aucune nouvelle piste anonyme dans cette passe.
+
+**Point d'arrêt.** Pour la passe suivante, Fonsorbes reste la commune d'entrée dans le 31 (règle 41.d). Il faut : le site de la Ville de Fonsorbes (rubrique marchés, commerces) et la fiche DirectFermiers31 des producteurs situés sur la commune. Sans cela, descendre à Saint-Gaudens (12 139) en lisant le site de la Ville de Saint-Gaudens et l'office de tourisme du Comminges, et le dire dans le compte rendu.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
