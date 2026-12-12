@@ -66415,3 +66415,24 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Loire encore ouverte, et Roanne reste la commune visée (règle 41.d). Il faut d'abord la page marchés de la Ville de Roanne (liste des marchés avec jours et lieux, en quittant l'accueil) et le site propre de chacune des deux boutiques bio ; sans cela, descendre à Montbrison (déjà éprouvée) ou à Saint-Just-Saint-Rambert, et le dire. Ne pas revenir à la Seine-Saint-Denis ni aux Hauts-de-France deux passes de suite (règle 41.c).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 12 décembre 2026, passe de 11 h 44 (mode 2 : Loire (42) reprise, Roanne, aucune publication)
+
+**Backlog.** 0 demande « nouvelle ». Compteurs inchangés : 1 en_cours, 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur.** Calcul refait sur la métropole (1 311 fiches, populations `geo.api.gouv.fr`). La règle 41.c ne bloque que les passes qui ont publié une fiche ; les trois passes du matin n'ont rien publié, donc la Loire reste ouverte et Roanne reste la commune visée (point d'arrêt de la passe de 10 h 44).
+
+**Ce qui a été lu cette passe.**
+- Site de la Roannais Agglomération et de la Ville de Roanne : l'accueil ne donne pas de rubrique marchés ; la recherche interne renvoie une page absente (404). Seul l'agenda de Festi'Noël apparaît : « Marché producteurs fermiers du Roannais », rue du Coq, le 12 décembre seulement, de 7 h à 19 h. C'est un événement ponctuel, pas une fiche de commerce.
+- Recherche web sur les marchés de Roanne : les sources se contredisent sur les jours de la place du Marché (mardi et vendredi, vendredi seul, ou jeudi selon l'agenda JDS). Les guides producteurs cités datent de 2020 à 2024.
+
+**Pourquoi rien n'est publié.** Aucune fiche ne réunit une source indépendante, un horaire concordant, un registre contrôlé et une adresse géocodée. Les horaires des marchés sont contradictoires (règles 2 et 5). Le marché de rue du Coq est un événement de fête, sans horaire récurrent. Les deux boutiques bio relevées lors de la passe précédente n'ont toujours ni site propre lu ni horaires vérifiés. Cinq fiches groupées ne sont donc pas atteintes.
+
+**Pistes non publiées (anonymes, Roanne, 42).**
+- Marché de la place du Marché : jours contradictoires selon les sources (rien de publié).
+- Événement de fête rue du Coq (12 décembre) : ponctuel, hors fiche.
+- Marchés de quartier (Le Coteau, Coutouvre, Saint-Germain-Lespinasse, Lentigny) : jours annoncés par un agenda local seulement, à recouper.
+
+**Point d'arrêt.** Passe suivante : toujours Roanne (règle 41.d). Il manque la liste des marchés publiée par la Ville ou l'agglomération (jours et lieux) et le site propre d'une des deux boutiques bio. Sans cela, descendre à Montbrison (déjà éprouvée) ou à Saint-Just-Saint-Rambert, et le dire.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
