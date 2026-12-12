@@ -66539,3 +66539,39 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Haute-Garonne encore visée si la règle 41.c le permet (la passe de 14 h 45 visait l'Oise). Il faut lire le site de la Ville de Saint-Gaudens (rubrique marchés) et l'office de tourisme du Comminges ; sans cela, descendre à Fonsorbes (12 954 habitants, aucune entrée au registre) et le dire dans le compte rendu.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 12 décembre 2026, passe de 16 h 44 (mode 2 : Oise (60) reprise, Senlis instruite sur le site de l'office de tourisme, aucune publication)
+
+**Backlog.** 0 demande « nouvelle ». Compteurs inchangés : 1 en_cours (doute sur une personne, rien publié, ne se rouvre pas), 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur, règles 41, 41.c, 93 et 96.** Métropole seule (le validateur refuse l'outre-mer), 1 311 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. Haute-Garonne (31) écartée : passe de 15 h 44, règle 41.c. Oise (60) retenue, déficit ≈ 3,8.
+
+**Commune, règle 41.d.** Nogent-sur-Oise (21 907 habitants) reste sans fiche, sans jours de marché vérifiés. Descente vers **Senlis** (15 157 habitants), sans fiche.
+
+**Ce qui a été lu, et ce qui a été résolu.**
+- **Marché de Senlis : contradiction levée.** La page « Marchés locaux » de l'office de tourisme Chantilly-Senlis (source officielle) donne le marché de Senlis le **mardi et le vendredi, de 8 h à 12 h**, dans le centre : places de la Halle et Henri IV. Une autre fiche touristique concorde sur les jours (mardi et vendredi, 8 h - 12 h). L'annuaire jours-de-marche.fr donne 9 h - 13 h : la version de l'office est retenue, l'écart d'horaires est consigné ici (règle 5). Le « mercredi et samedi » lu à la passe de 14 h 45 appartient à **Chantilly** (place Omer Vallon), non à Senlis.
+- **Biocoop de Chamant** (commune voisine de Senlis, enseigne coopérative) : registre et annuaires concordants sur l'existence, le téléphone et l'adresse ; horaires divergents (fermeture à 19 h 30 ou à 20 h). Pas de fiche sans la page du magasin sur le site de l'enseigne.
+- **Boulangerie bio de Senlis** : inscrite au registre de l'Agence Bio avec vente aux particuliers ; adresse et horaires lus sur un annuaire de boulangeries, sans site de l'enseigne. Une seconde source d'horaires manque.
+- **Brasserie de Senlis** : le registre déclare la vente aux particuliers, mais aucune page de la brasserie ne donne de jours ou d'horaires de vente. Toujours une piste.
+- **Ferme de Villers-Saint-Frambourg** : le registre déclare la vente aux particuliers ; aucune trace de point de vente, d'horaires ou de site. Hors fiche.
+- Annuaire des producteurs de l'office de tourisme : les entrées de Senlis sont des artisans ou un restaurant, aucune exploitation agricole vérifiée.
+
+**Pourquoi rien n'est publié.** Une seule fiche est vérifiée, le marché de Senlis. La règle 2 et la règle 6 exigent cinq commerces vérifiables groupés sur la même commune ou agglomération : ils ne sont pas atteints. Le marché seul ne suffit pas.
+
+**Contradictions.** Jour du marché de Senlis : tranché au profit de l'office de tourisme (mardi et vendredi). Horaires du marché (8 h - 12 h contre 9 h - 13 h) : version de l'office retenue, l'autre citée. Horaires de la Biocoop de Chamant : non tranchés.
+
+**Fiches écartées pour doute sur une personne** : une entreprise individuelle inscrite au registre dans l'Oise, à Chaumont-en-Vexin (nom patronymique, non repris).
+
+**Pistes non publiées (Oise) : lignes anonymes**
+- Senlis, marché de plein vent (mardi et vendredi, 8 h - 12 h, office de tourisme) : **vérifié, prêt à publier** dès que quatre autres fiches vérifiées existent dans la même commune. Position : places de la Halle et Henri IV (Base Adresse Nationale : place de la Halle, 2,5855 ; 49,2051).
+- Chamant (agglomération de Senlis), magasin bio coopératif : existence vérifiée, horaires à confirmer. **Déblocage** : page du magasin sur le site de l'enseigne.
+- Senlis, boulangerie bio (catégorie magasin-bio) : vente aux particuliers au registre, horaires à un seul annuaire. **Déblocage** : horaires publiés par la boulangerie.
+- Senlis, brasserie bio (catégorie producteur) : vente au public non confirmée. **Déblocage** : horaires de vente publiés par la brasserie.
+- Villers-Saint-Frambourg, exploitation agricole (vente à la ferme) : aucun point de vente trouvé. **Déblocage** : fiche de l'exploitation ou du réseau Bienvenue à la Ferme.
+- Nogent-sur-Oise, marché : jours et horaires toujours introuvables dans les sources lues. **Déblocage** : page de la Ville de Nogent-sur-Oise.
+
+**Point d'arrêt.** Senlis reste la commune visée. Il manque quatre commerces vérifiés, ou la décision de la Ville sur des horaires qu'aucune source ne donne. Pour la passe suivante, la liste de Senlis est prête : marché publiable, Biocoop de Chamant et boulangerie à confirmer sur le site de chaque enseigne.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
+
+---
