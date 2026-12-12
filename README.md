@@ -66628,3 +66628,32 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Wattrelos reste la commune visée pour la passe suivante. Il faut la rubrique marchés de la Ville et les producteurs du réseau Bienvenue à la Ferme ou de l'AMAP de la Métropole lilloise. Sans cela, descendre à Marcq-en-Barœul (sites des commerces et de la Ville).
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Lint et build non relancés : aucun fichier de données ou de code n'a changé.
+
+## Passe autonome du 12 décembre 2026, passe de 19 h 45 (mode 2 : Nord (59) repris, Wattrelos et Marcq-en-Barœul sondées, aucune publication)
+
+**Backlog.** 0 demande « nouvelle ». Compteurs inchangés : 1 en_cours (doute sur une personne, rien publié, ne se rouvre pas), 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur.** Nord (59) repris, comme à la passe de 18 h 44 ; le déficit calculé reste le plus fort (règle 41.c). Commune : Wattrelos (40 847 habitants), toujours sans fiche, puis Marcq-en-Barœul (40 184), puisque la règle 41.d demande de descendre quand la commune ne rend pas cinq commerces vérifiables.
+
+**Ce qui a été lu cette passe.**
+- Site de la Ville de Wattrelos : accessible, mais aucune rubrique marchés ni commerces ; seul un article sur un marché de Noël couvert.
+- Jours-de-Marché, Wattrelos : aucun producteur localisé dans la commune ; les entrées listées se trouvent à Wambrechies, Lille, Sainghin-en-Weppes, Flines-lez-Raches et ailleurs. Trois marchés annoncés, sans adresse ni jour.
+- Jours-de-Marché, Marcq-en-Barœul : deux marchés, place Doumer (samedi, 13 h à 18 h) et place du Général-de-Gaulle (vendredi, 9 h à 13 h). Source unique : aucune confirmation par le site de la Ville, dont la page d'accueil n'a pas répondu pendant cette passe (magazine municipal lu en PDF, sans texte exploitable).
+- Petit Futé : une enseigne de fruits et légumes à Marcq-en-Barœul (« Au Maraîcher de Marcq »), sans horaires ni contact vérifiés et sans trace au registre des entreprises sous ce nom.
+- Registre des entreprises : pas d'établissement ouvert identifiable sous le nom retenu ; une entrée individuelle de Marcq-en-Barœul, dont le nom est patronymique, n'est pas reprise.
+- Carnet des producteurs de la Métropole : le PDF n'a pas pu être obtenu (le lien renvoie une page HTML).
+
+**Pourquoi rien n'est publié.** Wattrelos : zéro commerce localisé et sourcé de façon indépendante. Marcq-en-Barœul : deux marchés à source unique et une enseigne sans vérification d'activité, soit moins de cinq fiches vérifiables (règles 2 et 6). Aucun fait n'a été forcé.
+
+**Descente de commune (règle 41.d).** Non effectuée cette passe : les deux communes restantes n'ont donné aucune fiche vérifiable, et une descente à la suivante exige un nouveau jeu de sources. Elle reste la prochaine étape.
+
+**Contradictions.** Aucune relevée.
+
+**Fiches écartées pour doute sur une personne** : une entrée individuelle au registre à Marcq-en-Barœul (nom patronymique, non repris). Rien ne se rouvre.
+
+**Pistes non publiées (Nord) : lignes anonymes**
+- Marcq-en-Barœul, marchés place Doumer (samedi) et place du Général-de-Gaulle (vendredi) : deux marchés relevés sur une seule source agrégée. **Déblocage** : confirmation par la Ville ou par les horaires publiés sur le site de la commune.
+- Marcq-en-Barœul, commerce de fruits et légumes (« Au Maraîcher de Marcq ») : vu sur Petit Futé seulement. **Déblocage** : preuve d'activité au registre et une seconde source.
+- Wattrelos : aucune piste locale restante hors des annuaires déjà lus. **Déblocage** : rubrique marchés de la Ville, ou un producteur qui déclare une adresse à Wattrelos.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Lint et build non relancés : aucun fichier de données ou de code n'a changé.
