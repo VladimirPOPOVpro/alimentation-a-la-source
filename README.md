@@ -66334,3 +66334,29 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : chercher une source officielle de producteurs à Wattrelos (carnet des producteurs de la Métropole européenne de Lille, à lire si un outil PDF est disponible, ou une page de la Ville qui nomme des producteurs). Sans cela, descendre à Marcq-en-Barœul (40 184 habitants, 0 fiche, rubrique marchés de la Ville à lire), puis Maubeuge. Ne pas revenir à Haute-Garonne avant que le Nord ait rendu cinq fiches ou été déclaré épuisé.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 12 décembre 2026, passe de 7 h 45 (mode 2 : Loire (42) visée, Roanne sondée, aucune publication)
+
+**Backlog.** 0 demande « nouvelle ». Compteurs inchangés : 1 en_cours (doute sur une personne, rien publié, ne se rouvre pas), 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur, règles 41 et 41.c.** Métropole seule (outre-mer écarté, règles 93 et 177). 1 311 fiches comptées sur le code postal, populations `geo.api.gouv.fr` (34 969 communes). Réserve 41.c : la passe de la nuit visait le Nord (59), donc le Nord est écarté. La Haute-Garonne (31) est close depuis la passe de 19 h 45 du 11 décembre (règle 247). Déficit en tête après ces exclusions : **Loire (42)**, environ 3,7, avec 11 fiches publiées.
+
+**Commune, règle 41.d.** Saint-Étienne (cinq fiches) et Saint-Chamond (une fiche) ont déjà des fiches. La plus peuplée sans fiche est **Roanne** (35 409 habitants), comme le prévoyait le point d'arrêt de la passe de 17 h 44.
+
+**Ce qui a été lu.**
+- Site de Roannais Agglomération, agenda : un seul événement pour le 12 décembre (marché de producteurs fermiers et artisans, rue du Coq, dans le cadre de Festi'Noël), sans liste de producteurs ni de point de vente pérenne. Non retenu.
+- Site de la Ville de Roanne : page d'accueil seulement. Aucune rubrique « marchés » ni liste de commerces n'a pu être atteinte depuis les liens de la page d'accueil.
+- Registre Agence Bio, Loire : 600 opérateurs lus sur 1 414, dont les pages qui concernent Roanne. Une dizaine d'adresses, pour l'essentiel sièges sociaux, grossistes ou entreprises sans vente au public. Deux enseignes de détail en ressortent : une franchise bio et une épicerie. Aucune n'a été vérifiée sur son propre site dans cette passe.
+- Agrégateurs de marchés (jours-de-marche.fr, Loiret Tourisme, Roannais Tourisme) : huit marchés pour Roanne, avec des jours qui divergent (mardi et vendredi pour l'un, vendredi seul pour un autre, dimanche et mercredi pour d'autres). Ces sources sont participatives et ne nomment aucun producteur.
+- Que Choisir, carte du circuit court : une boutique de producteurs à Renaison (42370, même agglomération), dont les horaires divergent selon les sources et dont aucun site officiel n'a été trouvé.
+
+**Pourquoi rien n'est publié.** Aucune fiche ne réunit une source officielle, un point de vente vérifié, des horaires concordants et des produits nommés par une source attestée. Les marchés de Roanne ne nomment aucun producteur, et leurs jours ne concordent pas entre agrégateurs : publier un marché sur ces bases reviendrait à inventer les produits et les horaires (règle 3 de `AGENT.md`). La boutique de Renaison n'a pas de site officiel et ses horaires se contredisent : le fait est écarté, la fiche n'est pas publiée. Les exploitants nommés par les annuaires sont des particuliers : rien n'en est repris (règle sur les personnes).
+
+**Pistes non publiées.**
+- Roanne (42), enseigne de franchise bio au registre, site et horaires non vérifiés dans cette passe.
+- Roanne (42), épicerie au registre, sans source web vérifiée dans cette passe.
+- Renaison (42, même agglomération), boutique de producteurs : enseigne attestée par deux annuaires, horaires contradictoires, pas de site officiel, exploitants particuliers : non publiée.
+
+**Point d'arrêt.** Passe suivante : reprendre Roanne en ouvrant la page des marchés et la liste des commerces du site de la Ville, puis le site de la franchise bio et celui de l'épicerie pour leurs horaires et leurs produits. Si cinq fiches vérifiables n'en sortent pas, descendre à Montbrison (déjà éprouvée) et le dire dans le compte rendu. Les communes de la Loire ne se rouvrent qu'avec un déblocage nommé.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
