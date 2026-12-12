@@ -66384,3 +66384,34 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Oise encore ouverte (règle 41.c : la passe suivante ne doit pas viser la région Hauts-de-France deux fois de suite, donc elle doit viser autre chose que Nord ou Oise si cette passe a été l'Oise). Pour l'Oise, la descente reprend à Montataire (sans fiche) après lecture de la rubrique marchés du site de la Ville de Senlis, et de la liste complète du registre Agence Bio pour les communes autres que les personnes physiques. Une source de produits nommés est nécessaire avant toute fiche.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 12 décembre 2026, passe de 10 h 44 (mode 2 : Loire (42) visée, Roanne reprise, aucune publication)
+
+**Backlog.** 0 demande « nouvelle ». Compteurs inchangés : 1 en_cours (doute sur une personne, rien publié, ne se rouvre pas), 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur, règles 41, 41.c et 247.** Métropole seule (outre-mer écarté, règles 93, 177 et 224). 1 311 fiches comptées sur le code postal, populations `geo.api.gouv.fr` (34 969 communes). Réserve 41.c : la passe de 10 h 45 visait l'Oise (Hauts-de-France), donc les Hauts-de-France sont écartés (Nord, Oise, Pas-de-Calais, Somme, Aisne). Départements clos ou épuisés dans les notes écartés : Seine-Saint-Denis (93, descente close, règle 247), Haute-Garonne (31), Nord (59). **Premier département ouvert hors région exclue : Loire (42, Auvergne-Rhône-Alpes, déficit ≈ 4,2)**, 11 fiches publiées. La passe de 7 h 45 l'avait visée et avait laissé Roanne en point d'arrêt : la réserve 41.c ne joue pas, la passe précédente étant l'Oise.
+
+**Commune, règle 41.d.** Roanne (35 409 habitants) est la plus peuplée de la Loire sans aucune fiche (Saint-Étienne et Saint-Chamond en ont déjà). Commune reprise, comme prévu au point d'arrêt de 7 h 45.
+
+**Ce qui a été lu.**
+- Site de la Ville de Roanne (roanne.fr) : page d'accueil seulement, sans rubrique marchés ni liste de commerces accessible depuis les liens lus.
+- Roannais Tourisme, fiche « Place du Marché » : marchés du mardi et du vendredi matin.
+- Roannais Tourisme, page « Marchés locaux » : rubrique d'agenda, sans jour ni producteur nommé pour Roanne dans l'extrait lu.
+- Roannais Tourisme, page « Producteurs du terroir » : annuaire de producteurs par personne ; les noms d'exploitants ne sont pas repris (règle sur les personnes). Les enseignes qui y figurent n'ont pas été recoupées une à une.
+- Loire Tourisme, fiches de marché : Place du Marché (mardi et vendredi, 8 h–12 h 30), Place Georges-Clemenceau (mercredi et dimanche, 8 h–12 h), marché des producteurs fermiers de la rue du Coq (samedi 9 h–19 h, fiche datée de décembre 2025, probablement périmée).
+- Jours-de-marché.fr : huit marchés enregistrés à Roanne, sans producteurs nommés.
+- Justacoté (alimentation bio à Roanne) : deux boutiques, sans site propre lu ni horaires vérifiés.
+- Que Choisir, carte du circuit court : une boutique de producteurs à Renaison (même agglomération), déjà consignée dans la passe de 7 h 45.
+
+**Pourquoi rien n'est publié.** Les marchés de Roanne ont des jours contradictoires entre sources : le vendredi seul pour certaines, le mardi et le vendredi pour d'autres, le samedi pour un document de producteurs (CoPler, printemps 2024). Aucune fiche de marché ne peut donc porter des horaires concordants (règle 2 et 5). Aucune photo n'a été recherchée sur les pages de l'office sans personne reconnaissable ni attribution imposée. Les deux boutiques bio n'ont ni site propre lu ni horaires vérifiés (règle 6). Cinq fiches groupées ne sont donc pas atteintes.
+
+**Pistes non publiées (anonymes, Roanne, 42).**
+- Marché de la Place du Marché : jours contradictoires (mardi et vendredi, ou vendredi seul) selon les sources ; photo de l'office à trouver ; produits non nommés.
+- Marché de la Place Georges-Clemenceau : mercredi et dimanche matin, source Loire Tourisme seule ; à confirmer par la Ville.
+- Marché des producteurs fermiers de la rue du Coq : fiche datée de décembre 2025, probablement périmée.
+- Deux boutiques bio du centre, sans site propre ni horaires vérifiés.
+- Une enseigne bio et une épicerie de Roanne, citées par un registre de l'Agence Bio, sans source web lue dans cette passe.
+
+**Point d'arrêt.** Passe suivante : Loire encore ouverte, et Roanne reste la commune visée (règle 41.d). Il faut d'abord la page marchés de la Ville de Roanne (liste des marchés avec jours et lieux, en quittant l'accueil) et le site propre de chacune des deux boutiques bio ; sans cela, descendre à Montbrison (déjà éprouvée) ou à Saint-Just-Saint-Rambert, et le dire. Ne pas revenir à la Seine-Saint-Denis ni aux Hauts-de-France deux passes de suite (règle 41.c).
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
