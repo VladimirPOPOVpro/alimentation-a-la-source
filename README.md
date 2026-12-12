@@ -66146,3 +66146,38 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : ne pas viser le 31 deux passes de suite (règle 41.c) ; reprendre Saint-Orens-de-Gameville seulement si le site de la commune redevient joignable. La catégorie « boulangerie » n'existe pas dans `lib/types.ts` : toute fiche de ce type demande une décision de code, hors périmètre de cette passe.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 310 fiches. Aucune fiche publiée, aucune retirée.
+
+## Passe autonome du 12 décembre 2026, passe de 1 h 44 (mode 2 : Nord (59) repris, Cambrai instruite, une fiche publiée)
+
+**Backlog.** 0 demande « nouvelle ». Compteurs inchangés : 1 en_cours (doute sur une personne, rien publié, ne se rouvre pas), 6 intégrées, 6 refusées. Aucun email à envoyer.
+
+**Secteur, règles 41, 41.c et 177.** Métropole seule (outre-mer écarté, règle 177), 1 310 fiches comptées sur le code postal, populations `geo.api.gouv.fr`. La passe de 00 h 44 visait la Haute-Garonne (31, région 76) : le Nord (région 32) est permis. Déficit en tête : Nord (59), 4,7, devant Haute-Garonne (31) 4,0 et Oise (60) 3,8. Corse comptée sous 2A et 2B, comme le veut la règle 41.
+
+**Commune, règle 41.d.** Communes du 59 sans fiche, par population : Wattrelos (40 847), Marcq-en-Barœul (40 184), Cambrai (31 134). Wattrelos et Marcq-en-Barœul restent bloquées (aucun produit attesté, pas de photo utilisable), comme dans les passes du 11 décembre. **Retenue : Cambrai.**
+
+**Ce qui a été lu cette passe.**
+- Registre Agence Bio du 59, pages 13 à 18 (606 opérateurs restants) : une seule entrée de vente aux particuliers à Cambrai, celle de l'enseigne Biocoop ; les autres entrées sont des grossistes, logisticiens ou des entreprises à nom patronymique d'exploitant (écartées, non nommées).
+- Site officiel du magasin (`biocoop-vitavie.fr`, HTTP 200, copyright 2026) : horaires, adresse, téléphone, coordonnées GPS, services (boulangerie, fromagerie, Click & Collect, commande en ligne), page « producteurs locaux » (28 producteurs, par catégories : apiculteur, boulanger et pâtissier, brasseur, céréalier et meunier, éleveur). Son `robots.txt` n'exclut ni CCBot ni Bytespider : la règle 149 ne bloque pas la lecture.
+- Registre des entreprises : société active, établissement ouvert, même SIRET que la fiche de l'annuaire ; coordonnées du registre à une cinquantaine de mètres de celles du site.
+- Annuaires (Pages Jaunes, Bottin, Mappy) : adresse et téléphone concordants.
+
+**Contradictions consignées (règle 5).**
+- *Horaires.* Le site du magasin donne lundi 14 h 30–19 h, mardi à jeudi 9 h 30–12 h 30 et 14 h 30–19 h, vendredi et samedi 9 h 30–19 h, dimanche fermé. Pages Jaunes concorde. Un annuaire de marques donne le lundi matin ouvert, un autre le jeudi et le vendredi à partir de 8 h 30 ou 15 h, un troisième 9 h–20 h tous les jours. **Tranché** : l'horaire publié par le magasin lui-même l'emporte sur les annuaires, comme pour les autres fiches Biocoop du dépôt.
+- *Coordonnées.* La Base Adresse Nationale donne « 8 rue Gauthier » à [3,243828 ; 50,167612] (score 0,976), à environ 1,9 km du point que publient le magasin et le registre ([3,25971 ; 50,161035]). **Tranché** : le point du magasin, confirmé par le registre, est retenu ; la BAN interpole le numéro sur la rue et ne connaît pas le centre commercial. Pour la fiche, `lat`/`lon` = point du magasin.
+- *Enseigne.* L'annuaire de l'Agence Bio écrit « Vitavie » comme exploitant ; le site porte « Biocoop Vitavie ». Aucune incohérence de fait : c'est le nom de la société qui exploite le magasin sous l'enseigne, et il est repris tel quel.
+
+**Fiche publiée : Biocoop Vitavie (Cambrai, 59400)**, catégorie `magasin-bio`, piliers alimentation, environnement, économie, `a_confirmer: true`.
+- Adresse : centre commercial Martin Martine, rue Gauthier, 59400 Cambrai ; téléphone du magasin, publié par lui pour sa clientèle.
+- Site : `biocoop-vitavie.fr` (site du magasin, ouvert et à jour).
+- Produits : 6 catégories de producteurs référencés et 1 service. `a_confirmer` reste à `true` : les produits sont attestés par des **catégories** du site, pas par une liste de produits nommée, et la provenance locale de chaque producteur n'est pas vérifiée (la page en compte 28 dont certains sont loin de Cambrai).
+- Image : `public/images/marchands/biocoop-vitavie-cambrai.jpg`, visuel officiel du site (bandeau « Commande en ligne », 800 × 800), **pas une photo du lieu** ; aucune personne reconnaissable. Une photo de la devanture serait préférable à la prochaine passe.
+- Description : deux phrases, factuelles.
+- Nom du responsable du magasin présent sur le site : **non publié** (règle absolue sur les personnes).
+
+**Pistes non publiées.** Cambrai, deux autres entrées non retenues : une entreprise de vente aux particuliers à nom patronymique d'exploitant (écartée, ne se rouvre pas) ; un producteur maraîcher à nom patronymique, qui n'a pas été instruit au-delà du registre (doute sur une personne, ne se rouvre pas). Wattrelos (59), trois ou quatre marchés municipaux, produits non attestés (inchangé).
+
+**Cinq fiches non atteintes.** La commune n'a pas rendu cinq commerces vérifiables : une seule fiche à Cambrai cette passe. La descente vers Marcq-en-Barœul n'a pas été faite.
+
+**Point d'arrêt.** Passe suivante : ne pas viser le 59 (règle 41.c). Région suivante par déficit : Haute-Garonne (31) ou Oise (60) ; compléter Cambrai (photo de la devanture, liste de produits nommés) seulement si une source du magasin le permet.
+
+**Publication.** `data/marchands.json` : une fiche ajoutée (total 1 311) ; une image ajoutée ; code non touché. Aucune fiche retirée.

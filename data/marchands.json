@@ -34555,5 +34555,34 @@
     "site_web": "https://www.biocoop-levertdeterre.fr/",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Biocoop+Le+Vert+de+Terre+186+rue+Alexandre+Berard+Amberieu-en-Bugey",
     "image_url": "/images/marchands/biocoop-le-vert-de-terre-amberieu-en-bugey.jpg"
+  },
+  {
+    "slug": "biocoop-vitavie-cambrai",
+    "nom": "Biocoop Vitavie",
+    "categorie": "magasin-bio",
+    "piliers": [
+      "alimentation",
+      "environnement",
+      "economie"
+    ],
+    "lat": 50.161035,
+    "lon": 3.25971,
+    "adresse": "Centre commercial Martin Martine, rue Gauthier, 59400 Cambrai",
+    "horaires": "Lundi de 14h30 à 19h. Mardi à jeudi de 9h30 à 12h30 et de 14h30 à 19h. Vendredi et samedi de 9h30 à 19h. Fermé le dimanche. Les 24 et 31 décembre 2026 : 9h30-12h30 et 14h30-17h.",
+    "produits": [
+      "Miel de producteurs apiculteurs référencés par le magasin",
+      "Pain et pâtisseries de la boulangerie du magasin",
+      "Fromages de la fromagerie du magasin",
+      "Bières de brasseurs référencés par le magasin",
+      "Farines de céréaliers et meuniers référencés par le magasin",
+      "Produits d’éleveurs référencés par le magasin",
+      "Commande en ligne avec retrait Click & Collect, drive et livraison"
+    ],
+    "description": "Magasin du réseau coopératif Biocoop, installé au centre commercial Martin Martine. Son site présente une liste de producteurs (apiculteurs, boulangers et pâtissiers, brasseurs, céréaliers et meuniers, éleveurs), une boulangerie, une fromagerie et un service de commande en ligne avec drive et livraison.",
+    "telephone": "03 27 74 89 07",
+    "site_web": "https://www.biocoop-vitavie.fr/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Biocoop+Vitavie+Centre+Commercial+Martin+Martine+rue+Gauthier+59400+Cambrai",
+    "image_url": "/images/marchands/biocoop-vitavie-cambrai.jpg",
+    "a_confirmer": true
   }
 ]
