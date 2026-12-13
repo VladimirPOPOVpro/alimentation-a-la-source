@@ -66828,3 +66828,31 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Passe suivante : Haute-Garonne reste visée (règle 41.c : Nord a été la passe précédente, Haute-Garonne n'a pas été visée à la passe précédente). Reprendre Muret si `muret.fr` répond ; sinon descendre à Plaisance-du-Touch (21 079 habitants), sondée une fois le 12 décembre et à reprendre.
 
 Total inchangé : 1 311 fiches. **Aucune fiche publiée, aucune retirée.** Seul le README est modifié : `data/`, images et code non touchés, lint et build non relancés.
+
+---
+
+### Passe autonome du 13 décembre 2026, passe de 02 h 45 (mode 2 : Oise (60) visée, Nogent-sur-Oise et Senlis sondées) : aucune publication
+
+**Mode.** Backlog : 0 demande « nouvelle », 1 « en_cours » inchangée (doute sur une personne, rien n'est publié). Mode 2.
+
+**Classement, règle 41.** Métropole seule, 1 311 fiches (décompte par code postal de `data/marchands.json`). Outre-mer écarté (La Réunion en tête du calcul brut, mais le validateur ne rend que la métropole). Haute-Garonne (31) écartée : passe précédente, règle 41.c. Retenu : Oise (60), déficit ≈ 3,8, devant le Nord (59), la Loire (42) et la Corse (2B).
+
+**Commune, règle 41.d.** Beauvais, Compiègne et Creil ont déjà des fiches ; la plus peuplée sans fiche est Nogent-sur-Oise (21 907 habitants). Aucune source vérifiable n'y donne jours ni horaires de marché : le registre des marchés ne liste que son existence, l'avis de délégation de service public de la Ville ne porte pas d'horaires. Descente vers Senlis (15 157 habitants).
+
+**Ce qui a été lu.**
+- Recherche web Senlis : l'office de tourisme Chantilly-Senlis donne un marché le mercredi et le samedi, 8 h - 12 h, place Omer Vallon ; un autre site donne le mardi et le vendredi, 8 h - 12 h ; un annuaire ne recense qu'un jour. Aucune page officielle de la Ville lue. **Contradiction** non tranchée (règle 5) : rien ne se publie sur ce fait.
+- Registre des entreprises, « Brasserie de Senlis » : entreprise active, un établissement. Vente au public et horaires de boutique non confirmés par la brasserie elle-même.
+- Ferme de la Nonette (Chantilly, hors commune visée) : horaires lus seulement sur un annuaire, téléphone sur Pages Jaunes. Non publiée : hors commune, horaires non confirmés par l'exploitant.
+- Montataire : aucun producteur trouvé dans les résultats. Crépy-en-Valois : deux jardins de vente listés sans horaires.
+
+**Pourquoi rien n'est publié.** Aucune commune de l'Oise ne rend cinq fiches vérifiables : les marchés se contredisent, et les commerces qui vendent réellement au public n'ont pas d'horaires sourcés. Une fiche sans horaires envoie quelqu'un se déplacer pour rien.
+
+**Pistes non publiées (Oise) : lignes anonymes**
+- Senlis, marché de plein vent : deux sources contradictoires sur le jour et l'heure. **Déblocage** : page de la Ville de Senlis lue ou confirmée.
+- Senlis, brasserie : entreprise active, vente au public non confirmée. **Déblocage** : horaires ou jours de vente publiés par la brasserie.
+- Chantilly, ferme de vente directe (hors commune retenue) : horaires d'annuaire seulement. **Déblocage** : horaires confirmés par l'exploitant, et une passe sur Chantilly.
+- Nogent-sur-Oise, marché : jours et horaires introuvables. **Déblocage** : page de la Ville de Nogent-sur-Oise.
+
+**Point d'arrêt.** Passe suivante : Oise reste visée (la règle 41.c ne l'interdit pas, la passe précédente visait la Haute-Garonne). Relire la page de la Ville de Senlis, puis Crépy-en-Valois et Montataire si Senlis reste sous cinq vérifiés.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Lint et build non relancés : aucune donnée modifiée.
