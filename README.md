@@ -67070,3 +67070,34 @@ Total inchangé : 1 311 fiches. **Aucune fiche publiée, aucune retirée.** Seul
 **Pourquoi rien n'est publié.** Moins de cinq fiches vérifiables dans la commune (règle 41.d) : les trois marchés ne sont pas encore recoupés, les deux magasins ne passent pas le point 2. Point d'arrêt : passe suivante, lire l'office de tourisme de l'intercommunalité pour les marchés et retrouver la fiche propre du magasin bio ; si la commune ne rend pas cinq fiches, descendre à Ramonville-Saint-Agne (15 158), dont le registre ne donne qu'une entrée au nom d'une personne, écartée.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
+
+### Passe autonome du 13 décembre 2026 (mode 2 : Nord (59) visé, Hem et Haubourdin sondées, aucune publication)
+
+**Mode.** Backlog : 0 demande « nouvelle », 1 « en_cours » inchangée (doute sur une personne, rien n'est publié). Mode 2.
+
+**Secteur, règle 41.c.** Métropole seule, 1 311 fiches. La passe de 11 h 45 visait la Haute-Garonne (31), donc il est écarté ; le Nord (59, 46 fiches, déficit en tête hors 31) est retenu.
+
+**Commune, règle 41.d.** Communes du Nord sans fiche, par population : Mons-en-Barœul (sondée, ci-dessous), puis Hem et Wambrechies, Haubourdin, Maubeuge.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, Nord, pagination complète (1 806 opérateurs, dix-neuf pages de cent) : Mons-en-Barœul ne compte aucune entrée de vente directe, seulement des préparateurs ou grossistes et des entrées au nom d'une personne (écartées, non reproduites). Hem, Wambrechies, Haubourdin et Maubeuge comptent quelques entrées de vente au particulier : trois ou quatre lieux à sourcer.
+- Recherche web sur Hem : Biocoop Hem (réseau coopératif, horaires contradictoires entre deux sources, écarté faute d'horaires concordants) ; une ferme-boutique (La Maison des Pâtures) dont les horaires ne sont publiés que par téléphone ; un marché unique mentionné par un annuaire participatif, sans jour ni horaires ; aucune source propre pour le magasin de producteurs « Terraterre » inscrit au registre.
+- Recherche web sur Haubourdin : rien de sourcé pour « Terra Verde » ni pour « Bioweppes » ; deux enseignes de grande distribution bio hors sujet.
+- Recherche web sur Maubeuge : aucune trace d'un commerce « Au Jardin des Sarts » ; la seule occurrence est un ouvrage militaire.
+
+**Pourquoi rien n'est publié.** Aucune commune sondée ne rend cinq fiches vérifiables : pas de source propre pour les lieux de vente du registre, horaires de marché non sourcés. Aucun fait n'a été forcé.
+
+**Contradictions.** Biocoop Hem : deux sources donnent des horaires différents. Consigné, non publié.
+
+**Fiches écartées pour doute sur une personne.** Plusieurs entrées du registre Agence Bio dans Hem, Haubourdin et Wambrechies sont au nom d'un particulier : non reproduites, ces pistes ne se rouvrent pas.
+
+**Pistes non publiées (Nord) : lignes anonymes**
+- Hem, magasin de producteurs inscrit au registre : pas de site ni de page propre lisible. **Déblocage** : site du commerce ou fiche de la Ville.
+- Hem, ferme-boutique : horaires seulement par téléphone. **Déblocage** : horaires publiés par le commerce lui-même.
+- Hem, marché unique : jour et horaires non sourcés. **Déblocage** : page marchés de la Ville lue.
+- Haubourdin, deux lieux de vente au registre : aucune source propre. **Déblocage** : site ou page de la Ville.
+- Maubeuge, lieu de vente au registre : aucune trace web. **Déblocage** : adresse et source propre.
+
+**Point d'arrêt.** Le Nord reste en tête, mais les communes de plus de dix mille habitants sans fiche ne fournissent pas cinq fiches vérifiables. Passe suivante : ne pas revenir sur le Nord avant la Haute-Garonne (31) ; si le 59 reste en tête, reprendre Wambrechies (registre : sept entrées de vente) par ses pages propres.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Lint et build non relancés : aucune donnée modifiée.
