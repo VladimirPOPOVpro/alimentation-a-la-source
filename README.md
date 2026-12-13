@@ -66856,3 +66856,34 @@ Total inchangé : 1 311 fiches. **Aucune fiche publiée, aucune retirée.** Seul
 **Point d'arrêt.** Passe suivante : Oise reste visée (la règle 41.c ne l'interdit pas, la passe précédente visait la Haute-Garonne). Relire la page de la Ville de Senlis, puis Crépy-en-Valois et Montataire si Senlis reste sous cinq vérifiés.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Lint et build non relancés : aucune donnée modifiée.
+
+### Passe autonome du 13 décembre 2026, passe de 03 h 44 (mode 2 : Nord (59) visé, métropole lilloise sondée, aucune publication)
+
+**Mode.** Backlog : 0 demande « nouvelle », 1 « en_cours » inchangée (doute sur une personne, rien n'est publié). Mode 2.
+
+**Classement, règle 41.** Métropole seule, 1 311 fiches (décompte par code postal de `data/marchands.json`), population `geo.api.gouv.fr`. Tête du classement : Nord (59, déficit ≈ 5,8), Haute-Garonne (31, ≈ 5,2), Seine-Saint-Denis (93, ≈ 4,8), Oise (60, ≈ 4,4). L'Oise est écartée : passe précédente (règle 41.c). Retenu : Nord (59), reprise après une passe sur l'Oise.
+
+**Commune, règle 41.d.** Wattrelos (40 847 habitants) et Marcq-en-Barœul (40 184 habitants) sont les plus peuplées sans fiche. Wattrelos a été sondée à plusieurs passes sans source de marché ni de producteur exploitable ; Marcq-en-Barœul n'a pas rendu de source vérifiable. Le groupement se fait donc sur l'agglomération lilloise (Wasquehal, Ronchin, Marcq-en-Barœul, Lambersart, Haubourdin, La Madeleine, Mons-en-Barœul) : une seule agglomération, comme la règle l'exige.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, Nord : 400 opérateurs lus sur 1 806 (quatre pages de cent). Filtre sur les communes de l'agglomération : des chaînes de grande surface, des grossistes, des boulangeries et quelques structures de vente. Plusieurs entrées portent le nom d'une personne en raison sociale : écartées, non reproduites.
+- Bio C'Bon de Wasquehal : répertoire SIRENE de l'INSEE, établissement fermé depuis décembre 2023. Écarté (commerce fermé). Les autres Bio C'Bon (Lille) ont des horaires publiés par des annuaires mais ne sont pas dans la commune visée.
+- Ferme de vente directe de Ronchin / Villeneuve-d'Ascq : site déclaré au registre, injoignable depuis cet environnement à cette passe (aucune page lue).
+- Bioweppes (Haubourdin) : aucun résultat de recherche ; enseigne non trouvée.
+- Coeur Primeur (La Chapelle-d'Armentières) : une seule fiche d'annuaire, horaires incomplets (seul le mardi). Non vérifiée, non publiée.
+
+**Pourquoi rien n'est publié.** Aucune commune ni agglomération du Nord ne rend cinq fiches vérifiables ce soir : les registres listent des grandes surfaces, les annuaires ne donnent pas d'horaires complets, et les sites des producteurs ne répondent pas. Une fiche sans horaires ni source d'exploitant enverrait quelqu'un se déplacer pour rien.
+
+**Contradictions** : aucune tranchée ce soir.
+
+**Fiches écartées pour doute sur une personne** : deux entrées du registre Agence Bio (points de vente dont la raison sociale est un nom de personne) — non reproduites, la piste ne se rouvre pas.
+
+**Pistes non publiées (Nord, métropole lilloise) : lignes anonymes**
+- Ferme de vente directe, Ronchin / Villeneuve-d'Ascq : site du producteur injoignable. **Déblocage** : site lu à une passe où il répond, horaires confirmés par l'exploitant.
+- Coeur Primeur, La Chapelle-d'Armentières (magasin spécialisé fruits et légumes) : horaires incomplets. **Déblocage** : horaires complets sur une source indépendante.
+- Bioweppes, Haubourdin : aucune trace. **Déblocage** : existence attestée par une source officielle.
+- Wattrelos, marché et producteurs : aucune page de la Ville lue. **Déblocage** : page marchés de la Ville de Wattrelos.
+
+**Point d'arrêt.** Passe suivante : Haute-Garonne (31) en tête après le Nord (règle 41.c : le Nord vient d'être visé). Reprendre Muret si `muret.fr` répond ; sinon Balma après confirmation du jour de marché.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Lint et build non relancés : aucune donnée modifiée.
