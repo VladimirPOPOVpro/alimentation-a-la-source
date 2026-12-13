@@ -67049,3 +67049,24 @@ Total inchangé : 1 311 fiches. **Aucune fiche publiée, aucune retirée.** Seul
 **Senlis, sources lues.** Une recherche sur les marchés et producteurs locaux ne rend aucune source récente et fiable pour un marché hebdomadaire de producteurs : une fiche de référence donne un jour sans le nommer, une autre donne mardi et vendredi de 8 h à 12 h sans date, et le Parc Oise – Pays de France ne cite pas Senlis. Seul événement daté trouvé : un marché de Noël au Espace Saint-Pierre, du 4 au 6 décembre 2026, qui est ponctuel et déjà passé à la date de cette passe. Aucune fiche n'est vérifiable.
 
 **Pourquoi rien n'est publié.** Aucune fiche de l'Oise ne passe la vérification complète du point 2 (registre, source indépendante, géocodage, site ouvert). Pas de piste nouvelle à consigner. Point d'arrêt : reprendre l'Oise quand la Ville de Senlis publie ses jours de marché, ou descendre à Crépy-en-Valois puis Montataire.
+
+### Passe autonome du 13 décembre, passe de 11 h 45 (Haute-Garonne (31) visée, Castanet-Tolosan sondée, aucune publication)
+
+**Secteur, règle 41.c.** Métropole seule, 1 311 fiches, population `geo.api.gouv.fr`, outre-mer exclu. La passe de 10 h 44 visait l'Oise (60), donc il est écarté ; le 31 (Haute-Garonne, déficit ≈ 4,0) est retenu.
+
+**Commune, règle 41.d.** Communes sans fiche, par population : Muret (26 079 habitants, site de la Ville injoignable, cf. passes précédentes), Plaisance-du-Touch (21 079, horaires des magasins non publiés, cf. passes précédentes), Balma (17 772, sondée, cf. passe de 09 h 44), puis **Castanet-Tolosan** (15 317).
+
+**Castanet-Tolosan, sources lues.**
+- Site de la Ville, rubrique marchés de plein vent : trois marchés publiés avec jour et heures — mardi 8 h à 12 h 30 et vendredi 15 h à 19 h (Halle Lauragaise, centre-ville), samedi 8 h à 12 h 30 (place Argyroupoli). Source communale seule : la règle 9 exige aussi l'office de tourisme, pas encore lu. Piste, non publiée.
+- Magasin bio : une enseigne de réseau est signalée au 2 avenue du Lauragais, mais la fiche officielle du réseau n'a pas été retrouvée à l'adresse devinée, et un annuaire donne des horaires (tous les jours, dimanche compris, 9 h à 20 h) qui ne sont pas recoupés. Non publié.
+- « Les Comptoirs de la Bio » : signalé par une presse locale, adresse et horaires non trouvés. Non publié.
+- Registre Agence Bio, Haute-Garonne (première pagination de 300 opérateurs) : une entrée « Bio Castanet Tolosan », vente aux particuliers déclarée, sans site propre lu. Une entrée au nom d'une personne (écartée pour doute sur une personne, non reproduite).
+
+**Pistes non publiées (Castanet-Tolosan) : lignes anonymes**
+- Castanet-Tolosan, marchés de plein vent (3) : source commune lue, office de tourisme à lire. **Déblocage** : second source officielle (règle 9) et vérification du caractère alimentaire des étals.
+- Castanet-Tolosan, magasin bio du réseau : site officiel ou fiche à retrouver, horaires à confirmer. **Déblocage** : source propre du magasin.
+- Castanet-Tolosan, Comptoirs de la Bio : adresse et horaires absents. **Déblocage** : source propre.
+
+**Pourquoi rien n'est publié.** Moins de cinq fiches vérifiables dans la commune (règle 41.d) : les trois marchés ne sont pas encore recoupés, les deux magasins ne passent pas le point 2. Point d'arrêt : passe suivante, lire l'office de tourisme de l'intercommunalité pour les marchés et retrouver la fiche propre du magasin bio ; si la commune ne rend pas cinq fiches, descendre à Ramonville-Saint-Agne (15 158), dont le registre ne donne qu'une entrée au nom d'une personne, écartée.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
