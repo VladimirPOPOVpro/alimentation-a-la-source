@@ -67010,3 +67010,32 @@ Total inchangé : 1 311 fiches. **Aucune fiche publiée, aucune retirée.** Seul
 **Point d'arrêt.** Passe suivante : la règle 41.c interdit de revenir deux passes de suite sur le Nord ; la Haute-Garonne (31) est en tête après lui. Armentières est à reprendre quand la page marchés de la Ville répond.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
+
+### Passe autonome du 13 décembre 2026, passe de 09 h 44 (mode 2 : Haute-Garonne (31) visée, Balma sondée, aucune publication)
+
+**Mode.** Backlog : 0 demande « nouvelle », 1 « en_cours » inchangée (doute sur une personne, rien n'est publié). Mode 2.
+
+**Secteur, règle 41.** Métropole seule (1 311 fiches, population `geo.api.gouv.fr`, outre-mer exclu). Déficit en tête : Nord (59, ≈ 5,8) puis Haute-Garonne (31, ≈ 5,2). La passe précédente visait le Nord, donc il est écarté (règle 41.c) ; le 31 est retenu.
+
+**Commune, règle 41.d.** Commune la plus peuplée du 31 sans fiche : Muret, injoignable (site `muret.fr` ne répond pas). Descente à Balma (sondée une fois le 12 décembre, reprise ici).
+
+**Ce qui a été lu.**
+- Registre Agence Bio, Haute-Garonne, première page (100 opérateurs) : les entrées de Balma sont un vendeur de vins (vente aux particuliers déclarée) et une entrée au nom d'une personne (écartée, non reproduite).
+- Site officiel de Balma : aucune page de marché lisible ; rien de sourcé sur les horaires.
+- Recherche web : un maraîcher bio figure sur un agrégateur de marchés (vente le mercredi matin) ; le guide des commerçants de la mairie date de 2021 et ne donne que des horaires anciens. Une seule source indépendante et ancienne : insuffisant.
+- Saint-Orens-de-Gameville : site de la commune joignable, rubrique marché sans horaires ni liste de producteurs lisibles.
+
+**Pourquoi rien n'est publié.** Balma ne rend aucune fiche vérifiable : une source indépendante récente manque pour le marché comme pour le maraîcher. Aucun fait n'a été forcé.
+
+**Contradictions** : aucune nouvelle à trancher.
+
+**Fiches écartées pour doute sur une personne** : une entrée du registre 31 (commune de Muret) au nom d'un particulier : non reproduite, la piste ne se rouvre pas.
+
+**Pistes non publiées (Haute-Garonne) : lignes anonymes**
+- Balma, maraîcher bio vendant au marché du mercredi : **Déblocage** : page du producteur ou horaires du marché publiés par la commune.
+- Balma, vendeur de vins au registre : hors sujet de vente directe de production, **écarté** pour l'instant ; à reprendre seulement si une source montre une vente à la propriété.
+- Muret : site de la commune injoignable. **Déblocage** : site `muret.fr` accessible.
+
+**Point d'arrêt.** Passe suivante : le Nord (59) redevient possible (le 31 a été visé cette passe). Haute-Garonne reste à reprendre à Muret si son site répond, sinon Balma sur une source récente.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Lint et build non relancés : aucune donnée modifiée.
