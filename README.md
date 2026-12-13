@@ -66917,3 +66917,23 @@ Total inchangé : 1 311 fiches. **Aucune fiche publiée, aucune retirée.** Seul
 **Point d'arrêt.** Passe suivante : Nord (59) et Haute-Garonne (31) ont été visés cette nuit ; le classement de la règle 41.c ouvre le Nord ou la Seine-Saint-Denis. Ne pas revenir sur Muret avant que la Ville réponde ; garder Plaisance-du-Touch comme commune à reprendre quand les horaires des magasins seront publiés.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Lint et build non relancés : aucune donnée modifiée.
+
+### Passe autonome du 13 décembre 2026, passe de 05 h 44 (mode 2 : Haute-Garonne (31) reprise, Muret injoignable, aucune publication)
+
+**Mode.** Backlog : 0 demande « nouvelle », 1 « en_cours » inchangée (doute sur une personne, rien n'est publié). Mode 2.
+
+**Ce qui a été lu.** Site de la Ville de Muret (`muret.fr`) : aucune réponse à cette passe (deux tentatives). Registre Agence Bio, Haute-Garonne : 2 862 opérateurs au total, lecture non reprise cette passe, les entrées des communes visées ayant déjà été écartées (doute sur une personne, non reproduites).
+
+**Pourquoi rien n'est publié.** Muret, commune visée au titre de la règle 41.d, n'a pas pu être lue : aucune source officielle joignable, donc aucune fiche vérifiable. Plaisance-du-Touch reste en attente des horaires et des produits, comme consigné à la passe de 04 h 47. Descente vers une autre commune non tentée : la passe n'a pas cinq commerces sourcés à présenter.
+
+**Contradictions** : aucune nouvelle. Celle de Balma reste consignée.
+
+**Fiches écartées pour doute sur une personne** : aucune nouvelle cette passe.
+
+**Pistes non publiées (Haute-Garonne) : lignes anonymes**
+- Muret, marché et producteurs : site de la Ville injoignable. **Déblocage** : page marchés de la Ville lue.
+- Plaisance-du-Touch : voir la passe de 04 h 47 (marché sans liste de produits, deux commerces sans horaires sourcés).
+
+**Point d'arrêt.** Passe suivante : la règle 41.c interdit de revisiter la Haute-Garonne. Le Nord (59) est recalculé en tête du classement.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Lint et build non relancés : aucune donnée modifiée.
