@@ -67101,3 +67101,28 @@ Total inchangé : 1 311 fiches. **Aucune fiche publiée, aucune retirée.** Seul
 **Point d'arrêt.** Le Nord reste en tête, mais les communes de plus de dix mille habitants sans fiche ne fournissent pas cinq fiches vérifiables. Passe suivante : ne pas revenir sur le Nord avant la Haute-Garonne (31) ; si le 59 reste en tête, reprendre Wambrechies (registre : sept entrées de vente) par ses pages propres.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Lint et build non relancés : aucune donnée modifiée.
+
+### Passe autonome du 13 décembre 2026, passe de 14 h (mode 2 : Haute-Garonne (31) visée, Muret sondée, aucune publication)
+
+**Mode.** Backlog : 0 demande « nouvelle », 1 « en_cours » inchangée (doute sur une personne, rien n'est publié). Mode 2.
+
+**Secteur, règle 41.c.** Total 1 311 fiches, métropole. Le déficit en tête est La Réunion (974), écarté par la règle 93 (hors du cadre de `lib/validateMerchants.ts`), puis 971, 972, 973, 987, 988, 976, écartés pour la même raison. La passe précédente visait le Nord (59), donc il est exclu par la réserve de la règle 41.c. Le Haute-Garonne (31, déficit 4,0) est retenu.
+
+**Commune, règle 41.d.** Communes de la Haute-Garonne sans fiche, par population : Muret (26 079) en tête, puis Plaisance-du-Touch, Saint-Orens-de-Gameville, Fonsorbes, L'Union, Castelginest. Balma, Castanet-Tolosan et Ramonville-Saint-Agne ont déjà été sondées lors des passes précédentes.
+
+**Ce qui a été lu.** Registre Agence Bio, département 31, pagination complète (1 100 opérateurs, onze pages de cent) :
+- Muret : deux entrées de vente, une seule vend aux particuliers, au nom d'une personne (écartée, non reproduite, ne se rouvre pas). Le reste est de la production en gros.
+- Plaisance-du-Touch, Balma, Blagnac, Cugnaux, Tournefeuille, Fonsorbes, Pin-Balma : entrées de vente aux particuliers au nom de personnes, écartées pour ce motif ; une entrée de Tournefeuille est une société sans rapport avec la vente de produits en circuit court.
+- Saint-Orens-de-Gameville : une enseigne de boucherie bio dont le nom comporte un prénom. Doute sur une personne : écartée, non reproduite.
+
+**Pourquoi rien n'est publié.** Aucune commune sondée ne rend une fiche vérifiable sans nom de personne ; l'exigence de cinq fiches n'est pas atteinte. Aucun fait n'a été forcé, aucune recherche web n'a été poussée plus loin, pour ne pas ouvrir de piste nominative.
+
+**Fiches écartées pour doute sur une personne.** Plusieurs entrées du registre dans Muret, Plaisance-du-Touch, Saint-Orens-de-Gameville et Fonsorbes : non reproduites, ces pistes ne se rouvrent pas. Une enseigne de Saint-Orens-de-Gameville est écartée pour doute, par précaution.
+
+**Pistes non publiées (Haute-Garonne) : lignes anonymes**
+- Saint-Orens-de-Gameville, boucherie bio (enseigne contenant un prénom) : doute sur une personne. **Déblocage** : nom commercial sans prénom, confirmé par le site du commerce.
+- Muret, Plaisance-du-Touch, Fonsorbes : seules des entrées au nom de personnes. **Déblocage** : site de la commune ou de l'office de tourisme listant des commerces en raison sociale d'entreprise.
+
+**Point d'arrêt.** Passe suivante : Plaisance-du-Touch ou Saint-Orens-de-Gameville via les sites des communes et l'office de tourisme (marchés), plutôt que le seul registre. Ne pas revenir sur le 31 avant d'avoir épuisé les marchés de ces deux communes.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Lint et build non relancés : aucune donnée modifiée.
