@@ -66794,3 +66794,37 @@ Les horaires sont donc confirmés par la mairie. C'est le déblocage attendu par
 **Point d'arrêt.** Le secteur Nord est épuisé pour les communes de plus de 20 000 habitants sans fiche, à l'exception de Wattrelos et de Marcq-en-Barœul, déjà bloquées. Pour sortir de la boucle, la passe suivante peut descendre à Mons-en-Barœul, Coudekerque-Branche, Wasquehal ou Halluin (toutes sans fiche, moins de 22 000 habitants), ou accepter qu'une commune sans fiche reste hors carte tant que le registre ne la couvre pas. Ce choix de règle revient au responsable du site ; il n'a pas été tranché dans cette passe.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Lint et build non relancés : aucun fichier de données ou de code n'a changé.
+
+---
+
+### Passe autonome du 13 décembre 2026, passe de 01 h 45 (mode 2 : Haute-Garonne (31) visée, Muret et Balma sondées, aucune publication)
+
+**Mode.** Backlog : 0 demande « nouvelle », 1 « en_cours » inchangée (doute sur une personne, rien n'est publié). Mode 2.
+
+**Classement, règle 41.** Métropole seule (règles 93 et 177). Déficit recalculé sur 1 311 fiches et la population `geo.api.gouv.fr`. Nord (59) écarté : passe précédente, règle 41.c. Retenu : Haute-Garonne (31), en deuxième position du classement métropolitain, reprise de la descente (règle 247) à Muret.
+
+**Commune, règle 41.d.** Muret (26 079 habitants), sans fiche.
+- Site de la Ville (`muret.fr`) : injoignable depuis cet environnement à cette passe.
+- Recherche web : annuaires participatifs seulement. Deux points de retrait ou de vente directe signalés, dont un porte une enseigne au prénom d'une personne : écarté pour doute sur une personne, non reproduit. Aucun marché de plein vent de la Ville trouvé.
+
+**Descente, règle 41.d.** Balma (17 772 habitants), sans fiche.
+- Site officiel de la Ville (`mairie-balma.fr`, page « Marché de plein vent ») : le marché du centre se tient avenue des Mimosas. **Contradiction interne à la même page** : le texte annonce « les mardis et samedis matin », la rubrique horaires annonce « mercredi et samedi de 8h à 12h ». Consignée (règle 5), on ne publie pas le jour.
+- Marché biologique du samedi jusqu'à 13 h, une dizaine de producteurs, même page officielle : solide, mais le même lieu et la même page que le marché de plein vent. Un point, non indépendant.
+- Une fiche d'ancien annuaire régional (un établissement de la commune sans horaires ni jour) : non vérifiée, non retenue.
+- Résultat : deux points au plus, dont un contradictoire. Sous les quatre points, la règle 52 ne s'applique pas et la descente reprend.
+
+**Pourquoi rien n'est publié.** Ni Muret ni Balma ne rend cinq commerces vérifiables et groupés. Aucun fait n'a été forcé ; la contradiction de la Ville de Balma n'est pas tranchée.
+
+**Contradictions** : une, consignée ci-dessus (Ville de Balma, jour du marché de plein vent).
+
+**Fiches écartées pour doute sur une personne** : une, à Muret (point de retrait, enseigne au prénom, non reproduit ; déjà relevée à la passe de 22 h 44).
+
+**Pistes non publiées (Haute-Garonne)** — lignes anonymes :
+- Muret, marché de plein vent de la Ville : source officielle injoignable. **Déblocage** : page marchés de `muret.fr` lue.
+- Muret, point de retrait en paniers de ferme, enseigne nominative : écarté. Ne se rouvre pas.
+- Balma, marché de plein vent du centre : jour contradictoire sur la page officielle. **Déblocage** : confirmation du jour par la Ville ; un seul point, insuffisant seul.
+- Balma, marché biologique du samedi : un point solide, même lieu que le marché de plein vent. **Déblocage** : deux points supplémentaires vérifiés dans la commune.
+
+**Point d'arrêt.** Passe suivante : Haute-Garonne reste visée (règle 41.c : Nord a été la passe précédente, Haute-Garonne n'a pas été visée à la passe précédente). Reprendre Muret si `muret.fr` répond ; sinon descendre à Plaisance-du-Touch (21 079 habitants), sondée une fois le 12 décembre et à reprendre.
+
+Total inchangé : 1 311 fiches. **Aucune fiche publiée, aucune retirée.** Seul le README est modifié : `data/`, images et code non touchés, lint et build non relancés.
