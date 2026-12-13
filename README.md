@@ -66937,3 +66937,26 @@ Total inchangé : 1 311 fiches. **Aucune fiche publiée, aucune retirée.** Seul
 **Point d'arrêt.** Passe suivante : la règle 41.c interdit de revisiter la Haute-Garonne. Le Nord (59) est recalculé en tête du classement.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Lint et build non relancés : aucune donnée modifiée.
+
+### Passe autonome du 13 décembre 2026, passe de 06 h 45 (mode 2 : Nord (59) visé, Wattrelos et Marcq-en-Barœul de nouveau sondées, aucune publication)
+
+**Secteur, règle 41.c.** Métropole seule. Déficit recalculé (1 311 fiches, population `geo.api.gouv.fr`, départements d'outre-mer et 98x exclus) : Nord (59) en tête, devant la Haute-Garonne. La passe précédente visait la Haute-Garonne (31), donc le Nord est retenu.
+
+**Commune, règle 41.d.** Wattrelos (40 847 habitants), puis Marcq-en-Barœul (40 184), restent sans fiche et sans source vérifiable : aucune nouvelle piste dans cette passe. Descente examinée vers Lambersart (27 090) et Armentières (26 998).
+
+**Ce qui a été lu.** Recherche web sur le Nord (circuit court, Bienvenue à la Ferme, annuaires) : des annuaires participatifs, dont les adresses ne sont pas confirmées ; deux noms de maraîchers à Marcq-en-Barœul et un à Armentières ne sont sourcés que par un seul annuaire. Un magasin de producteurs de Lambersart est signalé « fermé 2025 » par un autre annuaire. Sites municipaux : la Ville de Marcq-en-Barœul et celle de Lambersart ne répondent pas à la requête automatisée, celle d'Armentières non plus.
+
+**Pourquoi rien n'est publié.** Aucune commune ne rend cinq commerces vérifiables : une fiche exige une source indépendante de l'activité et des horaires, et les annuaires ne les donnent pas. Aucun fait n'a été forcé.
+
+**Contradictions** : aucune nouvelle à trancher.
+
+**Fiches écartées pour doute sur une personne** : aucune nouvelle cette passe.
+
+**Pistes non publiées (Nord) : lignes anonymes**
+- Marcq-en-Barœul, deux maraîchers et une micro-ferme, sourcés par un seul annuaire, activité non vérifiée. **Déblocage** : site propre du commerce ou registre d'activité.
+- Armentières, un maraîcher et un magasin de producteurs à La Chapelle-d'Armentières, sourcés par des annuaires. **Déblocage** : site propre ou page de la Ville.
+- Lambersart, magasin de producteurs signalé fermé. **Écarté** (ne pas publier).
+
+**Point d'arrêt.** Le Nord reste le département de tête, mais les communes de plus de 20 000 habitants sans fiche n'ont pas produit cinq fiches vérifiables en plusieurs passes. La passe suivante doit d'abord lire le registre d'activité des commerces cités ci-dessus, puis descendre, par population, vers Mons-en-Barœul.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Lint et build non relancés : aucune donnée modifiée.
