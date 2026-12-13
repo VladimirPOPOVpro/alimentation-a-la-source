@@ -67039,3 +67039,13 @@ Total inchangé : 1 311 fiches. **Aucune fiche publiée, aucune retirée.** Seul
 **Point d'arrêt.** Passe suivante : le Nord (59) redevient possible (le 31 a été visé cette passe). Haute-Garonne reste à reprendre à Muret si son site répond, sinon Balma sur une source récente.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Lint et build non relancés : aucune donnée modifiée.
+
+### Passe autonome du 13 décembre, passe de 10 h 44 (Oise visée, Senlis sondée) : aucune publication
+
+**Choix du secteur, règle 41.** Les départements en tête du déficit sont ceux d'outre-mer (974, 971, 972, 973, 987, 988, 976) : la règle 93 les écarte, le contrôle de construction refusant leurs coordonnées. Le 31 (Haute-Garonne) est écarté par la règle 41.c, la passe de 09 h 44 l'ayant visé. Reste le 60 (Oise), déficit 3,8.
+
+**Commune, règle 41.d.** Nogent-sur-Oise (21 907 habitants) est la plus peuplée sans fiche. Son marché n'a pas de jours ni d'horaires publiés par une source lue, et la Ville reste derrière un défi anti-robot, comme l'indiquent les passes précédentes. Descente vers **Senlis** (15 157 habitants), sans fiche.
+
+**Senlis, sources lues.** Une recherche sur les marchés et producteurs locaux ne rend aucune source récente et fiable pour un marché hebdomadaire de producteurs : une fiche de référence donne un jour sans le nommer, une autre donne mardi et vendredi de 8 h à 12 h sans date, et le Parc Oise – Pays de France ne cite pas Senlis. Seul événement daté trouvé : un marché de Noël au Espace Saint-Pierre, du 4 au 6 décembre 2026, qui est ponctuel et déjà passé à la date de cette passe. Aucune fiche n'est vérifiable.
+
+**Pourquoi rien n'est publié.** Aucune fiche de l'Oise ne passe la vérification complète du point 2 (registre, source indépendante, géocodage, site ouvert). Pas de piste nouvelle à consigner. Point d'arrêt : reprendre l'Oise quand la Ville de Senlis publie ses jours de marché, ou descendre à Crépy-en-Valois puis Montataire.
