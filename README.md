@@ -66960,3 +66960,25 @@ Total inchangé : 1 311 fiches. **Aucune fiche publiée, aucune retirée.** Seul
 **Point d'arrêt.** Le Nord reste le département de tête, mais les communes de plus de 20 000 habitants sans fiche n'ont pas produit cinq fiches vérifiables en plusieurs passes. La passe suivante doit d'abord lire le registre d'activité des commerces cités ci-dessus, puis descendre, par population, vers Mons-en-Barœul.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Lint et build non relancés : aucune donnée modifiée.
+
+### Passe autonome du 13 décembre 2026, passe de 07 h 44 (mode 2 : Haute-Garonne (31) visée, registre Agence Bio relu, aucune publication)
+
+**Secteur, règle 41.c.** Métropole seule (1 311 fiches, population `geo.api.gouv.fr`, outre-mer exclu). Déficit en tête : Haute-Garonne (31, ≈ 4,0), devant le Pas-de-Calais et le Nord. La passe précédente visait le Nord (59), donc il est écarté ; le 31 est retenu.
+
+**Commune, règle 41.d.** Commune la plus peuplée du 31 sans fiche : Muret, puis Balma et Plaisance-du-Touch, déjà sondées dans les passes précédentes sans source vérifiable.
+
+**Ce qui a été lu.** Registre Agence Bio, département 31, première page (100 opérateurs) : Toulouse concentre l'essentiel ; hors Toulouse, la plupart des entrées sont des importateurs ou grossistes (non retenus par `MODERATION.md`), et quelques lieux de vente ne sont sourcés que par le registre seul. Aucune adresse de vente directe n'a été confirmée par un site propre ou une page de la commune dans cette passe.
+
+**Pourquoi rien n'est publié.** Aucune commune du 31 hors Toulouse et ses communes déjà couvertes ne rend cinq commerces vérifiables (activité + horaires + source indépendante). Aucun fait n'a été forcé.
+
+**Contradictions** : aucune nouvelle à trancher.
+
+**Fiches écartées pour doute sur une personne** : aucune cette passe.
+
+**Pistes non publiées (Haute-Garonne) : lignes anonymes**
+- Muret, opérateur du registre sans lieu de vente confirmé (grossiste) : **Écarté** (hors sujet).
+- Haute-Garonne hors Toulouse, lieux de vente du registre non confirmés par une source propre : **Déblocage** : site du commerce ou page de la commune.
+
+**Point d'arrêt.** Le 31 est déjà visité à plusieurs passes sans résultat. Passe suivante : descendre par population vers Balma puis Plaisance-du-Touch uniquement si une source propre apparaît ; sinon, passer au département suivant du classement de la règle 41.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Lint et build non relancés : aucune donnée modifiée.
