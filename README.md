@@ -66887,3 +66887,33 @@ Total inchangé : 1 311 fiches. **Aucune fiche publiée, aucune retirée.** Seul
 **Point d'arrêt.** Passe suivante : Haute-Garonne (31) en tête après le Nord (règle 41.c : le Nord vient d'être visé). Reprendre Muret si `muret.fr` répond ; sinon Balma après confirmation du jour de marché.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Lint et build non relancés : aucune donnée modifiée.
+
+### Passe autonome du 13 décembre 2026, passe de 04 h 47 (mode 2 : Haute-Garonne (31) visée, Plaisance-du-Touch sondée, aucune publication)
+
+**Mode.** Backlog : 0 demande « nouvelle », 1 « en_cours » inchangée (doute sur une personne, rien n'est publié). Mode 2.
+
+**Classement, règle 41.** Métropole seule (validateur : coordonnées hors métropole refusées). 1 311 fiches, population `geo.api.gouv.fr`. Tête : Nord (59, déficit ≈ 5,8), Haute-Garonne (31, ≈ 5,2), Seine-Saint-Denis (93, ≈ 4,8). Nord écarté : passe précédente, règle 41.c. Retenu : Haute-Garonne (31), région Occitanie, différente de la passe précédente.
+
+**Commune, règle 41.d.** Muret (26 079 habitants) : aucune fiche, mais `muret.fr` injoignable à cette passe (sans réponse, deux tentatives). Balma (17 772) : sondée, source officielle contradictoire (voir passe de 01 h 45). Descente vers Plaisance-du-Touch (21 079 habitants), sans fiche.
+
+**Ce qui a été lu.**
+- Site de la Ville de Plaisance-du-Touch, page « Le marché de plein vent » : marché le jeudi et le samedi, de 8 h à 12 h 45, place Bombail. Source officielle, solide, mais la page ne liste aucun produit : impossible de remplir le champ `produits` sans inventer. Non publié.
+- Annuaire municipal des professionnels : deux points de vente du secteur alimentaire, un magasin bio à réseau national et une fromagerie-crèmerie, avenue des Pyrénées. Adresses et téléphones lus sur la fiche municipale. **Horaires non retenus** : le bloc « Horaires d'ouverture » de ces fiches municipales est identique pour les deux commerces (du lundi au vendredi, 9 h - 12 h 30 et 13 h 30 - 17 h 30, permanence le lundi) et ressemble aux horaires de la Mairie, pas à ceux des boutiques. Gabarit à ne pas recopier.
+- Recherche web : les annuaires participatifs ne donnent que des horaires partiels et périmés pour les deux points ; la fiche du réseau national n'est pas servie à l'adresse testée. Rien de vérifié pour l'horaire.
+- Registre Agence Bio, Haute-Garonne : plusieurs centaines d'opérateurs lus sur la pagination complète du département. Dans les communes visées, la plupart des entrées portent le nom d'une personne en raison sociale, ou sont des grandes surfaces ou des grossistes. Entrées écartées pour doute sur une personne, non reproduites.
+
+**Pourquoi rien n'est publié.** Plaisance-du-Touch ne rend pas cinq fiches vérifiables : une seule source officielle solide (le marché) sans liste de produits, et deux commerces sans horaires sourcés. Une fiche sans horaires envoie quelqu'un se déplacer pour rien. Muret n'a pas pu être lue.
+
+**Contradictions** : aucune nouvelle tranchée. Celle de Balma reste consignée.
+
+**Fiches écartées pour doute sur une personne** : plusieurs entrées du registre Agence Bio dans les communes visées (raisons sociales au nom d'une personne) : non reproduites, la piste ne se rouvre pas.
+
+**Pistes non publiées (Haute-Garonne) : lignes anonymes**
+- Plaisance-du-Touch, marché de plein vent : jours et heures confirmés par la Ville. **Déblocage** : liste des produits ou des types d'exposants publiée par la Ville ou un site de producteur présent sur le marché.
+- Plaisance-du-Touch, magasin bio à réseau national, avenue des Pyrénées : adresse et téléphone vérifiés, horaires non sourcés. **Déblocage** : horaires publiés par le magasin lui-même.
+- Plaisance-du-Touch, fromagerie-crèmerie, avenue des Pyrénées : horaires non sourcés. **Déblocage** : horaires publiés par la boutique.
+- Muret, marché et producteurs : site de la Ville injoignable. **Déblocage** : page marchés de la Ville de Muret lue.
+
+**Point d'arrêt.** Passe suivante : Nord (59) et Haute-Garonne (31) ont été visés cette nuit ; le classement de la règle 41.c ouvre le Nord ou la Seine-Saint-Denis. Ne pas revenir sur Muret avant que la Ville réponde ; garder Plaisance-du-Touch comme commune à reprendre quand les horaires des magasins seront publiés.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Lint et build non relancés : aucune donnée modifiée.
