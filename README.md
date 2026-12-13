@@ -66982,3 +66982,31 @@ Total inchangé : 1 311 fiches. **Aucune fiche publiée, aucune retirée.** Seul
 **Point d'arrêt.** Le 31 est déjà visité à plusieurs passes sans résultat. Passe suivante : descendre par population vers Balma puis Plaisance-du-Touch uniquement si une source propre apparaît ; sinon, passer au département suivant du classement de la règle 41.
 
 **Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée. Lint et build non relancés : aucune donnée modifiée.
+
+### Passe autonome du 13 décembre 2026, passe de 08 h 44 (mode 2 : Nord (59) visé, Armentières sondée, aucune publication)
+
+**Mode.** Backlog : 0 demande « nouvelle », 1 « en_cours » inchangée (doute sur une personne, rien n'est publié). Mode 2.
+
+**Secteur, règle 41.** Métropole seule, 1 311 fiches, population `geo.api.gouv.fr`, outre-mer exclu. Déficit en tête : Nord (59, ≈ 5,8), devant la Haute-Garonne (31, ≈ 5,2). La passe précédente visait le 31, donc le Nord est retenu (règle 41.c).
+
+**Commune, règle 41.d.** Wattrelos et Marcq-en-Barœul sont déjà sondées sans source vérifiable ; Lambersart est écartée (commerce signalé fermé). Armentières (26 998 habitants), sans fiche, est retenue.
+
+**Ce qui a été lu.**
+- Registre Agence Bio, Nord : 1 806 opérateurs relus sur dix-neuf pages de cent. Dans les communes sans fiche, les entrées sont des grandes surfaces, des grossistes, des structures d'insertion ou des entrées au nom d'une personne : écartées.
+- Recherche web sur Armentières : deux marchés recensés par un annuaire, sans horaires lus sur une source officielle. Le magasin de producteurs de La Chapelle-d'Armentières (Ferm'Entières) apparaît sur un annuaire, sans horaires sourcés. Coeur Primeur : horaires toujours limités au mardi.
+- Carnet des producteurs de la MEL (2024) : téléchargement impossible à cette passe (réponse HTML au lieu du PDF).
+
+**Pourquoi rien n'est publié.** Armentières ne rend pas cinq fiches vérifiables : aucune page de la Ville lue, horaires de marché non sourcés. Aucun fait n'a été forcé.
+
+**Contradictions** : aucune.
+
+**Fiches écartées pour doute sur une personne** : plusieurs entrées du registre Agence Bio dans les communes du Nord sans fiche (raisons sociales au nom d'une personne) : non reproduites, la piste ne se rouvre pas.
+
+**Pistes non publiées (Nord) : lignes anonymes**
+- Armentières, deux marchés : jours et horaires non lus sur une source officielle. **Déblocage** : page marchés de la Ville lue.
+- La Chapelle-d'Armentières, magasin de producteurs : horaires non sourcés. **Déblocage** : horaires publiés par le magasin lui-même.
+- La Chapelle-d'Armentières, magasin de fruits et légumes : horaires incomplets (déjà consigné). **Déblocage** : horaires complets sur une source indépendante.
+
+**Point d'arrêt.** Passe suivante : la règle 41.c interdit de revenir deux passes de suite sur le Nord ; la Haute-Garonne (31) est en tête après lui. Armentières est à reprendre quand la page marchés de la Ville répond.
+
+**Publication.** Seule cette note est ajoutée au README ; `data/`, images et code non touchés ; total inchangé : 1 311 fiches. Aucune fiche publiée, aucune retirée.
